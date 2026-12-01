@@ -4,6 +4,8 @@ import { decrementCupo, type Tier } from "@/lib/ebook-pricing";
 import { redeemDiscountCode } from "@/lib/discount-codes";
 import { sendEbookDeliveryEmail } from "@/lib/ebook-delivery-email";
 import { getOfferIdForResources } from "@/lib/ebook-offers";
+import { FULL_COLLECTION, isFullCollection } from "@/lib/full-collection";
+import { getCatalogEntry } from "@/lib/ebook-catalog";
 import { getComboDiscountPercent } from "@/lib/ebook-bundles";
 import { captureServerEvent } from "@/lib/posthog-server";
 import { sendPurchaseNotification } from "@/lib/purchase-notification-email";
@@ -62,6 +64,17 @@ function retry(message: string, _error?: unknown): Response {
   return new Response("RETRY", { status: 500 });
 }
 
+function offerAnalytics(resources: string[], commerceOrder: string, paid: number) {
+  if (/^ebook-\d+-full26[a-z0-9]+$/.test(commerceOrder) && isFullCollection(resources) && paid === FULL_COLLECTION.price) {
+    const regular = resources.reduce((sum, resource) => {
+      const entry = getCatalogEntry(resource);
+      return sum + (entry?.active ? entry.tierPrices.regular : 0);
+    }, 0);
+    return { offer_id: FULL_COLLECTION.id, discount_percent: regular ? Math.round((1 - paid / regular) * 1000) / 10 : undefined };
+  }
+  return { offer_id: getOfferIdForResources(resources), discount_percent: getComboDiscountPercent(resources.length, resources) };
+}
+
 export async function POST(request: Request) {
   try {
     const params = new URLSearchParams(await request.text());
@@ -93,7 +106,7 @@ export async function POST(request: Request) {
             amount: paidAmount, order_id: payment.commerceOrder, resource: resources[0], resources, item_count: resources.length,
             discount_code: finalized.analytics?.discountCode, pricing_variant: finalized.analytics?.pricingVariant,
             ...(finalized.analytics?.attribution ?? {}),
-            discount_percent: getComboDiscountPercent(resources.length, resources), offer_id: getOfferIdForResources(resources),
+            ...offerAnalytics(resources, payment.commerceOrder, paidAmount),
           }); }
           catch { console.error("[flow/confirm] analytics no confirmado"); }
         }
@@ -224,8 +237,7 @@ export async function POST(request: Request) {
         item_count: resources.length,
         amount: paidAmount,
         discount_code: discountCode,
-        discount_percent: getComboDiscountPercent(resources.length, resources.map((item) => item.resource)),
-        offer_id: getOfferIdForResources(resources.map((item) => item.resource)),
+        ...offerAnalytics(resources.map((item) => item.resource), commerceOrder, paidAmount),
         order_id: commerceOrder,
         pricing_variant: resources.find((item) => item.pricing_variant)?.pricing_variant,
         ...sanitizeAnalyticsAttribution(resources[0]),

@@ -55,6 +55,7 @@ function flowOk() {
 }
 
 import { POST } from "@/app/api/flow/create/route";
+import { FULL_COLLECTION } from "@/lib/full-collection";
 
 function postJson(body: unknown) {
   return new Request("https://test.com/api/flow/create", {
@@ -532,3 +533,46 @@ describe("POST /api/flow/create — promoción de noviembre", () => {
 // es una función pura, no necesita mocks de Supabase/Flow). El test de arriba
 // cubre el camino end-to-end con el catálogo real: gating por visibleFrom +
 // validación de recursos + cálculo de monto, todo junto.
+
+
+describe("checkout de la Colección Full", () => {
+  beforeEach(() => vi.clearAllMocks());
+
+  it.each([
+    [FULL_COLLECTION.startsAt, 200],
+    ["2026-12-06T23:59:59.999-03:00", 200],
+    [FULL_COLLECTION.endsAt, 410],
+    ["2026-11-30T23:59:59.999-03:00", 410],
+  ])("valida el plazo en el servidor y conserva los siete permisos (%s)", async (at, status) => {
+    const clock = vi.spyOn(Date, "now").mockReturnValue(Date.parse(String(at)));
+    try {
+      flowOk();
+      const resources = [...FULL_COLLECTION.resources].reverse();
+      const response = await POST(postJson({ email: "pack@example.com", offerId: FULL_COLLECTION.id, resources, expectedAmount: 49990 }));
+      expect(response.status).toBe(status);
+      if (status === 200) {
+        const items = mockPendingInsert.mock.calls[0][0].resources as { resource: string; amount: number }[];
+        expect(items.map(item => item.resource)).toEqual(resources);
+        expect(items.every(item => Number.isSafeInteger(item.amount) && item.amount > 0)).toBe(true);
+        expect(items.reduce((sum, item) => sum + item.amount, 0)).toBe(49990);
+        expect(flowBody().get("amount")).toBe("49990");
+        expect(flowBody().get("subject")).toBe(FULL_COLLECTION.title);
+        expect(flowBody().get("commerceOrder")).toMatch(/^ebook-\d+-full26[a-z0-9]+$/);
+        expect(Number(flowBody().get("timeout"))).toBe(Math.max(1, Math.floor((Date.parse(FULL_COLLECTION.endsAt) - Date.parse(String(at))) / 1000)));
+      } else {
+        expect(mockPendingInsert).not.toHaveBeenCalled();
+        expect(mockFetch).not.toHaveBeenCalled();
+      }
+    } finally { clock.mockRestore(); }
+  });
+
+  it("rechaza una selección parcial y un importe distinto al publicado", async () => {
+    const clock = vi.spyOn(Date, "now").mockReturnValue(Date.parse(FULL_COLLECTION.startsAt));
+    try {
+      const base = { email: "pack@example.com", offerId: FULL_COLLECTION.id };
+      expect((await POST(postJson({ ...base, resources: FULL_COLLECTION.resources.slice(1) }))).status).toBe(400);
+      expect((await POST(postJson({ ...base, resources: FULL_COLLECTION.resources, expectedAmount: 999 }))).status).toBe(409);
+      expect(mockPendingInsert).not.toHaveBeenCalled();
+    } finally { clock.mockRestore(); }
+  });
+});
