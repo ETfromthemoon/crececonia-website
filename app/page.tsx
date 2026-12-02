@@ -1,3 +1,4 @@
+import FullCollectionPromo from "@/components/FullCollectionPromo";
 import Navbar from "@/components/Navbar";
 import FeaturedResources from "@/components/FeaturedResources";
 import EditorialHero from "@/components/EditorialHero";
@@ -61,7 +62,7 @@ const homeJsonLd = {
 };
 
 export default function Home() {
-  return <><JsonLd data={homeJsonLd} /><Navbar /><main className="corporate-page">
+  return <><JsonLd data={homeJsonLd} /><Navbar /><FullCollectionPromo home /><main className="corporate-page">
     <EditorialHero />
     <section className="decision-strip" aria-label="Información disponible antes de elegir"><div className="site-container decision-strip-inner"><span className="decision-strip-label">Antes de elegir verás</span>{decisionSignals.map((signal, index) => <span key={signal}><b>0{index + 1}</b>{signal}</span>)}</div></section>
     <section id="escalera" className="layers-section"><div className="site-container"><div className="section-heading"><span className="eyebrow">Tres formas de avanzar</span><h2>Tres rutas.<br /><em>Una decisión más fácil.</em></h2></div><div className="layers-list">{layers.map((layer) => <a href={layer.href} className="layer-row" key={layer.href}><span className="layer-number">{layer.number}</span><span className="layer-icon">{layer.icon}</span><span className="layer-copy"><strong>{layer.title}</strong><span>{layer.text}</span></span><span className="layer-note">{layer.note}</span><span className="layer-arrow">↗</span></a>)}</div></div></section>

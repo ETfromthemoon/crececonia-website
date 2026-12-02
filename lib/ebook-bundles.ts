@@ -73,6 +73,19 @@ export function computeBundleTotal(
 
   const subtotal = items.reduce((sum, item) => sum + item.price, 0);
   const total = Math.round(subtotal * (1 - discountPercent / 100));
+  return allocateBundle(items, subtotal, total, discountPercent);
+}
+
+export function computeFixedPriceBundle(items: BundleItemInput[], total: number): BundleTotal {
+  const subtotal = items.reduce((sum, item) => sum + item.price, 0);
+  if (!items.length || subtotal <= 0 || total <= 0 || total > subtotal) {
+    throw new Error("Precio fijo de colección inválido.");
+  }
+  const discountPercent = Math.round((1 - total / subtotal) * 1000) / 10;
+  return allocateBundle(items, subtotal, total, discountPercent);
+}
+
+function allocateBundle(items: BundleItemInput[], subtotal: number, total: number, discountPercent: number): BundleTotal {
   const discountAmount = subtotal - total;
 
   let allocated = 0;

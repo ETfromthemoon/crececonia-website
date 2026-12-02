@@ -11,6 +11,8 @@ import {
   EBOOK_CATALOG,
 } from "@/lib/ebook-catalog";
 import { computeEbookTotal, isEbookFlashEligible, EBOOK_FLASH_ID } from "@/lib/ebook-promotion";
+import { FULL_COLLECTION, isFullCollection, isFullCollectionOpen } from "@/lib/full-collection";
+import { computeFixedPriceBundle } from "@/lib/ebook-bundles";
 import { getOfferIdForResources } from "@/lib/ebook-offers";
 import { captureServerEvent } from "@/lib/posthog-server";
 import { sanitizeAnalyticsAttribution, sanitizeAnalyticsDistinctId } from "@/lib/analytics-privacy";
@@ -123,13 +125,21 @@ export async function POST(request: Request) {
   }
 
   const pricingTime = Date.now();
+  const fullOffer = body.offerId === FULL_COLLECTION.id;
+  if (fullOffer && !isFullCollection(resources)) {
+    return NextResponse.json({ error: "La colección requiere sus siete ebooks." }, { status: 400 });
+  }
+  if (fullOffer && !isFullCollectionOpen(pricingTime)) {
+    return NextResponse.json({ error: "La promoción de la colección ha terminado." }, { status: 410 });
+  }
   const flashActive = isEbookFlashEligible(resources, pricingTime);
   if (flashActive && discountCode) {
     return NextResponse.json({ error: "La promoción de hoy se aplica automáticamente y no se acumula con códigos." }, { status: 400 });
   }
-  const bundle = computeEbookTotal(
-    resources.map((resource, i) => ({ resource, price: priceInfos[i].price })), pricingTime,
-  );
+  const items = resources.map((resource, i) => ({ resource, price: priceInfos[i].price }));
+  const bundle = fullOffer
+    ? computeFixedPriceBundle(items, FULL_COLLECTION.price)
+    : computeEbookTotal(items, pricingTime);
 
   let finalAmount = bundle.total;
   let appliedCode: string | undefined;
@@ -157,7 +167,7 @@ export async function POST(request: Request) {
   // libros) ahí dentro. Flow no documenta un máximo de caracteres para este
   // campo. El detalle del combo vive en ebook_pending_orders, indexado por
   // este mismo commerceOrder, y el webhook de confirmación lo lee de ahí.
-  const commerceOrder = `ebook-${Date.now()}-${randomId()}`;
+  const commerceOrder = `ebook-${Date.now()}-${fullOffer ? "full26" : ""}${randomId()}`;
 
   const pendingResources = resources.map((resource, i) => ({
     resource,
@@ -190,7 +200,7 @@ export async function POST(request: Request) {
   }
 
   const catalogEntries = resources.map((r) => getCatalogEntry(r)!);
-  const subject =
+  const subject = fullOffer ? FULL_COLLECTION.title :
     catalogEntries.length === 1
       ? catalogEntries[0].title
       : `Combo CrececonIA: ${catalogEntries.map((e) => e.title).join(" + ")}`;
@@ -206,6 +216,14 @@ export async function POST(request: Request) {
     urlReturn: `${SITE_URL}/ebook/de-cero-a-claude-en-una-semana/success`,
   };
 
+  if (fullOffer) {
+    const remainingMs = Date.parse(FULL_COLLECTION.endsAt) - Date.now();
+    if (remainingMs <= 0) {
+      await discardPendingOrder(db, commerceOrder);
+      return NextResponse.json({ error: "La promoción de la colección ha terminado." }, { status: 410 });
+    }
+    params.timeout = Math.max(1, Math.floor(remainingMs / 1000));
+  }
   const s = flowSign(params, secretKey);
 
   const formBody = new URLSearchParams(
@@ -253,7 +271,7 @@ export async function POST(request: Request) {
     );
   }
 
-  const offerId = getOfferIdForResources(resources);
+  const offerId = fullOffer ? FULL_COLLECTION.id : getOfferIdForResources(resources);
   try {
     await captureServerEvent("ebook_checkout_created", analyticsDistinctId ?? `ebook-order:${commerceOrder}`, {
       resource: resources[0],

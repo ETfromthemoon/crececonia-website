@@ -1,3 +1,4 @@
+import FullCollectionPromo from "@/components/FullCollectionPromo";
 import type { ReactNode } from "react";
 import Footer from "@/components/Footer";
 import EbookCatalogNav from "@/components/EbookCatalogNav";
@@ -16,6 +17,7 @@ export default function EbookPageFrame({ currentResource, children }: EbookPageF
       <main className="monad ebook-detail-page">
         <ResourceNav />
         <EbookCatalogNav currentResource={currentResource} />
+        <FullCollectionPromo />
         {children}
       </main>
       <Footer />

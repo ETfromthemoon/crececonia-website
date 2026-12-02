@@ -70,11 +70,12 @@ const mockFetch = vi.fn();
 vi.stubGlobal("fetch", mockFetch);
 
 import { POST } from "@/app/api/flow/confirm/route";
+import { FULL_COLLECTION } from "@/lib/full-collection";
 
 const BOOK_1 = "ebook:de-cero-a-claude-en-una-semana";
 const AGENTES = "ebook:agentes-de-ia";
 
-function flowStatus(amount = 19_440) {
+function flowStatus(amount = 19_440, commerceOrder = "ebook-123-abc123") {
   mockFetch.mockResolvedValue({
     ok: true,
     json: async () => ({
@@ -82,7 +83,7 @@ function flowStatus(amount = 19_440) {
       payer: "comprador@test.com",
       amount,
       flowOrder: 99,
-      commerceOrder: "ebook-123-abc123",
+      commerceOrder,
     }),
   });
 }
@@ -158,6 +159,22 @@ describe("POST /api/flow/confirm", () => {
     expect(mockInsert).not.toHaveBeenCalled();
     expect(mockDelete).not.toHaveBeenCalled();
     expect(mockSendEmail).not.toHaveBeenCalled();
+  });
+
+  it("entrega los siete ebooks de una colección pagada aunque la confirmación llegue después del cierre", async () => {
+    const clock = vi.spyOn(Date, "now").mockReturnValue(Date.parse(FULL_COLLECTION.endsAt) + 86_400_000);
+    try {
+      const order = "ebook-1785000000000-full26abc123";
+      flowStatus(49990, order);
+      pendingResources = FULL_COLLECTION.resources.map((resource, i) => ({ resource, tier: "regular", amount: i === 6 ? 7144 : 7141 }));
+      expect((await POST(webhook())).status).toBe(200);
+      expect(mockInsert).toHaveBeenCalledTimes(7);
+      expect(mockSendEmail).toHaveBeenCalledWith(expect.objectContaining({
+        grants: FULL_COLLECTION.resources.map(resource => ({ resource, token: "tok_pago" })),
+      }));
+      expect(mockCapture).toHaveBeenCalledWith("ebook_purchase_confirmed", `ebook-order:${order}`,
+        expect.objectContaining({ amount: 49990, offer_id: FULL_COLLECTION.id, discount_percent: 67.2, item_count: 7 }));
+    } finally { clock.mockRestore(); }
   });
 
   it("entrega el combo completo una vez, registra sus dos compras y emite un evento de orden", async () => {

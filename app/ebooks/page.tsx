@@ -1,3 +1,4 @@
+import FullCollectionPromo from "@/components/FullCollectionPromo";
 import EbookCard from "@/components/EbookCard";
 import EbookCatalogBrowser from "@/components/marketplace/EbookCatalogBrowser";
 import Navbar from "@/components/Navbar";
@@ -75,6 +76,7 @@ export default async function EbooksPage() {
     <><Navbar />
     <main className="ebook-store">
       <ResourceNav />
+      <FullCollectionPromo />
       <EbookFlashBanner active={isEbookFlashActive(pricingTime)} />
       <section className="ebook-store-hero">
         <div className="ebook-store-shell ebook-store-hero-grid">

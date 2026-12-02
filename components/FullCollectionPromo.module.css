@@ -1,0 +1,34 @@
+.ribbon, .homeRibbon {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 4px 24px;
+  padding: 12px 20px;
+  background: #d7e891;
+  color: #203428;
+  text-align: center;
+  font: 500 .88rem/1.4 var(--font-inter), sans-serif;
+}
+.homeRibbon { margin-top: 76px; }
+.ribbon a, .homeRibbon a, .popup a { text-decoration: underline; text-underline-offset: 3px; }
+.popup {
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  padding: 28px;
+  width: min(440px, calc(100% - 32px));
+  max-height: 85dvh;
+  border: 1px solid #b3bea8;
+  border-radius: 6px;
+  background: #f7f5ed;
+  color: #263b2d;
+}
+.popup::backdrop { background: #1c3328af; }
+.popup h2 { font: 500 2rem/1.1 var(--font-editorial), serif; }
+.popup p { margin-block: 14px; }
+.popup a { font-weight: 650; }
+.popup button { margin-top: 16px; min-height: 44px; cursor: pointer; }
+@media (max-width: 640px) {
+  .popup { margin: auto auto 12px; }
+}
