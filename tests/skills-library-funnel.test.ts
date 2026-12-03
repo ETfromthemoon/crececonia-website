@@ -82,6 +82,18 @@ describe("biblioteca de skills · descarga unida a la visita", () => {
     expect(properties).not.toHaveProperty("utm_campaign");
   });
 
+  it("ignora un contexto de visita demasiado grande sin bloquear la descarga", async () => {
+    const response = await download("captaclientes", {
+      distinct_id: VISITOR_ID,
+      attribution: { utm_campaign: "boveda" },
+      relleno: "x".repeat(4_000),
+    });
+    expect(response.status).toBe(200);
+    const [, distinctId, properties] = captureServerEvent.mock.calls[0];
+    expect(distinctId).not.toBe(VISITOR_ID);
+    expect(properties).not.toHaveProperty("utm_campaign");
+  });
+
   it("acepta cuerpos vacíos o inválidos sin bloquear la descarga", async () => {
     expect((await download("captaclientes")).status).toBe(200);
     expect((await download("captaclientes", "{no es json")).status).toBe(200);

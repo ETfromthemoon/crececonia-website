@@ -1,5 +1,5 @@
 "use client";
-import { useEffect, useRef } from "react";
+import { useEffect, useId, useRef } from "react";
 import { trackEvent } from "@/lib/analytics";
 import { SKOOL_BENEFITS, SKOOL_COMMUNITY_URL, type SkoolInvitePlacement } from "@/lib/community";
 
@@ -39,7 +39,10 @@ export default function SkoolInvite({
   compact?: boolean;
 }) {
   const ref = useRef<HTMLElement>(null);
+  const titleId = useId();
   const copy = COPY[placement];
+  // Distinct heading levels keep the page outline valid: the post-download note sits inside the download area.
+  const Title = compact ? "h3" : "h2";
 
   useEffect(() => {
     const node = ref.current;
@@ -70,7 +73,7 @@ export default function SkoolInvite({
   return (
     <aside
       ref={ref}
-      aria-label="Invitación a la comunidad CrececonIA en Skool"
+      aria-labelledby={titleId}
       className={compact ? "mt-4 p-4" : "p-6 sm:p-8"}
       style={{
         border: "1px solid rgba(217,179,106,0.35)",
@@ -85,12 +88,13 @@ export default function SkoolInvite({
       >
         {copy.eyebrow}
       </p>
-      <p
+      <Title
+        id={titleId}
         className={compact ? "text-base mb-1" : "text-xl sm:text-2xl mb-2"}
         style={{ color: "var(--bone)", fontFamily: "var(--font-display)", fontWeight: 400, lineHeight: 1.25 }}
       >
         {copy.title}
-      </p>
+      </Title>
       <p className="text-sm mb-4" style={{ color: "var(--ash)", fontWeight: 300 }}>
         {copy.text}
       </p>

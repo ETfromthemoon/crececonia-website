@@ -16,9 +16,15 @@ export default function SkillDownloadButton({
 }) {
   const [enviando, setEnviando] = useState(false);
   const [descargada, setDescargada] = useState(false);
+  const [ultimaUrl, setUltimaUrl] = useState("");
   const [error, setError] = useState("");
 
   async function descargar() {
+    // One counted download per page load: a repeat click re-opens the file without inflating the funnel.
+    if (descargada && ultimaUrl) {
+      window.location.href = ultimaUrl;
+      return;
+    }
     setError("");
     setEnviando(true);
     trackEvent("skill_download_requested", { slug, file_type: archivoTipo });
@@ -38,6 +44,7 @@ export default function SkillDownloadButton({
         return;
       }
       window.location.href = d.download_url;
+      setUltimaUrl(d.download_url);
       setDescargada(true);
     } catch {
       setError("Error de red");
@@ -71,11 +78,10 @@ export default function SkillDownloadButton({
       </span>
 
       {error && <p role="alert" className="text-xs mt-2" style={{ color: "rgb(248,113,113)" }}>{error}</p>}
-      {descargada && (
-        <div className="basis-full" role="status">
-          <SkoolInvite placement="skill_post_download" slug={slug} compact />
-        </div>
-      )}
+      {/* Always-mounted live region so screen readers announce the post-download message. */}
+      <div className="basis-full" role="status" aria-live="polite">
+        {descargada && <SkoolInvite placement="skill_post_download" slug={slug} compact />}
+      </div>
     </>
   );
 }

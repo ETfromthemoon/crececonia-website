@@ -258,8 +258,10 @@ export default async function SkillPage({
         </header>
 
         {/* ─── Invitación a Skool: siempre visible, la descarga sigue siendo libre ─── */}
-        <section className="mt-10">
-          <SkoolInvite placement="skill_detail" slug={s.slug} />
+        <section className="px-6 pt-2 pb-10">
+          <div className="max-w-3xl mx-auto">
+            <SkoolInvite placement="skill_detail" slug={s.slug} />
+          </div>
         </section>
 
         {/* ─── Cuándo usar / Cuándo NO usar (workflow v2) ─── */}

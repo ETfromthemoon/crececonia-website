@@ -15,8 +15,13 @@ const MAX_BODY_BYTES = 2_048;
  */
 async function visitContext(request: Request) {
   try {
+    // Skip oversized bodies before reading them; the optional context is tiny.
+    const declared = Number(request.headers.get("content-length") ?? "0");
+    if (declared > MAX_BODY_BYTES) return { distinctId: undefined, attribution: {} };
     const text = await request.text();
-    if (!text || text.length > MAX_BODY_BYTES) return { distinctId: undefined, attribution: {} };
+    if (!text || new TextEncoder().encode(text).byteLength > MAX_BODY_BYTES) {
+      return { distinctId: undefined, attribution: {} };
+    }
     const body = JSON.parse(text) as Record<string, unknown>;
     return {
       distinctId: sanitizeAnalyticsDistinctId(body.distinct_id),
