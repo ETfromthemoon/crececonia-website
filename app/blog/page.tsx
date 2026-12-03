@@ -18,7 +18,7 @@ const featured = [
 function GuideCard({ post, feature }: { post: BlogPost; feature?: (typeof featured)[number] }) {
   return (
     <a className={feature ? "guide-feature" : "guide-card"} href={`/blog/${post.slug}`}
-      aria-description={`${post.sheet.title}. ${post.sheet.result}`}
+      aria-description={[post.sheet.title, feature?.compactResult, post.sheet.result].filter(Boolean).join(". ")}
       data-blog-card={post.slug} data-position={feature ? "destacada" : "tema"}>
       <Worksheet sheet={post.sheet} miniature compactResult={feature && (feature.compactResult ?? post.sheet.result)} />
       <div className="guide-caption">
