@@ -4,6 +4,7 @@ import Footer from "@/components/Footer";
 import SkillViewTracker from "@/components/SkillViewTracker";
 import PromptDemoBox from "@/components/PromptDemoBox";
 import SkillDownloadButton from "@/components/SkillDownloadButton";
+import SkoolInvite from "@/components/SkoolInvite";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
@@ -255,6 +256,11 @@ export default async function SkillPage({
             </div>
           </div>
         </header>
+
+        {/* ─── Invitación a Skool: siempre visible, la descarga sigue siendo libre ─── */}
+        <section className="mt-10">
+          <SkoolInvite placement="skill_detail" slug={s.slug} />
+        </section>
 
         {/* ─── Cuándo usar / Cuándo NO usar (workflow v2) ─── */}
         {(cuandoUsarHtml || cuandoNoUsarHtml) && (
