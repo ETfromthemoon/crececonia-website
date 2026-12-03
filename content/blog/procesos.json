@@ -1,6 +1,26 @@
 [
   {
     "slug": "procesos-automatizar-ia-pyme",
+    "sheet": {
+      "format": "Matriz",
+      "title": "Matriz de procesos",
+      "rows": [
+        {
+          "label": "Posventa",
+          "value": "Clasificar consultas"
+        },
+        {
+          "label": "Cotizaciones",
+          "value": "Extraer productos"
+        },
+        {
+          "label": "Visitas técnicas",
+          "value": "Resumir pendientes"
+        }
+      ],
+      "result": "Primera prueba: una tarea, un responsable.",
+      "task": "Agrega una tarea de tu pyme. Escribe qué salida probarías y el nombre de quien puede validarla hoy."
+    },
     "title": "Qué procesos conviene automatizar con IA en una pyme",
     "description": "Compara tres tareas frecuentes según el dato disponible, el costo del error y el trabajo de revisión.",
     "answer": "Empieza por tareas repetidas con entradas disponibles y resultados fáciles de revisar. Clasificar consultas, preparar un borrador o resumir órdenes de trabajo permite probar el valor con poco alcance. Si el problema principal es una espera por aprobación o un dato que nadie registra, resuelve ese bloqueo primero.",
@@ -10,6 +30,26 @@
   },
   {
     "slug": "reglas-o-ia-en-una-pyme",
+    "sheet": {
+      "format": "Matriz",
+      "title": "Dos formas de leer una dirección",
+      "rows": [
+        {
+          "label": "Comuna conocida",
+          "value": "Cruzar tabla de tarifas"
+        },
+        {
+          "label": "Nombre alternativo",
+          "value": "Buscar equivalencia"
+        },
+        {
+          "label": "Dirección ambigua",
+          "value": "Pedir una precisión"
+        }
+      ],
+      "result": "La duda vuelve a quien conoce el destino.",
+      "task": "Elige cinco direcciones e identifica cuáles admiten una regla exacta y cuáles requieren una pregunta."
+    },
     "title": "¿Basta una regla de planilla o hace falta IA?",
     "description": "Una prueba con órdenes de compra para separar datos estructurados de lenguaje ambiguo.",
     "answer": "Una regla funciona bien cuando el mismo dato exige siempre la misma acción. La IA aporta cuando hay que interpretar texto con variaciones que el equipo puede resolver al leerlo. Separa ambas partes en una muestra de pedidos y mide cuántos casos quedan dudosos después de aplicar la regla más sencilla.",
@@ -19,6 +59,26 @@
   },
   {
     "slug": "piloto-clasificar-correos-posventa",
+    "sheet": {
+      "format": "Pauta",
+      "title": "Bandeja de prueba",
+      "rows": [
+        {
+          "label": "Garantía",
+          "value": "Revisar la cobertura"
+        },
+        {
+          "label": "Dirección",
+          "value": "Derivar a despacho"
+        },
+        {
+          "label": "Dos asuntos",
+          "value": "Marcar ambos motivos"
+        }
+      ],
+      "result": "Comparar etiquetas entre dos personas.",
+      "task": "Reúne mensajes anonimizados y registra en qué categorías hay desacuerdo antes de probar el clasificador."
+    },
     "title": "Cómo probar una bandeja de posventa asistida por IA",
     "description": "Una tabla de revisión para descubrir qué tipos de correo conviene derivar a una persona.",
     "answer": "Prueba la clasificación sobre correos antiguos y anonimizados antes de cambiar el reparto de trabajo. Define las categorías con el equipo, registra qué destino asignaría una persona y compara las discrepancias. Mantén una salida de revisión para correos que mezclan motivos o describen situaciones que el sistema todavía desconoce.",
@@ -28,6 +88,26 @@
   },
   {
     "slug": "cuello-de-botella-tiempo-de-espera",
+    "sheet": {
+      "format": "Secuencia",
+      "title": "El recorrido de un pedido",
+      "rows": [
+        {
+          "label": "09:00",
+          "value": "Llega la solicitud"
+        },
+        {
+          "label": "09:25",
+          "value": "Borrador listo"
+        },
+        {
+          "label": "15:25",
+          "value": "Llega la aprobación"
+        }
+      ],
+      "result": "6 horas esperando la aprobación.",
+      "task": "Toma un pedido reciente y marca cada intervalo de trabajo y cada intervalo de espera."
+    },
     "title": "¿Tu cuello de botella está en redactar o en esperar?",
     "description": "Separa tiempo de trabajo y tiempo en cola antes de automatizar una respuesta.",
     "answer": "Para saber dónde intervenir, anota cuándo llega una solicitud, cuándo alguien empieza a atenderla y cuándo queda lista para el cliente. Separa los minutos de trabajo de las horas en espera. Acelerar la redacción apenas cambia la experiencia si el pedido pasa casi todo el día esperando una autorización.",
@@ -37,6 +117,26 @@
   },
   {
     "slug": "medir-ahorro-automatizacion-pyme",
+    "sheet": {
+      "format": "Cuenta",
+      "title": "Horas recuperadas",
+      "rows": [
+        {
+          "label": "40 informes × 5 min",
+          "value": "200 min ahorrados"
+        },
+        {
+          "label": "Mantención semanal",
+          "value": "40 min"
+        },
+        {
+          "label": "Saldo preliminar",
+          "value": "160 min"
+        }
+      ],
+      "result": "2 h 40 min antes del retrabajo adicional.",
+      "task": "Repite la cuenta con el volumen de tu semana y descuenta solo las correcciones que aún no están incluidas."
+    },
     "title": "Cómo medir las horas que realmente recupera tu equipo",
     "description": "Una fórmula que descuenta revisión y retrabajo antes de dar por bueno el ahorro.",
     "answer": "Mide el tiempo manual y el asistido sobre tareas equivalentes. Incluye preparación, revisión y corrección, y multiplica la diferencia por el volumen completado. Después revisa dónde se usaron los minutos liberados. Una mejora de velocidad tiene valor operativo cuando ayuda a resolver una cola, cumplir un plazo o absorber trabajo adicional.",

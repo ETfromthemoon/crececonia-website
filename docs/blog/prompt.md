@@ -19,4 +19,6 @@ Recibe el pilar, la consulta específica, la persona lectora, la decisión que n
 
 Agrega un objeto al arreglo de content/blog del pilar correcto. Usa slug estable en minúsculas y guiones, title, description, answer, updated en formato AAAA-MM-DD y body en Markdown. El cuerpo comienza en H2 y admite párrafos, listas y tablas. Usa enlaces HTTPS o rutas internas. Reserva firstEdition para los cincuenta registros originales. Si la pregunta ya tiene respuesta, conserva el slug y mejora el cuerpo con nueva evidencia.
 
+Incluye el objeto sheet con format (Cuenta, Matriz, Archivo, Secuencia, Registro o Pauta), title, tres rows con label y value, result y task. Extrae el ejemplo del artículo, usa etiquetas breves que quepan en una tarjeta móvil y escribe en task una acción que el lector pueda hacer con su propio caso. La portada muestra una miniatura de esta ficha y la guía ofrece el ejemplo y una copia editable. Comprueba que datos, unidades y resultado coincidan en los tres formatos.
+
 Conserva pruebas de investigación y diferencia editorial en la descripción de revisión. Ejecuta npm test y npm run build, verifica HTML, canónica, enlaces, CTA y sitemap de la URL resultante. Deja la publicación a cargo de Sergio. Si falta evidencia para sostener una afirmación, recorta esa afirmación o presenta explícitamente el supuesto.

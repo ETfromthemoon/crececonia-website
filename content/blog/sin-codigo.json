@@ -1,6 +1,26 @@
 [
   {
     "slug": "implementar-ia-sin-programar",
+    "sheet": {
+      "format": "Registro",
+      "title": "Cierre de una visita",
+      "rows": [
+        {
+          "label": "Equipo",
+          "value": "Revisión realizada"
+        },
+        {
+          "label": "Repuesto",
+          "value": "Cotización sin dueño"
+        },
+        {
+          "label": "Llamada",
+          "value": "Carolina · martes"
+        }
+      ],
+      "result": "Solo la llamada tiene responsable asignada.",
+      "task": "Convierte tres notas de una visita en tareas y vuelve a la frase original para revisar cada responsable."
+    },
     "title": "Cómo empezar una implementación de IA sin saber programar",
     "description": "Un ejercicio con notas de trabajo, una plantilla y una salida que puedes comprobar a mano.",
     "answer": "Puedes implementar un primer uso de IA sin saber programar si eliges una tarea que ya conoces, preparas ejemplos y revisas el resultado antes de usarlo. Empieza con un borrador o una clasificación en las herramientas que tienes. Conecta sistemas cuando hayas comprobado que el criterio funciona y compensa el esfuerzo.",
@@ -10,6 +30,26 @@
   },
   {
     "slug": "plantilla-solicitudes-sin-codigo",
+    "sheet": {
+      "format": "Registro",
+      "title": "Pedido de imprenta",
+      "rows": [
+        {
+          "label": "Cantidad",
+          "value": "Por confirmar"
+        },
+        {
+          "label": "Tamaño",
+          "value": "Por confirmar"
+        },
+        {
+          "label": "Entrega solicitada",
+          "value": "Jueves"
+        }
+      ],
+      "result": "La terminación puede quedar por definir.",
+      "task": "Diseña los campos de un pedido y entrega un caso incompleto a la persona que hace el presupuesto."
+    },
     "title": "Cómo diseñar un formulario para que la IA reciba mejores solicitudes",
     "description": "Una plantilla corta con campos obligatorios y un ejemplo de entrada incompleta.",
     "answer": "Diseña el formulario empezando por la decisión que alguien tomará con la respuesta. Pide solo los campos necesarios para esa decisión y ofrece una opción explícita cuando el dato se desconoce. Un formulario bien armado reduce las suposiciones que después tendría que corregir el equipo al revisar una salida asistida.",
@@ -19,6 +59,26 @@
   },
   {
     "slug": "minutas-con-ia-sin-integraciones",
+    "sheet": {
+      "format": "Matriz",
+      "title": "Propuesta o acuerdo",
+      "rows": [
+        {
+          "label": "«Podría revisar»",
+          "value": "Posibilidad"
+        },
+        {
+          "label": "«Revisará el viernes»",
+          "value": "Compromiso"
+        },
+        {
+          "label": "Responsable",
+          "value": "Daniela, si está confirmado"
+        }
+      ],
+      "result": "Guarda la frase que sustenta el acta.",
+      "task": "Subraya los verbos de una minuta y separa acuerdos de ideas antes de asignar fechas."
+    },
     "title": "Cómo sacar acuerdos de una reunión sin conectar otra plataforma",
     "description": "Una pauta para transformar apuntes breves en compromisos revisables por el equipo.",
     "answer": "Puedes producir una minuta con IA sin grabar la reunión ni integrar el calendario. Toma apuntes de los acuerdos, entrega una copia autorizada y pide una tabla de acciones, responsables y fechas. Devuelve la minuta a quienes participaron para aclarar dudas antes de cargar compromisos en el sistema de trabajo.",
@@ -28,6 +88,26 @@
   },
   {
     "slug": "revisar-planilla-con-ia",
+    "sheet": {
+      "format": "Pauta",
+      "title": "Control de unidades",
+      "rows": [
+        {
+          "label": "Fila A",
+          "value": "12 cajas"
+        },
+        {
+          "label": "Fila B",
+          "value": "12 unidades"
+        },
+        {
+          "label": "Conversión",
+          "value": "Unidades por caja pendientes"
+        }
+      ],
+      "result": "Conserva subtotales por unidad.",
+      "task": "Haz una copia y comprueba cada subtipo de unidad antes de aprobar cualquier cambio de fórmula."
+    },
     "title": "Cómo revisar una planilla con IA conservando las fórmulas originales",
     "description": "Un flujo de revisión por copia para identificar filas dudosas sin alterar el registro oficial.",
     "answer": "Trabaja sobre una copia con datos ficticios o autorizados, identifica las columnas que deben conservarse y pide observaciones por fila. La primera salida puede ser una lista de anomalías con su motivo. Contrasta cada observación con la fórmula o el documento original antes de trasladar una corrección al archivo de trabajo.",
@@ -37,6 +117,26 @@
   },
   {
     "slug": "cuando-necesitas-integracion-tecnica",
+    "sheet": {
+      "format": "Secuencia",
+      "title": "Un envío repetido",
+      "rows": [
+        {
+          "label": "Primer envío",
+          "value": "Solicitud registrada"
+        },
+        {
+          "label": "Pantalla lenta",
+          "value": "Segundo clic"
+        },
+        {
+          "label": "Comprobación",
+          "value": "¿Ya existe la orden?"
+        }
+      ],
+      "result": "Un identificador por solicitud.",
+      "task": "Reproduce el doble envío con datos de prueba y registra las filas que se crean para revisión técnica."
+    },
     "title": "Cuándo un flujo sin código necesita apoyo técnico",
     "description": "Cuatro señales prácticas en permisos, duplicados, recuperación y volumen.",
     "answer": "Busca apoyo técnico cuando un error pueda repetirse a escala, varias personas modifiquen el mismo registro o el flujo dependa de permisos difíciles de administrar. El paso decisivo es describir qué ocurre al fallar una conexión. Si nadie puede reconstruir los casos pendientes, conviene resolver ese diseño antes de crecer.",

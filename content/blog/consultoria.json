@@ -1,6 +1,26 @@
 [
   {
     "slug": "elegir-consultoria-ia-chile",
+    "sheet": {
+      "format": "Pauta",
+      "title": "Dos días para cotizar",
+      "rows": [
+        {
+          "label": "Ventas",
+          "value": "Registró la solicitud"
+        },
+        {
+          "label": "Bodega",
+          "value": "Confirmó el stock"
+        },
+        {
+          "label": "Proveedor",
+          "value": "Debe identificar la espera"
+        }
+      ],
+      "result": "Pregunta qué cambiaría el plazo de entrega.",
+      "task": "Lleva las tres horas de un pedido reciente y pide al proveedor que señale dónde intervendría."
+    },
     "title": "Cómo elegir una consultoría de inteligencia artificial para empresas en Chile",
     "description": "Cinco preguntas para llevar a una reunión y distinguir qué incluye una propuesta de IA.",
     "answer": "Elige una consultoría que pueda explicar qué parte de tu operación cambiará, quién quedará a cargo y cómo comprobarán juntos el resultado. Lleva un caso de trabajo a la primera reunión. Pide que la propuesta separe diagnóstico, implementación y mantención en pesos chilenos, con un entregable verificable por etapa.",
@@ -10,6 +30,26 @@
   },
   {
     "slug": "brief-para-cotizar-ia",
+    "sheet": {
+      "format": "Registro",
+      "title": "Encargo de cotización",
+      "rows": [
+        {
+          "label": "Entrada",
+          "value": "Correo y catálogo vigente"
+        },
+        {
+          "label": "Salida",
+          "value": "Códigos, cantidades y dudas"
+        },
+        {
+          "label": "Aceptación",
+          "value": "Compras revisa cada línea"
+        }
+      ],
+      "result": "Stock y descuentos quedan fuera del encargo.",
+      "task": "Reemplaza el ejemplo por un pedido tuyo y entrega el mismo brief a quienes van a cotizar."
+    },
     "title": "El brief de una página para cotizar un proyecto de IA",
     "description": "Un encargo comparable empieza con un ejemplo de entrada, una salida y un límite de alcance.",
     "answer": "Para pedir cotizaciones comparables, entrega el mismo encargo a cada proveedor. Describe quién inicia el trabajo, qué recibe hoy el destinatario, qué falla y qué quedará fuera del piloto. Adjunta un ejemplo anonimizado que todos puedan resolver y reserva otro para evaluar las propuestas en igualdad de condiciones.",
@@ -19,6 +59,26 @@
   },
   {
     "slug": "costo-total-proyecto-ia-clp",
+    "sheet": {
+      "format": "Cuenta",
+      "title": "Presupuesto de ejemplo",
+      "rows": [
+        {
+          "label": "Inicio",
+          "value": "$600.000"
+        },
+        {
+          "label": "Operación · 3 meses",
+          "value": "$240.000"
+        },
+        {
+          "label": "Revisión · 3 meses",
+          "value": "$144.000"
+        }
+      ],
+      "result": "$984.000 CLP",
+      "task": "Cambia los supuestos en el laboratorio y contrasta el costo total con las horas que tu equipo espera recuperar."
+    },
     "title": "¿Cuánto cuesta de verdad un piloto de IA en pesos chilenos?",
     "description": "Una cuenta ilustrativa para incluir puesta en marcha, revisión humana y mantención.",
     "answer": "Calcula el costo del piloto sumando la instalación, los gastos mensuales y las horas que tu equipo dedicará a revisar resultados. Expresa todo en CLP y usa el mismo horizonte para comparar. Si hay cobros en otra moneda, deja escrito el tipo de cambio supuesto y quién absorbe su variación.",
@@ -28,6 +88,26 @@
   },
   {
     "slug": "evaluar-demo-proveedor-ia",
+    "sheet": {
+      "format": "Pauta",
+      "title": "Tres pedidos de uniformes",
+      "rows": [
+        {
+          "label": "Completo",
+          "value": "Trae talla y cantidad"
+        },
+        {
+          "label": "Ambiguo",
+          "value": "«La talla de la vez pasada»"
+        },
+        {
+          "label": "Incompleto",
+          "value": "Despacho sin comuna"
+        }
+      ],
+      "result": "Comprueba qué pregunta hace el sistema.",
+      "task": "Anota la respuesta esperada para cada pedido antes de mostrar los tres ejemplos al proveedor."
+    },
     "title": "Qué pedir en una demostración de IA para tu empresa",
     "description": "Una pauta para probar un caso habitual, una excepción y una entrada incompleta.",
     "answer": "Pide al proveedor que ejecute un caso nuevo delante de la persona que hará el trabajo. Prepara una entrada habitual, una ambigua y otra con un dato ausente. Evalúa por separado la utilidad de la salida, la forma en que comunica sus límites y el tiempo necesario para corregirla.",
@@ -37,6 +117,26 @@
   },
   {
     "slug": "entrega-proyecto-ia-proveedor",
+    "sheet": {
+      "format": "Registro",
+      "title": "Acta de traspaso",
+      "rows": [
+        {
+          "label": "Conexión",
+          "value": "Responsable de la cuenta"
+        },
+        {
+          "label": "Tarifas",
+          "value": "Fuente y fecha de vigencia"
+        },
+        {
+          "label": "Excepción",
+          "value": "Producto fuera de catálogo"
+        }
+      ],
+      "result": "El operador debe poder retomar el pedido.",
+      "task": "Pide a un compañero que use la guía sin ayuda y anota en qué paso tuvo que llamar al proveedor."
+    },
     "title": "Qué debe quedar en tus manos al cerrar una consultoría de IA",
     "description": "Un ensayo de traspaso para comprobar accesos, operación y recuperación del proceso.",
     "answer": "Una consultoría termina bien cuando tu equipo puede operar el flujo, reconocer una falla y volver al procedimiento anterior. Acuerda los entregables antes de contratar. Reserva la última reunión para que una persona de tu empresa ejecute un caso nuevo usando la documentación y sus propios accesos.",

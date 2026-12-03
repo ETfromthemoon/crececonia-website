@@ -1,6 +1,26 @@
 [
   {
     "slug": "empezar-claude-code-paso-a-paso",
+    "sheet": {
+      "format": "Archivo",
+      "title": "De pedido a resumen",
+      "rows": [
+        {
+          "label": "pedidos.txt",
+          "value": "Ana pide cinco cajas"
+        },
+        {
+          "label": "resumen.md",
+          "value": "Ana · 5 cajas"
+        },
+        {
+          "label": "Dato pendiente",
+          "value": "Cantidad de Marta"
+        }
+      ],
+      "result": "Una línea de origen por cada dato.",
+      "task": "Crea el archivo de tres pedidos, genera el resumen y comprueba que Marta siga con cantidad pendiente."
+    },
     "title": "Cómo empezar a usar Claude Code paso a paso con una carpeta de prueba",
     "description": "Una primera sesión para leer un archivo, pedir un cambio pequeño y comprobar el resultado.",
     "answer": "Para empezar con Claude Code, instala la versión indicada para tu sistema en la guía oficial, inicia sesión y abre una carpeta de práctica. Pídele que lea un archivo pequeño, proponga un cambio y espere tu aprobación. Comprueba el resultado en el archivo antes de darle una tarea mayor.",
@@ -10,6 +30,26 @@
   },
   {
     "slug": "carpeta-practica-claude-code",
+    "sheet": {
+      "format": "Archivo",
+      "title": "Carpeta de práctica",
+      "rows": [
+        {
+          "label": "solicitud.txt",
+          "value": "Tres cajas azules, dos verdes"
+        },
+        {
+          "label": "catalogo.csv",
+          "value": "Color y código"
+        },
+        {
+          "label": "aceptacion.txt",
+          "value": "Una fila por producto"
+        }
+      ],
+      "result": "Salida nueva: respuesta.md.",
+      "task": "Crea los tres archivos y verifica que la salida conserve los originales y marque la fecha ambigua."
+    },
     "title": "Qué archivos poner en tu primera carpeta de Claude Code",
     "description": "Un pequeño pedido ficticio que se puede revisar sin abrir los documentos del negocio.",
     "answer": "Arma una carpeta con una entrada ficticia, una pauta de aceptación y un lugar para la salida. Usa un problema que conozcas lo suficiente para detectar un error a simple vista. Esto permite aprender cómo trabaja Claude Code sin poner el correo, el catálogo ni los documentos reales de la empresa en la prueba.",
@@ -19,6 +59,26 @@
   },
   {
     "slug": "pedir-plan-antes-editar-claude-code",
+    "sheet": {
+      "format": "Secuencia",
+      "title": "Un catálogo en dos turnos",
+      "rows": [
+        {
+          "label": "Primero",
+          "value": "Leer y describir"
+        },
+        {
+          "label": "Duda",
+          "value": "Caja de seis o de doce"
+        },
+        {
+          "label": "Después",
+          "value": "Probar sobre tres filas"
+        }
+      ],
+      "result": "Usa un dato estable para la presentación.",
+      "task": "Elige dos productos con el mismo nombre. Comprueba que la regla propuesta los distingue aunque tengan el mismo precio."
+    },
     "title": "Cómo pedirle un plan a Claude Code antes de editar",
     "description": "Un encargo en dos turnos para revisar alcance y efectos antes del primer cambio.",
     "answer": "Pide un plan cuando conoces el resultado deseado pero todavía quieres revisar cómo se alcanzará. Identifica el archivo de partida, explica qué debe conservarse y solicita una propuesta de pasos y comprobaciones. Autoriza después una modificación acotada y compara lo que cambió con lo que habías acordado.",
@@ -28,6 +88,26 @@
   },
   {
     "slug": "revisar-cambios-claude-code",
+    "sheet": {
+      "format": "Pauta",
+      "title": "Revisión de un cambio",
+      "rows": [
+        {
+          "label": "Encabezado",
+          "value": "Neto → precio neto"
+        },
+        {
+          "label": "Valor decimal",
+          "value": "Conservar precisión"
+        },
+        {
+          "label": "Fila vacía",
+          "value": "Conservar el vacío"
+        }
+      ],
+      "result": "Aprueba después de contrastar el diff.",
+      "task": "Toma una lista de prueba y revisa esos tres lugares en la diferencia antes de aceptar la edición."
+    },
     "title": "Cómo revisar un cambio de Claude Code antes de aceptarlo",
     "description": "Una lectura práctica de las diferencias con una lista de precios ficticia.",
     "answer": "Revisa primero qué archivos cambiaron y después el contenido de cada diferencia. Contrasta una fila habitual, una excepción y una que debía quedar intacta. Si trabajas en un proyecto Git, usa su vista de diferencias y comprueba también los archivos nuevos. Un resumen del asistente sirve para orientarte durante esa revisión.",
@@ -37,6 +117,26 @@
   },
   {
     "slug": "instrucciones-proyecto-claude-md",
+    "sheet": {
+      "format": "Archivo",
+      "title": "Instrucciones del proyecto",
+      "rows": [
+        {
+          "label": "Fuente",
+          "value": "catalogo.csv"
+        },
+        {
+          "label": "Destino",
+          "value": "borradores/"
+        },
+        {
+          "label": "Sin coincidencia",
+          "value": "Marcar para revisión"
+        }
+      ],
+      "result": "Conserva el código del fabricante.",
+      "task": "Pide a otra persona que use CLAUDE.md para clasificar dos productos parecidos y anota lo que tuvo que preguntar."
+    },
     "title": "Qué escribir en CLAUDE.md para trabajar con tu equipo",
     "description": "Una guía breve del proyecto que otro compañero puede mantener y poner a prueba.",
     "answer": "Escribe en CLAUDE.md las convenciones estables que alguien necesitaría al incorporarse al proyecto. Incluye la fuente de datos válida, dónde se guardan las salidas y cómo se comprueba un resultado. Mantén los encargos de una sola ocasión en la conversación y revisa el archivo cuando cambie la forma de trabajar.",

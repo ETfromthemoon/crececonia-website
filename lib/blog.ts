@@ -9,6 +9,16 @@ import sinCodigo from "@/content/blog/sin-codigo.json";
 import auditoria from "@/content/blog/auditoria.json";
 import claudeEmpresas from "@/content/blog/claude-empresas.json";
 
+export type WorkbookSheet = {
+  format: string;
+  title: string;
+  rows: { label: string; value: string }[];
+  result: string;
+  task: string;
+};
+
+export const COST_ARTICLE = "costo-total-proyecto-ia-clp";
+
 export type BlogPost = {
   slug: string;
   title: string;
@@ -17,6 +27,7 @@ export type BlogPost = {
   updated: string;
   firstEdition?: boolean;
   body: string;
+  sheet: WorkbookSheet;
 };
 
 const destinations = {

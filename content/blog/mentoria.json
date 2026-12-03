@@ -1,6 +1,26 @@
 [
   {
     "slug": "mentoria-ia-empresas-o-curso",
+    "sheet": {
+      "format": "Matriz",
+      "title": "La decisión del lunes",
+      "rows": [
+        {
+          "label": "Aprender una fórmula",
+          "value": "Practicar con una guía"
+        },
+        {
+          "label": "Devolución parcial",
+          "value": "Acordar un criterio"
+        },
+        {
+          "label": "Tres sucursales",
+          "value": "Probar la misma regla"
+        }
+      ],
+      "result": "Define quién ejecutará el cambio.",
+      "task": "Escoge una tarea y separa lo que puedes practicar solo de la decisión que requiere a otro responsable."
+    },
     "title": "Mentoría de inteligencia artificial para empresas o curso grabado: cómo elegir",
     "description": "Decide según quién hará el trabajo, qué decisiones requieren contexto y cuánto tiempo hay para practicar.",
     "answer": "Elige mentoría si tu equipo ya tiene un problema concreto, tiempo semanal para ejecutar y decisiones que requieren contexto. Un curso grabado sirve cuando la principal brecha es aprender una técnica a tu ritmo. Si nadie podrá realizar la implementación, compara una tercera ruta antes de comprometer presupuesto.",
@@ -10,6 +30,26 @@
   },
   {
     "slug": "objetivo-90-dias-mentoria-ia",
+    "sheet": {
+      "format": "Secuencia",
+      "title": "Una meta verificable",
+      "rows": [
+        {
+          "label": "Entrada",
+          "value": "Solicitud por correo"
+        },
+        {
+          "label": "Entrega",
+          "value": "Cotización estándar"
+        },
+        {
+          "label": "Prueba",
+          "value": "Revisar líneas contra catálogo"
+        }
+      ],
+      "result": "La responsable comercial demuestra el flujo.",
+      "task": "Reescribe tu meta con una entrada real, una persona que la ejecute y una prueba de aceptación."
+    },
     "title": "Cómo formular un objetivo de 90 días para una mentoría de IA",
     "description": "Una frase para conectar proceso, responsable, punto de partida y prueba final.",
     "answer": "Formula un objetivo que describa qué podrá hacer tu equipo al final del período y cómo lo demostrará. Identifica un proceso, una persona responsable y una medida de partida. Acuerda una meta que quepa en el tiempo disponible y reserva una prueba final con material que el equipo aún no haya trabajado.",
@@ -19,6 +59,26 @@
   },
   {
     "slug": "primera-sesion-mentoria-ia",
+    "sheet": {
+      "format": "Archivo",
+      "title": "Carpeta para la sesión",
+      "rows": [
+        {
+          "label": "Muestra",
+          "value": "Tres correos ficticios"
+        },
+        {
+          "label": "Criterio",
+          "value": "Documentos esperados"
+        },
+        {
+          "label": "Referencia",
+          "value": "Ficha aprobada"
+        }
+      ],
+      "result": "Salir con una prueba y un responsable.",
+      "task": "Prepara una carpeta anonimizada y escribe qué paso consume más tiempo al recibir una solicitud."
+    },
     "title": "Qué llevar a la primera sesión de mentoría de IA",
     "description": "Una muestra de trabajo vale más que un inventario completo de herramientas.",
     "answer": "Lleva un ejemplo de la tarea que quieres mejorar, la salida que hoy considera correcta tu equipo y el punto donde necesita ayuda. Agrega el nombre del responsable y una noción de frecuencia. Con esos elementos la primera sesión puede terminar con un experimento concreto que puedas ejecutar durante la semana.",
@@ -28,6 +88,26 @@
   },
   {
     "slug": "seguimiento-semanal-mentoria-ia",
+    "sheet": {
+      "format": "Registro",
+      "title": "Bitácora de garantías",
+      "rows": [
+        {
+          "label": "Muestra",
+          "value": "Siete consultas"
+        },
+        {
+          "label": "Correctas",
+          "value": "Cinco fechas de compra"
+        },
+        {
+          "label": "Corrección",
+          "value": "Dos fechas de despacho"
+        }
+      ],
+      "result": "Paula revisa el documento de origen.",
+      "task": "Escribe una fila con muestra, fallo observado y la siguiente comprobación que asumirá una persona."
+    },
     "title": "Una bitácora semanal para saber si la mentoría mueve el proceso",
     "description": "Registra un ejemplo probado, una decisión pendiente y un responsable para la siguiente sesión.",
     "answer": "Lleva una bitácora con el encargo de la semana, la evidencia producida y la decisión que esa evidencia permite tomar. Adjunta una entrada y su salida revisada. El registro debe ser lo bastante breve para actualizarlo al terminar la tarea y lo bastante concreto para que otra persona entienda el bloqueo.",
@@ -37,6 +117,26 @@
   },
   {
     "slug": "cerrar-mentoria-autonomia-equipo",
+    "sheet": {
+      "format": "Pauta",
+      "title": "Ensayo de relevo",
+      "rows": [
+        {
+          "label": "Caso habitual",
+          "value": "Dos artículos parecidos"
+        },
+        {
+          "label": "Excepción",
+          "value": "Sin equivalente en catálogo"
+        },
+        {
+          "label": "Evidencia",
+          "value": "Explicar la elección"
+        }
+      ],
+      "result": "Quien hizo la guía observa en silencio.",
+      "task": "Entrega la guía a otra persona y marca dónde tuvo que preguntar para resolver cada pedido."
+    },
     "title": "Cómo saber si tu equipo ya puede seguir sin mentoría",
     "description": "Una prueba de relevo para comprobar criterio, documentación y autonomía.",
     "answer": "Tu equipo puede seguir por su cuenta cuando una segunda persona logra repetir el flujo, explicar sus decisiones y resolver una excepción habitual sin ayuda del mentor. Evalúa esa autonomía con un caso nuevo. Deja documentados el criterio de aceptación, la persona a quien escalar dudas y la próxima fecha de revisión.",

@@ -1,6 +1,26 @@
 [
   {
     "slug": "claude-para-empresas-guia-espanol",
+    "sheet": {
+      "format": "Secuencia",
+      "title": "Cinco días de práctica",
+      "rows": [
+        {
+          "label": "Lunes y martes",
+          "value": "Elegir tarea y redactar"
+        },
+        {
+          "label": "Miércoles y jueves",
+          "value": "Probar y hacer el relevo"
+        },
+        {
+          "label": "Viernes",
+          "value": "Comparar correcciones"
+        }
+      ],
+      "result": "Una tarea que otra persona puede repetir.",
+      "task": "Reserva un ejemplo ambiguo para mitad de semana y acuerda qué anotarás al entregar la tarea a otro operador."
+    },
     "title": "Claude para empresas: guía en español para la primera semana",
     "description": "Cinco jornadas para pasar de un uso individual a una tarea que otro compañero pueda repetir.",
     "answer": "Para introducir Claude en una empresa, dedica la primera semana a una tarea frecuente que alguien pueda revisar, como resumir una visita o preparar una ficha de producto. Trabaja con ejemplos autorizados, acuerda el formato de salida y prueba con una segunda persona. Al final decide si el método merece adoptarse.",
@@ -10,6 +30,26 @@
   },
   {
     "slug": "contexto-para-claude-empresa",
+    "sheet": {
+      "format": "Registro",
+      "title": "Contexto de posventa",
+      "rows": [
+        {
+          "label": "Hecho",
+          "value": "Llegó una pieza menos"
+        },
+        {
+          "label": "Política",
+          "value": "Completar si hay stock"
+        },
+        {
+          "label": "Dato pendiente",
+          "value": "Código de la pieza"
+        }
+      ],
+      "result": "La fecha depende de bodega.",
+      "task": "Prepara un borrador y subraya cualquier compromiso que todavía dependa de una confirmación."
+    },
     "title": "Qué contexto darle a Claude para que el borrador sirva al negocio",
     "description": "Una ficha de cuatro campos para reducir ambigüedad sin compartir archivos de más.",
     "answer": "Dale a Claude el contexto mínimo que permite tomar la decisión correcta: destinatario, propósito, datos de referencia y límites del encargo. Incluye un ejemplo de respuesta aceptable y explica qué hacer ante información incompleta. Antes de adjuntar documentos, revisa cuáles están autorizados y qué partes realmente necesita la tarea.",
@@ -19,6 +59,26 @@
   },
   {
     "slug": "claude-comparar-propuestas-proveedores",
+    "sheet": {
+      "format": "Matriz",
+      "title": "Ofertas de mantención",
+      "rows": [
+        {
+          "label": "Unidad de cobro",
+          "value": "Visita o mes"
+        },
+        {
+          "label": "Cobertura",
+          "value": "Repuestos y exclusiones"
+        },
+        {
+          "label": "Dato ausente",
+          "value": "Por consultar"
+        }
+      ],
+      "result": "Cada celda remite al párrafo de origen.",
+      "task": "Toma dos ofertas y redacta una pregunta para cada diferencia que impida comparar el costo."
+    },
     "title": "Cómo usar Claude para comparar propuestas de proveedores",
     "description": "Una matriz que conserva moneda, exclusiones y respaldo para cada dato.",
     "answer": "Usa Claude para preparar una matriz de comparación cuando varias cotizaciones describen servicios parecidos con formatos distintos. Define primero las columnas que importan para tu compra y exige una referencia para cada dato. Verifica moneda, período e impuestos en el original antes de comparar los montos o recomendar una adjudicación.",
@@ -28,6 +88,26 @@
   },
   {
     "slug": "claude-manual-operativo",
+    "sheet": {
+      "format": "Secuencia",
+      "title": "Recepción de bultos",
+      "rows": [
+        {
+          "label": "Entrada",
+          "value": "Orden de compra"
+        },
+        {
+          "label": "Revisión",
+          "value": "Contrastar cantidad y código"
+        },
+        {
+          "label": "Diferencia",
+          "value": "Registrar y esperar a compras"
+        }
+      ],
+      "result": "La instrucción tiene persona y acción.",
+      "task": "Entrega dos bultos de muestra y la orden a un compañero. Anota si puede aplicar la regla sin preguntar."
+    },
     "title": "Cómo convertir notas dispersas en un manual operativo con Claude",
     "description": "Una guía para separar el procedimiento vigente de los atajos personales.",
     "answer": "Pide a Claude un primer manual usando notas autorizadas y un caso de trabajo resuelto. Separa los pasos obligatorios, las decisiones que dependen del contexto y las preguntas abiertas. Después entrega el borrador a una persona que no participó en su elaboración y observa dónde necesita ayuda para completar la tarea.",
@@ -37,6 +117,26 @@
   },
   {
     "slug": "claude-informe-semanal-operaciones",
+    "sheet": {
+      "format": "Cuenta",
+      "title": "Tasa de reclamos",
+      "rows": [
+        {
+          "label": "Semana anterior",
+          "value": "4 de 80 pedidos"
+        },
+        {
+          "label": "Semana actual",
+          "value": "5 de 125 pedidos"
+        },
+        {
+          "label": "Tasa",
+          "value": "Del 5 % al 4 %"
+        }
+      ],
+      "result": "Más reclamos, menor proporción.",
+      "task": "Conserva numerador y denominador junto a cada porcentaje y verifica ambos en la planilla."
+    },
     "title": "Cómo preparar un informe semanal con Claude y comprobar las cifras",
     "description": "Una revisión de totales y denominadores antes de compartir el resumen de gestión.",
     "answer": "Usa Claude para redactar el informe a partir de una tabla de cifras ya revisadas. Identifica el período, la unidad de medida y la comparación válida antes de pedir conclusiones. Contrasta cada número con la fuente y separa los hechos observados de las hipótesis que el equipo tendrá que investigar.",

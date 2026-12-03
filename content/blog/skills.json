@@ -1,6 +1,26 @@
 [
   {
     "slug": "diferencia-prompt-skill-claude",
+    "sheet": {
+      "format": "Matriz",
+      "title": "Una minuta repetible",
+      "rows": [
+        {
+          "label": "Prompt de hoy",
+          "value": "Notas de esta visita"
+        },
+        {
+          "label": "Regla de la skill",
+          "value": "Separar acuerdos y pendientes"
+        },
+        {
+          "label": "Dato ausente",
+          "value": "Marcar responsable pendiente"
+        }
+      ],
+      "result": "La siguiente visita cambia los apuntes.",
+      "task": "Subraya qué parte de tu instrucción cambiaría mañana y qué regla debe seguir igual para todo el equipo."
+    },
     "title": "¿Cuál es la diferencia entre un prompt y una skill en Claude?",
     "description": "Un encargo de hoy y un método para repetirlo con el próximo cliente.",
     "answer": "Un prompt expresa lo que necesitas en una conversación. Una skill reúne instrucciones y, cuando hace falta, ejemplos o archivos para repetir un método. Si dos personas deben obtener cotizaciones con el mismo criterio y la misma estructura, vale la pena escribir la skill y probarla con casos que ambas conozcan.",
@@ -10,6 +30,26 @@
   },
   {
     "slug": "convertir-prompt-en-skill",
+    "sheet": {
+      "format": "Archivo",
+      "title": "Ficha de producto",
+      "rows": [
+        {
+          "label": "Variable",
+          "value": "Nombre y materiales"
+        },
+        {
+          "label": "Regla",
+          "value": "Conservar la unidad de origen"
+        },
+        {
+          "label": "Excepción",
+          "value": "Medida pendiente"
+        }
+      ],
+      "result": "Prueba la skill con una medida ausente.",
+      "task": "Copia una instrucción que ya uses y conviértela en una regla estable con un ejemplo incompleto."
+    },
     "title": "Cómo convertir un prompt que ya funciona en una skill",
     "description": "Separa lo que cambia en cada encargo del criterio que debe sobrevivir al siguiente.",
     "answer": "Convierte un prompt en skill cuando ya puedas explicar por qué funcionó. Separa el material que cambia, las decisiones que siempre tomas igual y el formato que alguien revisa. Prueba el método con una entrada nueva antes de compartirlo. La primera versión puede resolver una sola tarea de principio a fin.",
@@ -19,6 +59,26 @@
   },
   {
     "slug": "escribir-descripcion-skill",
+    "sheet": {
+      "format": "Pauta",
+      "title": "¿Cuándo se activa?",
+      "rows": [
+        {
+          "label": "Entrada",
+          "value": "Solicitud de precio"
+        },
+        {
+          "label": "Trabajo",
+          "value": "Cotizar con el catálogo"
+        },
+        {
+          "label": "Otra tarea",
+          "value": "Revisar oferta ya escrita"
+        }
+      ],
+      "result": "La descripción nombra entrada y tarea.",
+      "task": "Prueba la descripción con tres frases habituales de ventas y apunta si eligió la skill que esperabas."
+    },
     "title": "Cómo escribir una descripción que ayude a elegir la skill correcta",
     "description": "Un ejercicio para distinguir la preparación de una cotización de la revisión comercial.",
     "answer": "Describe una skill por la tarea que resuelve y las señales que indican cuándo usarla. Nombra el documento que recibe y la salida que entrega. Luego prueba con un pedido cercano que corresponda a otra skill. Una descripción demasiado amplia puede confundir dos trabajos que ocurren en la misma área.",
@@ -28,6 +88,26 @@
   },
   {
     "slug": "probar-skill-con-casos",
+    "sheet": {
+      "format": "Matriz",
+      "title": "Prueba de minutas",
+      "rows": [
+        {
+          "label": "Acuerdo",
+          "value": "Conservar quién y cuándo"
+        },
+        {
+          "label": "Sin responsable",
+          "value": "Marcar como pendiente"
+        },
+        {
+          "label": "Idea descartada",
+          "value": "Excluir de compromisos"
+        }
+      ],
+      "result": "Tres entradas con salida esperada.",
+      "task": "Escribe cada resultado esperado antes de ejecutar la skill y registra cualquier compromiso inventado."
+    },
     "title": "Tres casos para evaluar una skill antes de compartirla",
     "description": "Construye una pequeña prueba que revele resultados correctos y errores silenciosos.",
     "answer": "Evalúa la skill con un caso común, uno incompleto y otro que se parece a la tarea pero queda fuera de su alcance. Para cada entrada escribe de antemano qué debe conservar, qué puede transformar y cuándo corresponde pedir ayuda. La prueba gana valor cuando otro compañero puede corregirla por su cuenta.",
@@ -37,6 +117,26 @@
   },
   {
     "slug": "mantener-skills-equipo",
+    "sheet": {
+      "format": "Registro",
+      "title": "Cambio de descuento",
+      "rows": [
+        {
+          "label": "Antes",
+          "value": "Desde diez unidades"
+        },
+        {
+          "label": "Ahora",
+          "value": "Según familia de producto"
+        },
+        {
+          "label": "Prueba",
+          "value": "Igual volumen, dos familias"
+        }
+      ],
+      "result": "Guarda la política que respalda la versión.",
+      "task": "Anota la vigencia de la regla y deja dos cotizaciones de prueba para quien mantendrá la skill."
+    },
     "title": "Quién mantiene una skill cuando cambia el proceso",
     "description": "Un registro corto para versionar criterios sin perder la última salida aprobada.",
     "answer": "Asigna a cada skill una persona que conozca el proceso y pueda aprobar cambios. Guarda la fecha, el motivo y el ejemplo que justificó cada versión. Cuando cambie una regla comercial, comprueba quién usa la skill, qué salidas antiguas siguen vigentes y cómo identificar resultados producidos con el criterio anterior.",

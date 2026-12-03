@@ -1,6 +1,26 @@
 [
   {
     "slug": "automatizar-prospeccion-clientes-ia",
+    "sheet": {
+      "format": "Registro",
+      "title": "Ficha de una tienda",
+      "rows": [
+        {
+          "label": "Territorio",
+          "value": "Despacho en el Biobío"
+        },
+        {
+          "label": "Señal",
+          "value": "Catálogo de fabricación propia"
+        },
+        {
+          "label": "Evidencia",
+          "value": "Página que muestra el producto"
+        }
+      ],
+      "result": "Revisar el encaje antes del contacto.",
+      "task": "Toma una empresa de la lista y comprueba territorio, señal y fuente antes de aceptar el registro."
+    },
     "title": "Cómo automatizar la prospección de clientes con IA usando Captaclientes",
     "description": "Del perfil de cliente ideal a una lista con evidencia que ventas puede revisar.",
     "answer": "Para automatizar la prospección de clientes con IA, define primero qué empresa merece la investigación y qué señal demostraría que encaja. Captaclientes ayuda a encontrar prospectos, priorizarlos y preparar mensajes. Conserva la fuente de cada señal y deja la decisión de contacto en manos de quien conoce la oferta.",
@@ -10,6 +30,26 @@
   },
   {
     "slug": "perfil-cliente-ideal-prospeccion",
+    "sheet": {
+      "format": "Pauta",
+      "title": "Perfil observable",
+      "rows": [
+        {
+          "label": "Oferta",
+          "value": "Instalar estanterías"
+        },
+        {
+          "label": "Señal",
+          "value": "Anuncio de nueva bodega"
+        },
+        {
+          "label": "Duda",
+          "value": "¿Sigue abierta la instalación?"
+        }
+      ],
+      "result": "Guarda fecha y territorio atendible.",
+      "task": "Escribe la señal que cualquiera del equipo podría verificar y una pregunta para confirmar su vigencia."
+    },
     "title": "Cómo definir a quién buscar antes de pedirle prospectos a la IA",
     "description": "Una ficha de cliente ideal con señales públicas y razones para descartar una empresa.",
     "answer": "Define tu cliente ideal con condiciones que otra persona pueda comprobar. Vincula cada condición a la oferta que vendes y agrega una razón clara para descartar empresas. La combinación de sector, forma de operar y necesidad observable produce una búsqueda más útil que una descripción amplia como «pymes innovadoras de Chile».",
@@ -19,6 +59,26 @@
   },
   {
     "slug": "verificar-lista-prospectos-ia",
+    "sheet": {
+      "format": "Registro",
+      "title": "Evidencia comercial",
+      "rows": [
+        {
+          "label": "Fuente",
+          "value": "Catálogo de muebles"
+        },
+        {
+          "label": "Observación",
+          "value": "Ocho líneas sin medidas"
+        },
+        {
+          "label": "Hipótesis",
+          "value": "Posible necesidad de fichas"
+        }
+      ],
+      "result": "La observación se puede volver a comprobar.",
+      "task": "Añade URL exacta y fecha. Revisa si dos sucursales toman sus decisiones de compra por separado."
+    },
     "title": "Cómo verificar una lista de prospectos generada con IA",
     "description": "Una tabla de evidencia para separar empresas confirmadas, dudosas y duplicadas.",
     "answer": "Verifica cada prospecto contra una fuente que puedas volver a abrir. Comprueba que el nombre comercial, la actividad y la señal de encaje correspondan a la misma empresa. Registra la fecha de revisión y una duda pendiente. Si solo encuentras una mención genérica, deja esa fila fuera de la lista de contacto.",
@@ -28,6 +88,26 @@
   },
   {
     "slug": "priorizar-prospectos-con-senales",
+    "sheet": {
+      "format": "Matriz",
+      "title": "Orden de revisión",
+      "rows": [
+        {
+          "label": "Cuenta Norte",
+          "value": "Revisar primero"
+        },
+        {
+          "label": "Cuenta Centro",
+          "value": "Actualizar la fuente"
+        },
+        {
+          "label": "Cuenta Sur",
+          "value": "Archivar por territorio"
+        }
+      ],
+      "result": "Registra la decisión de ventas.",
+      "task": "Clasifica tres cuentas con el mismo criterio y anota qué evidencia te haría cambiar el orden."
+    },
     "title": "Cómo priorizar prospectos sin inventar intención de compra",
     "description": "Ordena cuentas por encaje, vigencia y evidencia disponible.",
     "answer": "Prioriza las empresas que encajan con tu oferta, muestran una señal reciente y tienen una fuente confiable. Evalúa esas dimensiones por separado para que ventas sepa por qué revisar una cuenta. Una apertura de sucursal justifica una conversación exploratoria. Solo el contacto con la empresa puede confirmar presupuesto, necesidad y calendario.",
@@ -37,6 +117,26 @@
   },
   {
     "slug": "mensaje-comercial-desde-evidencia",
+    "sheet": {
+      "format": "Secuencia",
+      "title": "Del catálogo al mensaje",
+      "rows": [
+        {
+          "label": "Observación",
+          "value": "Nueva colección de mesas"
+        },
+        {
+          "label": "Oferta",
+          "value": "Fotografía de productos"
+        },
+        {
+          "label": "Pregunta",
+          "value": "¿Tienen resueltas las imágenes?"
+        }
+      ],
+      "result": "Revisar el catálogo antes de enviar.",
+      "task": "Redacta una pregunta que el destinatario pueda responder sin dar por hecho que tiene un problema."
+    },
     "title": "Cómo convertir una señal comercial en un primer mensaje útil",
     "description": "Un borrador breve que distingue lo observado de lo que falta preguntar.",
     "answer": "Escribe el primer mensaje a partir de un hecho público y una pregunta que la empresa pueda contestar con facilidad. Explica qué ofreces en una frase y permite que el destinatario indique si tiene sentido conversar. Revisa la evidencia antes de enviar para evitar presentarte con una necesidad que nadie manifestó.",

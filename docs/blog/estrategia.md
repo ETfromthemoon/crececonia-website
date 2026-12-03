@@ -23,7 +23,7 @@ Los pilares son hipótesis editoriales propuestas por Sergio. El volumen de bús
 
 ## Lectura y copywriting
 
-La portada del blog permite saltar directamente al tema. Cada artículo resuelve una pregunta desde el titular y el primer párrafo, deja un objeto de trabajo que el lector pueda usar y termina con una acción. Se mantiene la identidad de la web con su cabecera y pie, papel claro, acentos verdes, tipografía editorial y una muestra real del ebook.
+El Cuaderno de trabajo abre con tres fichas: presupuesto del piloto, matriz de procesos y primera sesión con Claude Code. Después se puede explorar el catálogo por tema. La tarjeta anticipa un recurso del artículo. Dentro se muestra un ejemplo resuelto en texto legible sobre papel, una consigna para adaptarlo y una ficha editable descargable. El artículo de costos añade un laboratorio para variar el plazo y los supuestos en CLP.
 
 - Escribe en español de Chile con verbos que nombren el trabajo. «Compara dos cotizaciones en CLP» permite anticipar el contenido. Un título como «Revoluciona tu empresa» oculta el entregable.
 - Responde en 40–60 palabras bajo la H1. Usa esa extensión como regla de edición interna. Explica después el criterio, el límite y cómo comprobar el resultado.
@@ -46,6 +46,8 @@ Para verificar el lote tras el despliegue, ejecutar `npm run blog:verificar -- -
 ## Analítica y decisiones
 
 El tablero de PostHog contiene vistas por artículo, origen de las vistas y clics de cierre. El filtro compartido exige el host www.crececonia.cl y page_type = blog_article. El índice utiliza blog. El evento ecosystem_page_view incluye route y referrer_host cuando el navegador informa procedencia. ecosystem_cta_clicked incluye source = blog_article y cta = blog_routes, blog_ebook o blog_mentoring. La captura respeta los controles de privacidad existentes. [Tablero de PostHog](https://us.posthog.com/project/533562/dashboard/2451046).
+
+Para comparar la elección en portada, filtra por host de producción y page_type = blog. Crea un embudo por sesión con blog_card_viewed y luego blog_card_opened, conservando article_slug y placement en ambos pasos. La impresión se registra cuando al menos la mitad de la tarjeta entra en pantalla. La ubicación distingue las lecturas destacadas de las fichas dentro de un tema. Los valores ingresados en el laboratorio quedan en el navegador.
 
 1. **Tras publicar.** Abrir en producción una URL de cada ruta de cierre con una sesión que permita analítica. Comprobar vista y clic en PostHog con host, ruta y etiquetas correctos. Registrar el ensayo para excluirlo del análisis comercial. No crear compras ni solicitudes ficticias.
 2. **Cada semana.** Comparar ventanas equivalentes y mostrar numeradores y denominadores. Diferenciar sesiones con visita, sesiones que hicieron clic después de la lectura y resultados posteriores del formulario o compra. Para la tasa de avance usar sesiones con ambos eventos en orden / sesiones con visita. Los tres gráficos del tablero muestran conteos de eventos. Un clic es interés y la venta requiere confirmación del flujo de pago.

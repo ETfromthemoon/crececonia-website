@@ -1,6 +1,26 @@
 [
   {
     "slug": "auditar-proceso-antes-automatizar-ia",
+    "sheet": {
+      "format": "Pauta",
+      "title": "Auditoría en tres pasos",
+      "rows": [
+        {
+          "label": "Bases",
+          "value": "Fuente, dueño y muestra"
+        },
+        {
+          "label": "Procesos",
+          "value": "Decisiones y excepciones"
+        },
+        {
+          "label": "IA",
+          "value": "Borrador y prueba de calidad"
+        }
+      ],
+      "result": "Escoge una sola parte del proceso.",
+      "task": "Recorre un caso con su responsable y detente en la primera pregunta que todavía carezca de evidencia."
+    },
     "title": "Cómo auditar un proceso antes de automatizar con IA",
     "description": "Una pauta de Bases, Procesos e IA para decidir si conviene ordenar, simplificar o probar.",
     "answer": "Para auditar un proceso, sigue un caso desde la entrada hasta la entrega, identifica al responsable y mide tiempos, errores y esperas. Comprueba después si los pasos existentes siguen siendo necesarios. Solo entonces prueba IA en una parte delimitada y compara su resultado con una muestra del trabajo actual.",
@@ -10,6 +30,26 @@
   },
   {
     "slug": "mapa-proceso-en-una-hoja",
+    "sheet": {
+      "format": "Secuencia",
+      "title": "Traspaso de despacho",
+      "rows": [
+        {
+          "label": "Ventas",
+          "value": "Envía el pedido"
+        },
+        {
+          "label": "Bodega",
+          "value": "Espera confirmación"
+        },
+        {
+          "label": "Transporte",
+          "value": "Recibe la orden"
+        }
+      ],
+      "result": "Marca quién desbloquea cada espera.",
+      "task": "Dibuja tres filas y anota qué documento permitió que el último pedido avanzara al siguiente equipo."
+    },
     "title": "Cómo dibujar un proceso en una hoja con quien lo ejecuta",
     "description": "Una entrevista corta para encontrar traspasos, esperas y pasos invisibles.",
     "answer": "Dibuja el recorrido de un caso terminado con quien hizo el trabajo. Coloca en cada paso la entrada, la persona que actúa y la salida que necesita el siguiente participante. Pídele que vuelva sobre un caso excepcional. Las diferencias entre los dos recorridos revelan decisiones que suelen desaparecer del procedimiento escrito.",
@@ -19,6 +59,26 @@
   },
   {
     "slug": "medir-linea-base-proceso",
+    "sheet": {
+      "format": "Registro",
+      "title": "Reloj de cotización",
+      "rows": [
+        {
+          "label": "Inicio cliente",
+          "value": "Recepción del correo"
+        },
+        {
+          "label": "Inicio operativo",
+          "value": "Datos completos"
+        },
+        {
+          "label": "Cierre",
+          "value": "Cotización enviada"
+        }
+      ],
+      "result": "Distingue espera del cliente y tiempo activo.",
+      "task": "Elige un pedido y registra los tres momentos con la misma definición que usarás en el piloto."
+    },
     "title": "Cómo levantar una línea base antes del primer piloto de IA",
     "description": "Define qué contar, durante qué período y qué casos comparar después.",
     "answer": "Una línea base describe cómo funciona hoy el proceso usando medidas que podrás repetir después del piloto. Define qué abre y cierra cada caso, qué unidad vas a contar y en qué período. Conserva el volumen y las excepciones junto al tiempo para que el resultado se pueda interpretar.",
@@ -28,6 +88,26 @@
   },
   {
     "slug": "inventario-excepciones-proceso",
+    "sheet": {
+      "format": "Matriz",
+      "title": "Mapa de excepciones",
+      "rows": [
+        {
+          "label": "Sin dirección",
+          "value": "Pedir comuna y calle"
+        },
+        {
+          "label": "Precio distinto",
+          "value": "Comprobar descuento"
+        },
+        {
+          "label": "Doble despacho",
+          "value": "Revisar identificador"
+        }
+      ],
+      "result": "Asigna una primera prueba por excepción.",
+      "task": "Agrega una excepción real, su frecuencia y lo que costaría dejarla pasar."
+    },
     "title": "Cómo inventariar excepciones antes de diseñar una automatización",
     "description": "Distingue entradas incompletas, decisiones especiales y fallas de coordinación.",
     "answer": "Registra cada excepción con el dato que faltó, la decisión que tomó una persona y el camino que permitió cerrar el caso. Agrupa después las excepciones por causa y frecuencia. Así puedes decidir cuáles merecen una regla, cuáles requieren mejorar la entrada y cuáles conviene seguir derivando a un especialista.",
@@ -37,6 +117,26 @@
   },
   {
     "slug": "decision-continuar-o-detener-piloto",
+    "sheet": {
+      "format": "Matriz",
+      "title": "Acta de cierre",
+      "rows": [
+        {
+          "label": "Continuar",
+          "value": "Criterios cumplidos"
+        },
+        {
+          "label": "Ajustar",
+          "value": "Fallo acotado y corregible"
+        },
+        {
+          "label": "Detener",
+          "value": "Riesgo crítico sin resolver"
+        }
+      ],
+      "result": "Una dirección dudosa exige revisión.",
+      "task": "Define de antemano qué error detiene el piloto y quién documentará la decisión final."
+    },
     "title": "Cómo decidir si continuar, ajustar o detener un piloto de IA",
     "description": "Un acta breve para comparar resultados, costo y capacidad de recuperación.",
     "answer": "Antes de empezar el piloto, acuerda qué resultado justificaría continuarlo, qué falla exigiría detenerlo y quién tomará la decisión. Al cierre, compara con la línea base usando la misma unidad. Incluye las correcciones humanas y los casos pendientes. Un promedio favorable puede convivir con un error que la operación considere inaceptable.",
