@@ -12,6 +12,8 @@ export type AnalyticsProperties = Record<string, unknown>;
 const EBOOK_ATTRIBUTION_STORAGE_KEY = "cc_ebook_utm_attribution";
 
 export type PageType =
+  | "blog"
+  | "blog_article"
   | "landing"
   | "ebooks"
   | "ebook"
@@ -23,6 +25,8 @@ export type PageType =
   | "otro";
 
 export function getPageType(pathname: string): PageType {
+  if (pathname === "/blog") return "blog";
+  if (pathname.startsWith("/blog/")) return "blog_article";
   if (pathname === "/") return "landing";
   if (pathname === "/ebooks" || pathname.startsWith("/ebooks/")) return "ebooks";
   if (pathname.startsWith("/ebook/")) return "ebook";

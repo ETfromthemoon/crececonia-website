@@ -6,12 +6,12 @@ export default function robots(): MetadataRoute.Robots {
     rules: [
       {
         userAgent: "*",
-        allow: "/",
+        allow: ["/", "/api/social-image?"],
         disallow: ["/api/", "/admin/"],
       },
       {
         userAgent: ["GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "Claude-SearchBot", "PerplexityBot", "Google-Extended"],
-        allow: "/",
+        allow: ["/", "/api/social-image?"],
         disallow: ["/api/", "/admin/"],
       },
     ],

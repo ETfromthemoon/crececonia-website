@@ -1,0 +1,47 @@
+[
+  {
+    "slug": "empezar-claude-code-paso-a-paso",
+    "title": "Cómo empezar a usar Claude Code paso a paso con una carpeta de prueba",
+    "description": "Una primera sesión para leer un archivo, pedir un cambio pequeño y comprobar el resultado.",
+    "answer": "Para empezar con Claude Code, instala la versión indicada para tu sistema en la guía oficial, inicia sesión y abre una carpeta de práctica. Pídele que lea un archivo pequeño, proponga un cambio y espere tu aprobación. Comprueba el resultado en el archivo antes de darle una tarea mayor.",
+    "firstEdition": true,
+    "updated": "2026-12-03",
+    "body": "## Prepara un ejemplo que reconoces\nCrea una carpeta llamada «practica-ia» y dentro guarda un archivo «pedidos.txt» con tres líneas inventadas: «Ana pide cinco cajas», «Luis consulta por despacho» y «Falta confirmar la cantidad de Marta». Abre la terminal en esa carpeta y ejecuta `claude`. La [guía de inicio de Anthropic](https://code.claude.com/docs/en/quickstart) indica los requisitos, la instalación y el acceso vigentes.\n\n## Haz dos pedidos pequeños\n1. Escribe «Lee pedidos.txt y dime qué datos están confirmados y cuáles faltan. Espera mi revisión antes de editar». Confirma que no haya inventado la cantidad de Marta.\n2. Pide «Crea resumen.md con una fila por pedido y marca las dudas como pendientes». Revisa el permiso que se muestra y abre el archivo resultante en tu editor.\n\nEl ejercicio termina cuando puedes señalar de qué línea salió cada dato. Si algo difiere, vuelve a la línea original y pide una corrección específica. La [guía extensa de CrececonIA](/guias/guia-completa-para-usar-claude-code) sirve para la siguiente sesión."
+  },
+  {
+    "slug": "carpeta-practica-claude-code",
+    "title": "Qué archivos poner en tu primera carpeta de Claude Code",
+    "description": "Un pequeño pedido ficticio que se puede revisar sin abrir los documentos del negocio.",
+    "answer": "Arma una carpeta con una entrada ficticia, una pauta de aceptación y un lugar para la salida. Usa un problema que conozcas lo suficiente para detectar un error a simple vista. Esto permite aprender cómo trabaja Claude Code sin poner el correo, el catálogo ni los documentos reales de la empresa en la prueba.",
+    "firstEdition": true,
+    "updated": "2026-12-03",
+    "body": "## Tres archivos para una tarea\n- **solicitud.txt:** «Necesito tres cajas azules y dos verdes para el jueves».\n- **catalogo.csv:** dos columnas, color y código, con una fila para azul y otra para verde.\n- **aceptacion.txt:** «Cada línea debe tener código, cantidad y color. La fecha queda por confirmar si el pedido no indica la semana».\n\n## Define la frontera del ejercicio\nAbre Claude Code dentro de esa carpeta. Pide una tabla en «respuesta.md» y especifica que los tres archivos originales deben conservarse. Revisa si tomó el jueves como fecha completa y si mantuvo la cantidad de cada color. Cambia luego «verde» por «oliva», que está ausente del catálogo.\n\nEl segundo pedido prueba algo distinto del primero: qué hace la herramienta cuando no encuentra el código. Anota esa observación antes de incorporar más documentos."
+  },
+  {
+    "slug": "pedir-plan-antes-editar-claude-code",
+    "title": "Cómo pedirle un plan a Claude Code antes de editar",
+    "description": "Un encargo en dos turnos para revisar alcance y efectos antes del primer cambio.",
+    "answer": "Pide un plan cuando conoces el resultado deseado pero todavía quieres revisar cómo se alcanzará. Identifica el archivo de partida, explica qué debe conservarse y solicita una propuesta de pasos y comprobaciones. Autoriza después una modificación acotada y compara lo que cambió con lo que habías acordado.",
+    "firstEdition": true,
+    "updated": "2026-12-03",
+    "body": "## Un encargo concreto\nImagina una lista de productos con el mismo nombre para cajas de seis y doce unidades. Tu primer mensaje puede ser: «Lee el catálogo y describe cómo distinguirías ambas presentaciones. Indica qué campos faltan. Por ahora solo necesito el plan». Si propone separar por precio, pregunta cómo tratará una oferta que iguala ambos precios.\n\n## Qué debe aclarar el segundo turno\nUna vez que la propuesta use un dato estable, pide probarla sobre tres filas en un archivo nuevo. Revisa estas preguntas:\n\n1. ¿Cambió algún valor que debía conservarse?\n2. ¿Qué ocurre cuando una fila carece de unidades por caja?\n3. ¿Podrías repetir la comprobación mañana con otro catálogo?\n\nGuarda el plan junto al ejemplo confirmado. Servirá para que quien revise la siguiente tanda entienda por qué se eligió el campo de presentación."
+  },
+  {
+    "slug": "revisar-cambios-claude-code",
+    "title": "Cómo revisar un cambio de Claude Code antes de aceptarlo",
+    "description": "Una lectura práctica de las diferencias con una lista de precios ficticia.",
+    "answer": "Revisa primero qué archivos cambiaron y después el contenido de cada diferencia. Contrasta una fila habitual, una excepción y una que debía quedar intacta. Si trabajas en un proyecto Git, usa su vista de diferencias y comprueba también los archivos nuevos. Un resumen del asistente sirve para orientarte durante esa revisión.",
+    "firstEdition": true,
+    "updated": "2026-12-03",
+    "body": "## Un error fácil de pasar por alto\nPides cambiar la etiqueta «neto» por «precio neto» en una lista de repuestos. Si la diferencia muestra también montos redondeados, el cambio excede el encargo, aunque visualmente el documento se vea más ordenado. Comprueba el encabezado actualizado, un valor decimal y una fila sin precio.\n\n## Qué mirar en Git\nDesde la carpeta del proyecto, `git status --short` identifica archivos modificados o nuevos. `git diff` muestra cambios sin preparar en archivos seguidos y `git diff --cached` los que ya están preparados. Abre por separado cualquier archivo nuevo que aparezca en el estado.\n\nSi detectas una modificación ajena, describe exactamente la fila o el campo que debe recuperarse. Evita restaurar la carpeta completa cuando contiene trabajo de otras personas. Termina repitiendo la comparación con el ejemplo de partida."
+  },
+  {
+    "slug": "instrucciones-proyecto-claude-md",
+    "title": "Qué escribir en CLAUDE.md para trabajar con tu equipo",
+    "description": "Una guía breve del proyecto que otro compañero puede mantener y poner a prueba.",
+    "answer": "Escribe en CLAUDE.md las convenciones estables que alguien necesitaría al incorporarse al proyecto. Incluye la fuente de datos válida, dónde se guardan las salidas y cómo se comprueba un resultado. Mantén los encargos de una sola ocasión en la conversación y revisa el archivo cuando cambie la forma de trabajar.",
+    "firstEdition": true,
+    "updated": "2026-12-03",
+    "body": "## Un ejemplo para un catálogo\nEn una carpeta compartida podrías dejar estas tres instrucciones: «El catálogo vigente es catalogo.csv. Guarda las propuestas en borradores/. Conserva el código del fabricante y marca los artículos sin coincidencia para revisión». Evita incorporar claves, datos de clientes o los descuentos puntuales de una negociación.\n\n## Cómo saber si falta contexto\nPide a una persona que no preparó el archivo que abra una sesión nueva y clasifique dos productos parecidos. Si ambos terminan con el mismo código, revisa si el criterio para distinguir envase y unidad quedó escrito. Agrega un ejemplo corto, prueba una tercera referencia y conserva la instrucción solo si resuelve la ambigüedad.\n\nAnthropic describe qué archivos de instrucciones carga Claude Code y cómo se combinan según su ubicación. [Documentación de memoria del proyecto](https://code.claude.com/docs/en/memory)."
+  }
+]

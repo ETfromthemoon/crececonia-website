@@ -1,0 +1,67 @@
+.blog-page {
+  --blog-green: #526327;
+  --blog-line: #c9cdbf;
+  padding: 0 0 clamp(3rem, 7vw, 6rem);
+}
+.blog-page a:focus-visible { outline: 3px solid var(--blog-green); outline-offset: 4px; }
+.blog-hero {
+  display: grid;
+  grid-template-columns: 1fr .9fr;
+  gap: clamp(2rem, 6vw, 6rem);
+  align-items: center;
+  padding: clamp(7rem, 11vw, 10rem) 0 3rem;
+}
+.blog-label, .blog-crumb, .blog-byline { font: .78rem/1.6 var(--font-mono); color: var(--blog-green); }
+.blog-label { letter-spacing: .08em; text-transform: uppercase; }
+.blog-hero h1, .blog-article h1 { font-family: var(--font-display); font-weight: 500; letter-spacing: -.055em; text-wrap: balance; }
+.blog-hero h1 { margin: .25em 0; font-size: clamp(3.4rem, 6.8vw, 6.5rem); line-height: .98; }
+.blog-hero em { font-family: var(--font-editorial); color: var(--blog-green); font-weight: 400; }
+.blog-hero > div > p { color: var(--ink-soft); max-width: 45ch; line-height: 1.65; margin: 1rem 0 1.5rem; }
+.blog-feature {
+  display: grid;
+  grid-template-columns: .65fr 1fr;
+  gap: clamp(1rem, 3vw, 2.5rem);
+  align-items: center;
+  background: #e3e8d7;
+  padding: clamp(1.4rem, 4vw, 3rem);
+  color: var(--ink-deep);
+}
+.blog-feature img { width: 100%; height: auto; transform: rotate(-5deg); box-shadow: .4rem .7rem 1rem #28321b25; }
+.blog-feature strong { display: block; font: 500 clamp(1.5rem, 3.2vw, 2.9rem)/1.05 var(--font-display); margin: .65em 0; }
+.blog-feature div > span:last-child { text-decoration: underline; text-underline-offset: .25em; }
+.blog-topics { display: flex; flex-wrap: wrap; gap: .5rem; padding: 1.5rem 0; border-block: 1px solid var(--blog-line); }
+.blog-topics, .blog-shelf { scroll-margin-top: 6rem; }
+.blog-topics a { padding: .55rem .85rem; border: 1px solid var(--blog-line); border-radius: 2rem; font-size: .88rem; }
+.blog-topics a:hover { background: #e3e8d7; }
+.blog-shelf { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 5%; padding: 3.5rem 0; border-bottom: 1px solid var(--blog-line); }
+.blog-shelf h2, .blog-further h2 { font: 450 clamp(1.8rem, 3vw, 3rem)/1.12 var(--font-editorial); color: var(--blog-green); }
+.blog-shelf li + li { border-top: 1px solid var(--blog-line); }
+.blog-shelf a { display: block; padding: 1rem 0; }
+.blog-shelf li:first-child a { padding-top: .15rem; }
+.blog-shelf strong { display: block; font: 550 1.22rem/1.32 var(--font-display); }
+.blog-shelf a:hover strong, .blog-feature:hover strong { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .16em; }
+.blog-shelf li span { display: block; margin-top: .35rem; color: var(--ink-soft); font-size: .94rem; line-height: 1.55; }
+.blog-article { max-width: 54rem; padding-top: clamp(6.5rem, 10vw, 9rem); }
+.blog-crumb a, .blog-further a, .blog-prose a { text-decoration: underline; text-underline-offset: .18em; }
+.blog-article h1 { font-size: clamp(2.4rem, 5vw, 4.4rem); line-height: 1.05; margin: .5em 0; }
+.blog-answer { max-width: 55ch; font: 400 clamp(1.26rem, 2vw, 1.62rem)/1.5 var(--font-editorial); }
+.blog-byline { margin: 1.5rem 0 0; padding-bottom: 1.5rem; border-bottom: 1px solid var(--blog-line); }
+.blog-prose, .blog-further { max-width: 68ch; margin: 2.5rem auto; line-height: 1.75; }
+.blog-prose h2 { font: 520 clamp(1.45rem, 2.7vw, 2rem)/1.18 var(--font-display); letter-spacing: -.035em; margin: 1.4em 0 .5em; }
+.blog-prose p, .blog-prose ul, .blog-prose ol, .blog-prose table { margin: 1em 0; }
+.blog-prose li, .blog-further li { margin: .45em 0; }
+.blog-prose ul, .blog-further ul { list-style: disc; padding-left: 1.35em; }
+.blog-prose ol { list-style: decimal; padding-left: 1.45em; }
+.blog-prose table { width: 100%; border-collapse: collapse; font-size: .92em; line-height: 1.45; }
+.blog-prose th, .blog-prose td { padding: .7em .5em; text-align: left; vertical-align: top; border-bottom: 1px solid var(--blog-line); overflow-wrap: anywhere; }
+.blog-prose th { background: #e3e8d7; }
+.blog-prose code { font-size: .9em; overflow-wrap: anywhere; }
+.blog-further { border-top: 1px solid var(--blog-line); padding-top: 1.6rem; }
+.blog-further h2 { font-size: 1.55rem; }
+.blog-next { max-width: 68ch; margin-inline: auto; }
+@media (max-width: 720px) {
+  .blog-hero, .blog-shelf { grid-template-columns: 1fr; gap: 1.4rem; }
+  .blog-shelf { padding: 2.2rem 0; }
+  .blog-feature { grid-template-columns: minmax(4rem, .45fr) 1fr; }
+  .blog-feature img { max-height: 10rem; object-fit: contain; }
+}

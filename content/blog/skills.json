@@ -1,0 +1,47 @@
+[
+  {
+    "slug": "diferencia-prompt-skill-claude",
+    "title": "¿Cuál es la diferencia entre un prompt y una skill en Claude?",
+    "description": "Un encargo de hoy y un método para repetirlo con el próximo cliente.",
+    "answer": "Un prompt expresa lo que necesitas en una conversación. Una skill reúne instrucciones y, cuando hace falta, ejemplos o archivos para repetir un método. Si dos personas deben obtener cotizaciones con el mismo criterio y la misma estructura, vale la pena escribir la skill y probarla con casos que ambas conozcan.",
+    "firstEdition": true,
+    "updated": "2026-12-03",
+    "body": "## Mira cómo cambia el encargo\nUn buen prompt para hoy sería «Ordena estos apuntes de visita en acuerdos, pendientes y responsables. Marca los responsables ausentes». Puedes evaluar la salida mirando tus notas. La próxima semana otra persona podría pedir una «minuta» y obtener un formato distinto.\n\nUna skill de minutas documentaría los tres bloques, qué significa un acuerdo y qué hacer ante un pendiente sin dueño. El prompt del día solo aportaría las notas y el contexto de esa visita.\n\n## Cuándo invertir en una skill\n| Señal observable | Decisión práctica |\n| --- | --- |\n| Aún estás descubriendo qué salida sirve | Itera el encargo en conversación |\n| El formato ya fue aprobado y se repite | Captura el método en una skill |\n| Hay tres criterios contradictorios | Resuélvelos con el equipo antes de empaquetar |\n\nComprueba el resultado con una minuta nueva y una sin acuerdos. [Documentación de skills de Anthropic](https://code.claude.com/docs/en/skills)."
+  },
+  {
+    "slug": "convertir-prompt-en-skill",
+    "title": "Cómo convertir un prompt que ya funciona en una skill",
+    "description": "Separa lo que cambia en cada encargo del criterio que debe sobrevivir al siguiente.",
+    "answer": "Convierte un prompt en skill cuando ya puedas explicar por qué funcionó. Separa el material que cambia, las decisiones que siempre tomas igual y el formato que alguien revisa. Prueba el método con una entrada nueva antes de compartirlo. La primera versión puede resolver una sola tarea de principio a fin.",
+    "firstEdition": true,
+    "updated": "2026-12-03",
+    "body": "## Subraya lo variable\nToma un prompt que haya producido una buena ficha de producto. El nombre, las medidas y los materiales cambian por artículo. Las reglas «conservar la unidad de origen» y «dejar pendiente toda medida ausente» se mantienen. Copia solo esa parte estable y agrega un ejemplo con una medida faltante.\n\n## Crea la versión de proyecto\nEn Claude Code, la [referencia de skills](https://code.claude.com/docs/en/skills) documenta la carpeta de proyecto `.claude/skills/<nombre>/SKILL.md`. En el archivo incluye el encabezado con nombre y descripción, la entrada que requiere y los pasos para producir la ficha. Describe en qué situaciones conviene usarla.\n\nPrueba una silla con medidas completas y un escritorio sin profundidad. Si la segunda ficha inventa una medida, corrige la regla y repite ambos casos. Conserva junto a la skill un ejemplo que el equipo ya haya aprobado."
+  },
+  {
+    "slug": "escribir-descripcion-skill",
+    "title": "Cómo escribir una descripción que ayude a elegir la skill correcta",
+    "description": "Un ejercicio para distinguir la preparación de una cotización de la revisión comercial.",
+    "answer": "Describe una skill por la tarea que resuelve y las señales que indican cuándo usarla. Nombra el documento que recibe y la salida que entrega. Luego prueba con un pedido cercano que corresponda a otra skill. Una descripción demasiado amplia puede confundir dos trabajos que ocurren en la misma área.",
+    "firstEdition": true,
+    "updated": "2026-12-03",
+    "body": "## Dos tareas del mismo escritorio\n«Ayuda con ventas» podría referirse a cotizar, revisar un contrato o preparar un seguimiento. Prueba esta descripción más concreta: «Prepara un borrador de cotización a partir de cantidades y códigos del catálogo. Úsala cuando ventas reciba una solicitud de precio». Para revisar una oferta ya redactada conviene una descripción propia que nombre esa entrada.\n\n## Tres frases para verificarla\n1. «Llegó un pedido de cuatro cajas. Necesito cotizarlo». Debe orientar hacia preparación.\n2. «Ya tengo la oferta. Revisa si faltan condiciones». Corresponde a revisión.\n3. «Ayúdame con este cliente». Falta saber qué necesita la persona.\n\nGuarda la frase ambigua como prueba. Si al ajustar la descripción pasa a resolver cualquier consulta comercial, vuelve a acotar la tarea. [Cómo describe Anthropic las skills](https://code.claude.com/docs/en/skills)."
+  },
+  {
+    "slug": "probar-skill-con-casos",
+    "title": "Tres casos para evaluar una skill antes de compartirla",
+    "description": "Construye una pequeña prueba que revele resultados correctos y errores silenciosos.",
+    "answer": "Evalúa la skill con un caso común, uno incompleto y otro que se parece a la tarea pero queda fuera de su alcance. Para cada entrada escribe de antemano qué debe conservar, qué puede transformar y cuándo corresponde pedir ayuda. La prueba gana valor cuando otro compañero puede corregirla por su cuenta.",
+    "firstEdition": true,
+    "updated": "2026-12-03",
+    "body": "## Prueba una skill de minutas\n| Entrada | Resultado que buscarás |\n| --- | --- |\n| «Camila enviará el listado el viernes» | Acción, responsable y plazo conservados |\n| «Se revisará el inventario» | Responsable y fecha pendientes |\n| Una idea mencionada y luego descartada | Fuera de la lista de compromisos |\n\n## Registra qué habría pasado en el trabajo\nUn error de formato se corrige en segundos. Un compromiso inventado puede enviar a alguien a ejecutar una tarea que nadie acordó. Marca estos fallos por separado. Si haces un cambio para recuperar el plazo en la primera fila, ejecuta de nuevo las otras dos.\n\nAl compartir la skill, incluye la entrada ficticia y la pauta de salida. Esto permite a otra área verificar que su adaptación conserva el criterio original antes de usarla en una reunión real."
+  },
+  {
+    "slug": "mantener-skills-equipo",
+    "title": "Quién mantiene una skill cuando cambia el proceso",
+    "description": "Un registro corto para versionar criterios sin perder la última salida aprobada.",
+    "answer": "Asigna a cada skill una persona que conozca el proceso y pueda aprobar cambios. Guarda la fecha, el motivo y el ejemplo que justificó cada versión. Cuando cambie una regla comercial, comprueba quién usa la skill, qué salidas antiguas siguen vigentes y cómo identificar resultados producidos con el criterio anterior.",
+    "firstEdition": true,
+    "updated": "2026-12-03",
+    "body": "## La regla que cambió un lunes\nImagina una skill que prepara cotizaciones. Antes sugería un descuento por volumen desde diez unidades. Ahora la regla cambia según familia de productos. Actualiza primero la fuente comercial y prepara dos cotizaciones ficticias del mismo volumen, una por familia. Ambas deben reflejar la regla vigente en su fecha.\n\n## Qué registrar para la siguiente persona\n- Versión de la skill y enlace a la política que la justifica.\n- Ejemplos revisados y nombre del rol que aprobó el criterio.\n- Desde qué fecha usar la versión y dónde recuperar la anterior.\n\nSi algunas sucursales siguen con otra política, aclara el ámbito de cada versión. Así un operador puede elegir la correcta antes de generar un documento que después deberá corregir ventas."
+  }
+]

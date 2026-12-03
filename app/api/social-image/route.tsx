@@ -1,3 +1,4 @@
+import { findBlogEntry } from "@/lib/blog";
 import { ImageResponse } from "next/og";
 import { EBOOK_CATALOG } from "@/lib/ebook-catalog";
 import { absoluteUrl } from "@/lib/seo";
@@ -15,6 +16,7 @@ const size = { width: 1200, height: 630 };
 type Preview = { title: string; section: string; cover?: string };
 
 const STATIC_PREVIEWS: Record<string, Preview> = {
+  "/blog": { title: "IA aplicada a tu negocio", section: "Blog de CrececonIA" },
   "/aprender": { title: "Aprende IA a tu ritmo", section: "Aprendizaje" },
   "/mentoria": { title: "Mentoría para aplicar IA", section: "Mentoría" },
   "/implementacion": { title: "Implementación de IA", section: "Implementación" },
@@ -37,6 +39,11 @@ const STATIC_PREVIEWS: Record<string, Preview> = {
 
 async function previewForPath(path: string): Promise<Preview | null> {
   if (STATIC_PREVIEWS[path]) return STATIC_PREVIEWS[path];
+
+  if (path.startsWith("/blog/")) {
+    const entry = findBlogEntry(path.slice("/blog/".length));
+    return entry ? { title: entry.post.title, section: entry.topic.label } : null;
+  }
 
   const ebook = EBOOK_CATALOG.find((entry) => entry.href === path);
   if (ebook) return { title: ebook.title, section: "Ebook práctico", cover: ebook.coverSrc };

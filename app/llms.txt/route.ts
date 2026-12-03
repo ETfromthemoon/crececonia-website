@@ -16,6 +16,7 @@ export function GET() {
 
 ## Método y conocimiento
 
+- [Blog de IA aplicada](${SITE_URL}/blog): artículos en español de Chile sobre decisiones de automatización, uso de Claude y operación de pymes.
 - [Biblioteca de ebooks](${SITE_URL}/ebooks): libros prácticos sobre Claude, agentes de IA y creación de sitios web con IA.
 - [Centro de Conocimiento](${SITE_URL}/centro): guías, skills y enlaces organizados por objetivo.
 

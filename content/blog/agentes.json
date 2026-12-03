@@ -1,0 +1,47 @@
+[
+  {
+    "slug": "cuando-delegar-implementacion-agentes-ia",
+    "title": "Cuándo delegar la implementación de agentes de IA",
+    "description": "Compara autonomía, integraciones y capacidad de soporte antes de encargar un agente.",
+    "answer": "Delega la implementación cuando el proceso tiene un dueño, las entradas están disponibles y conectar o mantener el sistema supera la capacidad de tu equipo. Si todavía estás definiendo cómo se toma la decisión, trabaja primero esa regla. Si una secuencia fija resuelve el encargo, evalúa una automatización más sencilla.",
+    "firstEdition": true,
+    "updated": "2026-12-03",
+    "body": "## Cuánta autonomía requiere la tarea\nEnviar todos los viernes un informe ya aprobado tiene una secuencia conocida. Investigar por qué un pedido quedó pendiente puede exigir escoger entre consultar stock, revisar despacho o pedir antecedentes. Anthropic describe esta diferencia entre flujos predefinidos y agentes que eligen pasos según el contexto. [Building effective agents](https://www.anthropic.com/engineering/building-effective-agents).\n\n## Elige quién hará el trabajo\n| Situación de tu empresa | Ruta que conviene evaluar |\n| --- | --- |\n| Existe un ejemplo sencillo y alguien quiere aprender | Aprendizaje autónomo |\n| Hay operador y tiempo, pero faltan decisiones de diseño | Mentoría |\n| Hay proceso validado, integraciones y necesidad de soporte | Implementación delegada |\n\nAntes de hablar con un proveedor, escribe una acción que el agente podrá preparar y otra que deberá aprobar una persona. Si tu equipo discrepa sobre ese límite, ya identificaste la primera decisión del proyecto."
+  },
+  {
+    "slug": "alcance-piloto-agente-ia",
+    "title": "Cómo acotar el piloto de un agente de IA a una sola tarea",
+    "description": "Una ficha para acordar entrada, herramientas, salida y condición de término.",
+    "answer": "Acota el piloto a una tarea con un inicio y un final observables. Especifica qué información puede consultar el agente, qué acción podrá sugerir y qué deberá confirmar una persona. Acuerda cómo detener el intento si faltan datos y mide el resultado sobre casos representativos antes de ampliar sus facultades.",
+    "firstEdition": true,
+    "updated": "2026-12-03",
+    "body": "## El caso de un pedido atrasado\nEl encargo «resolver atrasos» podría abarcar desde explicar el estado hasta prometer una entrega. Reduce el piloto a preparar un resumen para atención. Las entradas son número ficticio de orden e historial de movimientos. La salida contiene último estado conocido, hora del registro y pregunta pendiente para bodega.\n\n## Un acuerdo que se puede probar\n1. El agente consulta las fuentes indicadas y registra cuál sustenta cada afirmación.\n2. Si dos fuentes discrepan, muestra ambas fechas y deriva a la persona responsable.\n3. Si falta un registro, entrega el estado «requiere revisión».\n4. La persona de atención decide qué comunicar al cliente.\n\nPrueba también un pedido ya entregado. Si el agente sigue investigando sin una razón operativa, falta una condición de término. Corregir ese límite ahora cuesta menos que mantener consultas innecesarias cada día."
+  },
+  {
+    "slug": "aprobacion-humana-agentes-ia",
+    "title": "Dónde poner una aprobación humana en un agente de IA",
+    "description": "Define el punto exacto en que una sugerencia se convierte en un compromiso con el cliente.",
+    "answer": "Coloca la aprobación justo antes de una acción que comprometa dinero, cambie un registro oficial o genere una promesa al cliente. Entrega al revisor el dato original, la acción propuesta y su efecto. La aprobación tiene sentido cuando esa persona dispone de autoridad, tiempo y contexto para decidir.",
+    "firstEdition": true,
+    "updated": "2026-12-03",
+    "body": "## Del borrador a la promesa\nEn una devolución, el agente puede resumir el motivo y recuperar la política vigente. La encargada necesita ver el monto pagado, la fecha, si hubo otra devolución y el importe que se propone abonar. Un botón que solo diga «Aceptar sugerencia» la obliga a investigar fuera del flujo.\n\n## Prepara tres caminos\n- **Aceptar:** guardar quién aprobó, el motivo y qué acción quedó autorizada.\n- **Corregir:** devolver el borrador señalando el campo en disputa sin ejecutar el abono.\n- **Derivar:** enviar el expediente a quien tiene atribuciones para esa excepción.\n\nEnsaya qué pasa si la aprobación llega después de que otro operador ya resolvió el caso. El sistema debe comprobar el estado vigente antes de actuar. Mide cuántas solicitudes se devuelven y por qué para ajustar la información disponible en pantalla."
+  },
+  {
+    "slug": "aceptar-entrega-agente-ia",
+    "title": "Cómo probar un agente de IA antes de aceptar la entrega",
+    "description": "Un conjunto de casos reservados para que el proveedor demuestre el comportamiento pactado.",
+    "answer": "Reserva casos de aceptación que representen lo que tu equipo consideraría una operación correcta. Incluye un caso común, uno con datos contradictorios y uno repetido. Define el resultado observable de cada uno y pide que el responsable del negocio ejecute la revisión junto con el proveedor antes de cerrar la entrega.",
+    "firstEdition": true,
+    "updated": "2026-12-03",
+    "body": "## Una pauta para una mesa de pedidos\n| Entrada de prueba | Evidencia para aceptar |\n| --- | --- |\n| Pedido con stock y datos completos | Resumen correcto y fuente identificable |\n| Dos fechas de entrega distintas | Diferencia visible y consulta a despacho |\n| Pedido ya procesado que vuelve a entrar | Un único registro operativo |\n\n## Mira lo que queda después\nComprueba el resultado en el lugar que usa el equipo. Un mensaje de éxito en una conversación aporta poco si la orden quedó duplicada en la bandeja. Anota la versión probada, el caso y la salida efectiva. Si repites un caso corregido, vuelve a pasar también uno de los que ya funcionaban.\n\nFirma la aceptación por alcance. Si el piloto solo prepara resúmenes, la prueba no demuestra que el agente pueda reprogramar entregas de manera autónoma."
+  },
+  {
+    "slug": "mantencion-agentes-ia-empresa",
+    "title": "Quién se hace cargo de un agente de IA después del piloto",
+    "description": "Un reparto de responsabilidades para cambios de catálogo, fallas y revisión de costos.",
+    "answer": "Acuerda quién observa el funcionamiento del agente, quién recibe los casos pendientes y quién decide cuándo pausarlo. Define también qué cambios de negocio requieren volver a probarlo. La mantención forma parte del costo de operar el sistema desde el primer día en que otra persona depende de su salida.",
+    "firstEdition": true,
+    "updated": "2026-12-03",
+    "body": "## Tres situaciones que necesitan dueño\nUn cambio de tarifa requiere validación comercial. Una conexión que deja de entregar pedidos requiere soporte técnico. Una cola de casos dudosos requiere una persona de operaciones que determine si cambió el tipo de solicitudes. Pueden aparecer juntas y cada una exige una decisión distinta.\n\n## Ensaya la primera falla\nElige un horario de prueba y simula que falta la actualización del catálogo. La persona de turno debe poder detectar qué pedidos se vieron afectados, seguir procesándolos por la vía manual y avisar cuándo vuelven a admitir resultados asistidos. Registra quién toma esa decisión y qué evidencia necesita.\n\nEn la revisión mensual compara volumen, casos derivados y costo por pedido completado. Si el costo subió, mira primero qué cambió en la mezcla de casos antes de ajustar el presupuesto."
+  }
+]

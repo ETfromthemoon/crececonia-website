@@ -1,0 +1,47 @@
+[
+  {
+    "slug": "procesos-automatizar-ia-pyme",
+    "title": "Qué procesos conviene automatizar con IA en una pyme",
+    "description": "Compara tres tareas frecuentes según el dato disponible, el costo del error y el trabajo de revisión.",
+    "answer": "Empieza por tareas repetidas con entradas disponibles y resultados fáciles de revisar. Clasificar consultas, preparar un borrador o resumir órdenes de trabajo permite probar el valor con poco alcance. Si el problema principal es una espera por aprobación o un dato que nadie registra, resuelve ese bloqueo primero.",
+    "firstEdition": true,
+    "updated": "2026-12-03",
+    "body": "## Tres candidatos de una pyme\n| Tarea | Primera prueba | Quién valida |\n| --- | --- | --- |\n| Agrupar consultas de posventa | Separar garantía, despacho y uso | Encargada de atención |\n| Preparar cotizaciones | Extraer cantidades y productos del correo | Vendedor que conoce el catálogo |\n| Resumir visitas técnicas | Convertir notas en pendientes con fecha | Técnico que hizo la visita |\n\n## Elige con el cronómetro en la mano\nEn un ejemplo de posventa, clasificar un correo tarda dos minutos. Si revisar la clasificación automática toma otro minuto y medio, la ganancia disponible son treinta segundos por correo. Multiplica eso por el volumen real y descuenta el tiempo que cuesta corregir las derivaciones equivocadas.\n\nPara un primer piloto, elige la tarea cuyo resultado alguien pueda contrastar ese mismo día. Acuerda quién registra los errores y cuándo se revisará la decisión de continuar."
+  },
+  {
+    "slug": "reglas-o-ia-en-una-pyme",
+    "title": "¿Basta una regla de planilla o hace falta IA?",
+    "description": "Una prueba con órdenes de compra para separar datos estructurados de lenguaje ambiguo.",
+    "answer": "Una regla funciona bien cuando el mismo dato exige siempre la misma acción. La IA aporta cuando hay que interpretar texto con variaciones que el equipo puede resolver al leerlo. Separa ambas partes en una muestra de pedidos y mide cuántos casos quedan dudosos después de aplicar la regla más sencilla.",
+    "firstEdition": true,
+    "updated": "2026-12-03",
+    "body": "## Prueba con el despacho\nUn pedido trae una columna de comuna y una tabla de tarifas. Cruzar esos campos es una búsqueda exacta, incluso si hay muchas filas. El problema cambia si la dirección llega como «bodega del camino viejo, por la salida norte». En ese caso la primera salida útil podría ser una pregunta al cliente.\n\n## Divide el flujo por tipo de decisión\n1. Limpia espacios y unifica nombres conocidos mediante una tabla de equivalencias.\n2. Aparta las entradas que todavía admiten dos interpretaciones.\n3. Encarga a la IA sugerir una aclaración a partir del texto original.\n4. Mantén el cálculo de la tarifa en la tabla aprobada.\n\nCuenta las aclaraciones útiles sobre el total de entradas ambiguas. Si casi todos los casos ya salen bien con la tabla, conservar esa solución puede ser la decisión más económica."
+  },
+  {
+    "slug": "piloto-clasificar-correos-posventa",
+    "title": "Cómo probar una bandeja de posventa asistida por IA",
+    "description": "Una tabla de revisión para descubrir qué tipos de correo conviene derivar a una persona.",
+    "answer": "Prueba la clasificación sobre correos antiguos y anonimizados antes de cambiar el reparto de trabajo. Define las categorías con el equipo, registra qué destino asignaría una persona y compara las discrepancias. Mantén una salida de revisión para correos que mezclan motivos o describen situaciones que el sistema todavía desconoce.",
+    "firstEdition": true,
+    "updated": "2026-12-03",
+    "body": "## Construye tu pequeño archivo de prueba\nIncluye cambios de dirección, garantías, devoluciones y mensajes que mezclen dos asuntos. Quita nombres, teléfonos y números de pedido. Pide a dos personas de posventa que clasifiquen una parte por separado. Si discrepan sobre un mensaje, aclara primero el criterio operativo. La etiqueta histórica puede reflejar qué bandeja estaba disponible y no el motivo real.\n\n## Cuenta los errores que importan\nImagina doce mensajes, de los cuales cuatro son garantías. El sistema reconoce tres de esas cuatro y marca como garantía un quinto mensaje que era una consulta. Acertó tres garantías, perdió una y generó una derivación innecesaria. Mira ambos tipos de fallo antes de ampliar el uso.\n\nPrueba luego en paralelo a la bandeja habitual. Cambia el reparto solo cuando la encargada pueda recuperar un correo mal clasificado dentro del plazo de atención."
+  },
+  {
+    "slug": "cuello-de-botella-tiempo-de-espera",
+    "title": "¿Tu cuello de botella está en redactar o en esperar?",
+    "description": "Separa tiempo de trabajo y tiempo en cola antes de automatizar una respuesta.",
+    "answer": "Para saber dónde intervenir, anota cuándo llega una solicitud, cuándo alguien empieza a atenderla y cuándo queda lista para el cliente. Separa los minutos de trabajo de las horas en espera. Acelerar la redacción apenas cambia la experiencia si el pedido pasa casi todo el día esperando una autorización.",
+    "firstEdition": true,
+    "updated": "2026-12-03",
+    "body": "## Reconstruye un pedido\nEjemplo ilustrativo. Una solicitud entra a las 09:00. Ventas prepara el borrador de 09:10 a 09:25. La autorización llega a las 15:25 y enviar toma cinco minutos. El cliente espera seis horas y media. Aunque redactar pasara de quince a cinco minutos, el cuello de botella seguiría siendo la autorización si el aprobador revisa solo por la tarde.\n\n## Diseña una prueba que afecte la cola\nPregunta qué pedidos necesitan de verdad una excepción comercial. Si los que siguen una tarifa aprobada pueden avanzar antes, separa ambas colas durante una semana. Conserva una marca horaria por etapa y compara pedidos de complejidad similar.\n\nSi después de ordenar la aprobación redactar sigue ocupando una parte importante del día, vuelve a medir ese tramo. Tendrás un problema específico que una herramienta de borradores sí puede abordar."
+  },
+  {
+    "slug": "medir-ahorro-automatizacion-pyme",
+    "title": "Cómo medir las horas que realmente recupera tu equipo",
+    "description": "Una fórmula que descuenta revisión y retrabajo antes de dar por bueno el ahorro.",
+    "answer": "Mide el tiempo manual y el asistido sobre tareas equivalentes. Incluye preparación, revisión y corrección, y multiplica la diferencia por el volumen completado. Después revisa dónde se usaron los minutos liberados. Una mejora de velocidad tiene valor operativo cuando ayuda a resolver una cola, cumplir un plazo o absorber trabajo adicional.",
+    "firstEdition": true,
+    "updated": "2026-12-03",
+    "body": "## Haz la cuenta con el mismo denominador\nSupón cuarenta informes semanales. Antes tomaban doce minutos cada uno. Ahora preparar, revisar y entregar toma siete. La diferencia bruta son doscientos minutos. Si una persona dedica cuarenta minutos semanales a mantener la plantilla, quedan ciento sesenta minutos recuperados. Si tres informes debieron rehacerse, resta ese trabajo adicional, salvo que ya esté incluido en los siete minutos.\n\n## Revisa la distribución\nConserva los tiempos individuales. Una media aceptable puede esconder dos informes que ahora tardan mucho más porque las notas de origen vienen incompletas. Etiqueta esos casos para decidir si necesitan otro formulario de entrada o revisión manual desde el principio.\n\nAl cierre, pregunta al equipo qué pudo entregar con ese tiempo. Registra por separado menores costos, mayor capacidad y tareas que simplemente cambiaron de persona."
+  }
+]

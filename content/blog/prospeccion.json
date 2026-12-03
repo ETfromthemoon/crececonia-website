@@ -1,0 +1,47 @@
+[
+  {
+    "slug": "automatizar-prospeccion-clientes-ia",
+    "title": "Cómo automatizar la prospección de clientes con IA usando Captaclientes",
+    "description": "Del perfil de cliente ideal a una lista con evidencia que ventas puede revisar.",
+    "answer": "Para automatizar la prospección de clientes con IA, define primero qué empresa merece la investigación y qué señal demostraría que encaja. Captaclientes ayuda a encontrar prospectos, priorizarlos y preparar mensajes. Conserva la fuente de cada señal y deja la decisión de contacto en manos de quien conoce la oferta.",
+    "firstEdition": true,
+    "updated": "2026-12-03",
+    "body": "## Un estudio que vende fotografía de productos\nSupongamos que un estudio de Concepción busca tiendas con catálogo propio. «Comercios de Chile» es demasiado amplio. Prueba un encargo más preciso: «Busca tiendas con despacho en el Biobío que muestren productos de fabricación propia. Devuelve nombre comercial, página que lo respalda y motivo para investigar». Es un ejemplo de uso, sin resultados comerciales atribuidos a la herramienta.\n\n## Revisa una ficha antes de ampliar la lista\n1. Abre el sitio de la empresa y comprueba que la línea propia siga disponible.\n2. Revisa si la fuente muestra el hecho o si solo lo sugiere. Guarda la duda como tal.\n3. Conserva el canal de contacto comercial publicado por la empresa.\n4. Redacta una pregunta ligada al catálogo y léela antes de decidir si corresponde enviarla.\n\nLa [ficha de Captaclientes](/skills/captaclientes) permite revisar el método y acceder al recurso. Mide cuántas fichas puede aceptar ventas con esta evidencia antes de pedir cien más."
+  },
+  {
+    "slug": "perfil-cliente-ideal-prospeccion",
+    "title": "Cómo definir a quién buscar antes de pedirle prospectos a la IA",
+    "description": "Una ficha de cliente ideal con señales públicas y razones para descartar una empresa.",
+    "answer": "Define tu cliente ideal con condiciones que otra persona pueda comprobar. Vincula cada condición a la oferta que vendes y agrega una razón clara para descartar empresas. La combinación de sector, forma de operar y necesidad observable produce una búsqueda más útil que una descripción amplia como «pymes innovadoras de Chile».",
+    "firstEdition": true,
+    "updated": "2026-12-03",
+    "body": "## Redacta el criterio desde tu oferta\nSi instalas estanterías para bodegas, «empresa que crece» es difícil de verificar. «Distribuidor que anunció una nueva sucursal con bodega» ofrece una pista más concreta. El anuncio puede estar desactualizado o la instalación haberse completado. Guarda la fecha y una pregunta para comprobar el estado.\n\n## Ficha de búsqueda reutilizable\n- **Territorio atendible:** regiones a las que realmente puedes despachar e instalar.\n- **Empresa que encaja:** distribuidor con operación física.\n- **Señal para investigar:** apertura o traslado anunciado por la propia empresa.\n- **Descarte:** punto de venta sin espacio de almacenamiento.\n- **Dato por confirmar:** responsable de habilitación y etapa del proyecto.\n\nRevisa cinco empresas con un vendedor. Si descarta varias por el mismo motivo, incorpora ese motivo en la ficha antes de abrir otra búsqueda."
+  },
+  {
+    "slug": "verificar-lista-prospectos-ia",
+    "title": "Cómo verificar una lista de prospectos generada con IA",
+    "description": "Una tabla de evidencia para separar empresas confirmadas, dudosas y duplicadas.",
+    "answer": "Verifica cada prospecto contra una fuente que puedas volver a abrir. Comprueba que el nombre comercial, la actividad y la señal de encaje correspondan a la misma empresa. Registra la fecha de revisión y una duda pendiente. Si solo encuentras una mención genérica, deja esa fila fuera de la lista de contacto.",
+    "firstEdition": true,
+    "updated": "2026-12-03",
+    "body": "## Qué guardar en una fila\nUsa columnas para empresa, dominio, señal, URL exacta, fecha y decisión. En vez de «necesita marketing», anota «su catálogo muestra ocho líneas de muebles sin ficha de medidas». La segunda frase describe algo que el vendedor puede confirmar. La necesidad comercial sigue siendo una hipótesis.\n\n## Evita dos errores frecuentes\nDos sucursales pueden usar el mismo sitio y comprar por separado. Dos nombres parecidos pueden ser negocios distintos. Antes de unir filas, revisa ubicación y modalidad de compra. Mantén una fila por unidad de decisión y registra sucursales relacionadas.\n\nToma una muestra al azar de las filas aceptadas y encárgala a otra persona sin mostrarle tu veredicto. Si no puede reproducirlo a partir de las fuentes, mejora la evidencia antes de pasar el listado a ventas."
+  },
+  {
+    "slug": "priorizar-prospectos-con-senales",
+    "title": "Cómo priorizar prospectos sin inventar intención de compra",
+    "description": "Ordena cuentas por encaje, vigencia y evidencia disponible.",
+    "answer": "Prioriza las empresas que encajan con tu oferta, muestran una señal reciente y tienen una fuente confiable. Evalúa esas dimensiones por separado para que ventas sepa por qué revisar una cuenta. Una apertura de sucursal justifica una conversación exploratoria. Solo el contacto con la empresa puede confirmar presupuesto, necesidad y calendario.",
+    "firstEdition": true,
+    "updated": "2026-12-03",
+    "body": "## Un orden de trabajo explicable\n| Cuenta ficticia | Evidencia | Decisión |\n| --- | --- | --- |\n| Norte | La empresa anunció una nueva bodega y calza con la zona atendida | Revisar primero |\n| Centro | Calza con la zona y solo aparece una mención antigua de ampliación | Actualizar la fuente |\n| Sur | Abre una sucursal fuera del radio de instalación | Archivar con motivo |\n\n## Revisa qué predice tu orden\nPide a ventas que registre el resultado de cada revisión como aceptada, descartada o pendiente de información. Pasada una tanda, compara los motivos de descarte entre las primeras y las últimas cuentas.\n\nSi las primeras caen por distancia, incorporar más noticias recientes apenas mejorará la lista. Endurece el criterio territorial y vuelve a revisar los mismos ejemplos para comprobar el efecto del cambio."
+  },
+  {
+    "slug": "mensaje-comercial-desde-evidencia",
+    "title": "Cómo convertir una señal comercial en un primer mensaje útil",
+    "description": "Un borrador breve que distingue lo observado de lo que falta preguntar.",
+    "answer": "Escribe el primer mensaje a partir de un hecho público y una pregunta que la empresa pueda contestar con facilidad. Explica qué ofreces en una frase y permite que el destinatario indique si tiene sentido conversar. Revisa la evidencia antes de enviar para evitar presentarte con una necesidad que nadie manifestó.",
+    "firstEdition": true,
+    "updated": "2026-12-03",
+    "body": "## De la señal a una pregunta\nImagina un estudio que observa una nueva colección en el catálogo de una mueblería. «Sé que les cuesta producir fotos» atribuye un problema privado. Un borrador mejor sería: «Vi la colección de mesas que incorporaron al catálogo. Hacemos fotografía de productos en Concepción. ¿Tienen resuelta la producción de imágenes para esa línea?». El texto cabe en una lectura y permite una respuesta concreta.\n\n## El control que hace ventas\n1. ¿La colección existe y el enlace sigue siendo actual?\n2. ¿Es razonable usar ese canal para una consulta comercial?\n3. ¿Ofrecemos realmente el servicio en esa zona?\n4. ¿Hay registro de una conversación anterior o de que prefieren no recibir contacto?\n\nEntrega el borrador con la fuente y deja el envío como decisión separada. Al revisar respuestas, distingue una conversación pertinente de una simple confirmación de recepción."
+  }
+]
