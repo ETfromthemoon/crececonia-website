@@ -1,7 +1,7 @@
 import type { BlogPost, WorkbookSheet } from "@/lib/blog";
 
 /** Text on the miniature is repeated by the card title or the full-size sheet. */
-export function Worksheet({ sheet, miniature = false }: { sheet: WorkbookSheet; miniature?: boolean }) {
+export function Worksheet({ sheet, miniature = false, compactResult }: { sheet: WorkbookSheet; miniature?: boolean; compactResult?: string }) {
   return (
     <div className={`sheet-stage${miniature ? " sheet-mini" : ""}`} data-format={sheet.format} aria-hidden={miniature || undefined}>
       <div className="sheet-paper">
@@ -13,6 +13,7 @@ export function Worksheet({ sheet, miniature = false }: { sheet: WorkbookSheet; 
           ))}
         </dl>
         <p className="sheet-result"><span>{sheet.result}</span></p>
+        {compactResult && <p className="sheet-compact-result">{compactResult}</p>}
       </div>
     </div>
   );

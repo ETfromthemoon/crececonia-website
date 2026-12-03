@@ -16,13 +16,13 @@
   align-items: end; padding: clamp(7.5rem, 10vw, 9rem) 0 2rem;
 }
 .workbook-masthead h1, .blog-article h1 { font-family: var(--font-display); font-weight: 500; letter-spacing: -.06em; }
-.workbook-masthead h1 { font-size: clamp(3rem, 5.7vw, 5.8rem); line-height: 1.02; margin: .18em 0 0; }
-.workbook-masthead em { color: var(--blog-green); font-family: var(--font-editorial); font-weight: 400; }
+.workbook-masthead h1 { font-size: clamp(3rem, 5vw, 4.65rem); line-height: 1.02; margin: .18em 0 0; }
+.workbook-masthead em { color: var(--blog-green); font-family: var(--font-editorial); font-weight: 400; white-space: nowrap; }
 .workbook-masthead > p { margin: 0 0 .2rem; color: var(--blog-muted); line-height: 1.6; max-width: 36ch; }
 
-.guide-features { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(.8rem, 2vw, 1.7rem); }
+.guide-features { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: clamp(.8rem, 2vw, 1.7rem); }
 .guide-feature, .guide-card { min-width: 0; color: var(--ink-deep); text-decoration: none; }
-.guide-feature { display: flex; flex-direction: column; border-bottom: 1px solid var(--blog-line); }
+.guide-feature { display: grid; grid-row: span 2; grid-template-rows: subgrid; border-bottom: 1px solid var(--blog-line); }
 .guide-caption { min-width: 0; }
 .guide-feature .guide-caption { display: flex; flex: 1; flex-direction: column; align-items: flex-start; padding: 1rem 0 1.2rem; }
 .guide-caption > strong { display: block; font-family: var(--font-display); font-weight: 550; letter-spacing: -.035em; line-height: 1.18; }
@@ -68,7 +68,8 @@
 .sheet-stage[data-format="Secuencia"] .sheet-rows dt { border-left: 2px solid #879654; padding-left: .55em; }
 .sheet-stage[data-format="Pauta"] .sheet-rows dt::before { content: ""; display: inline-block; width: .64em; height: .64em; border: 1px solid #627645; margin-right: .4em; }
 .sheet-stage[data-format="Registro"] .sheet-paper { border-left: .35rem solid #738667; }
-.guide-feature .sheet-stage { aspect-ratio: 1.4; padding: 7% 10%; }
+.guide-feature .sheet-stage { min-height: 14rem; padding: 1.4rem 9%; }
+.sheet-compact-result { display: none; }
 .sheet-mini .sheet-paper { padding: 7%; }
 .sheet-mini .sheet-format { font-size: clamp(.49rem, 2.15cqi, .67rem); }
 .sheet-mini .sheet-title { font-size: clamp(.95rem, 7.3cqi, 1.85rem); }
@@ -86,7 +87,7 @@
 }
 .blog-shelf ul { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); column-gap: 2rem; list-style: none; margin: 0; padding: 0; }
 .guide-card { display: grid; grid-template-columns: minmax(0,.75fr) minmax(0,1.25fr); align-items: center; gap: 1.15rem; height: 100%; border-top: 1px solid var(--blog-line); padding: 1.1rem 0; }
-.guide-card .sheet-stage { padding: 9%; aspect-ratio: 1.33; }
+.guide-card .sheet-stage { padding: 9%; min-height: 8rem; }
 .guide-card .sheet-rows, .guide-card .sheet-format { display: none; }
 .guide-card .sheet-paper { padding: 9%; }
 .guide-card .sheet-title { margin: 0 0 .45em; padding-bottom: .4em; border-bottom: 1px solid #b5b59e; }
@@ -146,11 +147,13 @@
   .workbook-masthead { padding: 6.4rem 0 1.4rem; }
   .workbook-masthead h1 { font-size: clamp(2.65rem, 10vw, 4rem); }
   .guide-features { grid-template-columns: 1fr; gap: .8rem; }
-  .guide-feature { display: grid; grid-template-columns: minmax(0,1.15fr) minmax(0,1fr); gap: .9rem; align-items: center; padding-bottom: .8rem; }
+  .guide-feature { grid-row: auto; grid-template-rows: auto; grid-template-columns: minmax(0,1fr) minmax(0,1.15fr); gap: .9rem; align-items: center; padding-bottom: .8rem; }
   .guide-feature .guide-caption { padding: .55rem 0; }
-  .guide-feature .sheet-stage { aspect-ratio: auto; min-height: 7.5rem; }
-  .guide-feature .sheet-mini .sheet-format { display: none; }
-  .guide-feature .sheet-title { margin: .15em 0 .5em; }
+  .guide-feature .sheet-stage { min-height: 8rem; padding: .8rem 7%; }
+  .guide-feature .sheet-mini :is(.sheet-format, .sheet-rows, .sheet-result) { display: none; }
+  .guide-feature .sheet-title { margin: .15em 0 .5em; padding-bottom: .4em; border-bottom: 1px solid #b5b59e; }
+  .guide-feature .sheet-compact-result { display: block; margin: 0; color: var(--blog-green); line-height: 1.25; font-weight: 550; }
+  .guide-feature [data-format="Cuenta"] .sheet-compact-result { white-space: nowrap; font-variant-numeric: tabular-nums; }
   .guide-feature strong:not(.sheet-title) { font-size: clamp(1.13rem, 4.4vw, 1.6rem); }
   .guide-action { font-size: .94rem; }
   .blog-topics { margin-top: 1.2rem; }

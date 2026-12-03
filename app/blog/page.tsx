@@ -11,8 +11,8 @@ export const metadata = createPageMetadata({ title: title + " | CrececonIA", des
 
 const featured = [
   { slug: COST_ARTICLE, heading: "¿Cuánto cuesta un piloto de IA?", action: "Ver el desglose" },
-  { slug: "procesos-automatizar-ia-pyme", heading: "¿Qué proceso automatizar primero?", action: "Abrir la matriz" },
-  { slug: "empezar-claude-code-paso-a-paso", heading: "Tu primera sesión con Claude Code", action: "Ver el ejercicio" },
+  { slug: "procesos-automatizar-ia-pyme", heading: "¿Qué proceso automatizar primero?", action: "Abrir la matriz", compactResult: "3 tareas para comparar" },
+  { slug: "empezar-claude-code-paso-a-paso", heading: "Tu primera sesión con Claude Code", action: "Ver el ejercicio", compactResult: "pedidos.txt → resumen.md" },
 ];
 
 function GuideCard({ post, feature }: { post: BlogPost; feature?: (typeof featured)[number] }) {
@@ -20,7 +20,7 @@ function GuideCard({ post, feature }: { post: BlogPost; feature?: (typeof featur
     <a className={feature ? "guide-feature" : "guide-card"} href={`/blog/${post.slug}`}
       aria-description={`${post.sheet.title}. ${post.sheet.result}`}
       data-blog-card={post.slug} data-position={feature ? "destacada" : "tema"}>
-      <Worksheet sheet={post.sheet} miniature />
+      <Worksheet sheet={post.sheet} miniature compactResult={feature && (feature.compactResult ?? post.sheet.result)} />
       <div className="guide-caption">
         <strong>{feature?.heading ?? post.title}</strong>
         {feature ? <span className="guide-action">{feature.action} <span aria-hidden="true">↗</span></span>
