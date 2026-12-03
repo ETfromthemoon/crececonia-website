@@ -39,11 +39,11 @@ Google recomienda contenido útil, original y comprensible, también para sus fu
 | Superficie | Conexión y comprobación | Decisión que informa |
 | --- | --- | --- |
 | Google Search y sus funciones de IA | HTML prerenderizado, una canónica por URL, enlaces desde el índice, sitemap anunciado en robots. Verificar la propiedad en Search Console, enviar el sitemap y revisar indexación y rendimiento filtrando páginas que contienen /blog/. | Qué preguntas generan impresiones, clics y visitas útiles |
-| Bing y Copilot | Sitemap compartido, notificación IndexNow tras publicar y panel de Bing Webmaster Tools. Comprobar la propiedad y el procesamiento en su cuenta. AI Performance muestra una muestra de citas. | Qué URL obtiene menciones y si el buscador conoce la última edición |
+| Bing y Copilot (opción para evaluar con Sergio) | El sitemap público es compatible. Si Sergio elige habilitar la consola, se podrá confirmar el procesamiento y revisar la muestra de citas de AI Performance. | Qué URL obtiene menciones y si el buscador conoce la última edición |
 | ChatGPT Search, Claude y Perplexity | Comprobar acceso público de sus rastreadores de búsqueda a artículos y recursos. El índice se enlaza también desde /llms.txt. Revisar origen de visitas y citas observadas por separado. | Qué pasajes necesitan mejor atribución o una fuente primaria más precisa |
 | PostHog | Proyecto 533562, filtro de producción por host, sin identificadores personales en propiedades editoriales. Los enlaces de cierre usan la lista permitida del rastreador actual. | Qué artículos mueven al lector hacia una ruta útil |
 
-Para comprobar descubrimiento después del despliegue, ejecutar `npm run blog:indexnow -- --inicial`. Comprueba en la web pública las 51 canónicas, el sitemap, BlogPosting y el archivo de prueba de control del dominio. Con `--enviar` notifica esas URLs a los motores participantes. Guardar código y fecha de la respuesta. Para ediciones posteriores pasar solo los slugs modificados. HTTP 200 confirma recepción del aviso y 202 deja pendiente validar la clave. Search Console usa el sitemap para este tipo de contenido. [IndexNow](https://www.indexnow.org/documentation) · [Sitemaps de Google](https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap) · [Verificación de propiedad](https://support.google.com/webmasters/answer/9008080) · [AI Performance de Bing](https://www.bing.com/webmasters/help/?topicid=9f8e7d6c).
+Para verificar el lote tras el despliegue, ejecutar `npm run blog:verificar -- --inicial`. El comando de lectura comprueba las 51 canónicas, el sitemap y BlogPosting. Para ediciones posteriores se pueden pasar los slugs modificados. La tarea editorial no envía URLs ni vincula cuentas. Las altas de plataformas se acuerdan con Sergio. [Sitemaps de Google](https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap) · [Verificación de propiedad](https://support.google.com/webmasters/answer/9008080) · [AI Performance de Bing](https://www.bing.com/webmasters/help/?topicid=9f8e7d6c).
 
 ## Analítica y decisiones
 
@@ -56,7 +56,7 @@ El tablero de PostHog contiene vistas por artículo, origen de las vistas y clic
 
 ## Continuidad editorial
 
-La tarea de Codex se programa semanalmente, los lunes a las 09:00 de Santiago. Antes de escribir comprueba que las cincuenta piezas iniciales están públicas por su URL de producción. Conserva un registro de envíos IndexNow aceptados y revisa si existe ya un borrador de la semana. Prepara una pieza nueva para revisión cuando haya una pregunta distinta, o una actualización sustantiva si la evidencia corresponde a un artículo existente.
+La tarea de Codex se programa semanalmente, los lunes a las 09:00 de Santiago. Antes de escribir comprueba que las cincuenta piezas iniciales están públicas por su URL de producción. Revisa si ya existe un borrador de la semana y consulta únicamente las fuentes de datos aprobadas. Prepara una pieza nueva para revisión cuando haya una pregunta distinta, o una actualización sustantiva si la evidencia corresponde a un artículo existente.
 
 Prioriza primero una pregunta observada en buscadores, después una duda comercial documentada y por último una brecha concreta de la colección. Alterna intención práctica y decisión comercial. Revisa versión de producto y destino del CTA cada vez. El procedimiento y el formato están en [el prompt editorial](prompt.md). La publicación final sigue el flujo de revisión de CrececonIA.
 

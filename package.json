@@ -8,7 +8,7 @@
     "start": "next start",
     "test": "vitest run",
     "test:watch": "vitest",
-    "blog:indexnow": "tsx scripts/blog-indexnow.ts",
+    "blog:verificar": "tsx scripts/blog-verificar.ts",
     "posthog:report": "tsx --env-file-if-exists=.env.local scripts/posthog-report.ts",
     "posthog:email": "tsx --env-file-if-exists=.env.local scripts/posthog-report-email.ts",
     "flow:contract": "tsx --env-file-if-exists=.env.local scripts/flow-contract-check.ts",
