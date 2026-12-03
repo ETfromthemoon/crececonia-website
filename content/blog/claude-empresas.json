@@ -1,0 +1,147 @@
+[
+  {
+    "slug": "claude-para-empresas-guia-espanol",
+    "sheet": {
+      "format": "Secuencia",
+      "title": "Cinco días de práctica",
+      "rows": [
+        {
+          "label": "Lunes y martes",
+          "value": "Elegir tarea y redactar"
+        },
+        {
+          "label": "Miércoles y jueves",
+          "value": "Probar y hacer el relevo"
+        },
+        {
+          "label": "Viernes",
+          "value": "Comparar correcciones"
+        }
+      ],
+      "result": "Una tarea que otra persona puede repetir.",
+      "task": "Reserva un ejemplo ambiguo para mitad de semana y acuerda qué anotarás al entregar la tarea a otro operador."
+    },
+    "title": "Claude para empresas: guía en español para la primera semana",
+    "description": "Cinco jornadas para pasar de un uso individual a una tarea que otro compañero pueda repetir.",
+    "answer": "Para introducir Claude en una empresa, dedica la primera semana a una tarea frecuente que alguien pueda revisar, como resumir una visita o preparar una ficha de producto. Trabaja con ejemplos autorizados, acuerda el formato de salida y prueba con una segunda persona. Al final decide si el método merece adoptarse.",
+    "firstEdition": true,
+    "updated": "2026-12-03",
+    "body": "## Cinco jornadas, un solo entregable\n| Jornada | Trabajo | Qué debe quedar |\n| --- | --- | --- |\n| Lunes | Elegir la tarea y observar cómo se hace hoy | Una entrada y una salida de referencia |\n| Martes | Redactar la instrucción con el operador | Un borrador revisado |\n| Miércoles | Probar una entrada ambigua | Una regla para pedir aclaración |\n| Jueves | Entregar el ejercicio a un compañero | Una lista de pasos que necesitó preguntar |\n| Viernes | Comparar tiempo y correcciones | Decisión de uso y responsable |\n\n## Una primera salida que puedas defender\nPrueba con notas ficticias de una visita comercial y pide un resumen de compromisos. Si el original dice «posible entrega el jueves», el borrador debe conservar esa incertidumbre. Una palabra puede transformar una opción en una promesa al cliente.\n\nSi tu equipo necesita una guía de aprendizaje en español para acompañar el ejercicio, revisa la muestra de [De cero a Claude en una semana](/ebook/de-cero-a-claude-en-una-semana)."
+  },
+  {
+    "slug": "contexto-para-claude-empresa",
+    "sheet": {
+      "format": "Registro",
+      "title": "Contexto de posventa",
+      "rows": [
+        {
+          "label": "Hecho",
+          "value": "Llegó una pieza menos"
+        },
+        {
+          "label": "Política",
+          "value": "Completar si hay stock"
+        },
+        {
+          "label": "Dato pendiente",
+          "value": "Código de la pieza"
+        }
+      ],
+      "result": "La fecha depende de bodega.",
+      "task": "Prepara un borrador y subraya cualquier compromiso que todavía dependa de una confirmación."
+    },
+    "title": "Qué contexto darle a Claude para que el borrador sirva al negocio",
+    "description": "Una ficha de cuatro campos para reducir ambigüedad sin compartir archivos de más.",
+    "answer": "Dale a Claude el contexto mínimo que permite tomar la decisión correcta: destinatario, propósito, datos de referencia y límites del encargo. Incluye un ejemplo de respuesta aceptable y explica qué hacer ante información incompleta. Antes de adjuntar documentos, revisa cuáles están autorizados y qué partes realmente necesita la tarea.",
+    "firstEdition": true,
+    "updated": "2026-12-03",
+    "body": "## Una respuesta de posventa con contexto\n«Contesta este reclamo» deja abierta la política aplicable. Prueba este encargo: «Prepara un borrador para una tienda chilena. El pedido llegó con una pieza faltante. Nuestra política permite completar la entrega cuando bodega confirma disponibilidad. Pide el código de pieza y deja la fecha pendiente». La instrucción distingue la política conocida del hecho que todavía hay que comprobar.\n\n## Quita contexto y observa qué cambia\nRetira del ejemplo los datos que identifiquen a la persona. Si el borrador sigue siendo útil, esos datos sobraban. Retira luego la condición de disponibilidad y verás por qué esa línea sí era importante.\n\nAntes de reutilizar la ficha, agrega el responsable y la fecha de la política. Una instrucción muy clara con una regla vencida puede producir un correo convincente que la empresa ya no puede cumplir."
+  },
+  {
+    "slug": "claude-comparar-propuestas-proveedores",
+    "sheet": {
+      "format": "Matriz",
+      "title": "Ofertas de mantención",
+      "rows": [
+        {
+          "label": "Unidad de cobro",
+          "value": "Visita o mes"
+        },
+        {
+          "label": "Cobertura",
+          "value": "Repuestos y exclusiones"
+        },
+        {
+          "label": "Dato ausente",
+          "value": "Por consultar"
+        }
+      ],
+      "result": "Cada celda remite al párrafo de origen.",
+      "task": "Toma dos ofertas y redacta una pregunta para cada diferencia que impida comparar el costo."
+    },
+    "title": "Cómo usar Claude para comparar propuestas de proveedores",
+    "description": "Una matriz que conserva moneda, exclusiones y respaldo para cada dato.",
+    "answer": "Usa Claude para preparar una matriz de comparación cuando varias cotizaciones describen servicios parecidos con formatos distintos. Define primero las columnas que importan para tu compra y exige una referencia para cada dato. Verifica moneda, período e impuestos en el original antes de comparar los montos o recomendar una adjudicación.",
+    "firstEdition": true,
+    "updated": "2026-12-03",
+    "body": "## Qué debe mostrar la matriz\nSi compras mantención de equipos, una oferta puede cobrar por visita y otra por mes. Pide columnas para unidad de cobro, visitas incluidas, repuestos, plazo de respuesta y exclusiones. Una celda sin información debería contener «por consultar». Incluye junto al dato el número de página o el párrafo que lo respalda.\n\n## Convierte los vacíos en preguntas\nSupón que un proveedor incluye «soporte remoto» y otro menciona «atención en horario hábil». Esas frases describen dimensiones distintas. Solicita que Claude formule dos preguntas separadas: qué canal se usará y en qué horario estará disponible.\n\nPide al comprador que contraste las celdas críticas en las ofertas originales. La matriz final debe permitir que un tercero entienda qué se comparó y qué condiciones siguen abiertas antes de decidir."
+  },
+  {
+    "slug": "claude-manual-operativo",
+    "sheet": {
+      "format": "Secuencia",
+      "title": "Recepción de bultos",
+      "rows": [
+        {
+          "label": "Entrada",
+          "value": "Orden de compra"
+        },
+        {
+          "label": "Revisión",
+          "value": "Contrastar cantidad y código"
+        },
+        {
+          "label": "Diferencia",
+          "value": "Registrar y esperar a compras"
+        }
+      ],
+      "result": "La instrucción tiene persona y acción.",
+      "task": "Entrega dos bultos de muestra y la orden a un compañero. Anota si puede aplicar la regla sin preguntar."
+    },
+    "title": "Cómo convertir notas dispersas en un manual operativo con Claude",
+    "description": "Una guía para separar el procedimiento vigente de los atajos personales.",
+    "answer": "Pide a Claude un primer manual usando notas autorizadas y un caso de trabajo resuelto. Separa los pasos obligatorios, las decisiones que dependen del contexto y las preguntas abiertas. Después entrega el borrador a una persona que no participó en su elaboración y observa dónde necesita ayuda para completar la tarea.",
+    "firstEdition": true,
+    "updated": "2026-12-03",
+    "body": "## Pasa de una frase a una instrucción\n«Después se revisa la recepción» deja sin resolver quién revisa y qué debe mirar. En el borrador para una bodega podría quedar «La persona de recepción contrasta cantidad y código con la orden de compra. Si falta un bulto, registra la diferencia y espera confirmación de compras». Pide al responsable que compruebe esa regla antes de incorporarla.\n\n## Haz una lectura con las manos ocupadas\nEntrega una orden ficticia y dos bultos de muestra. Quien prueba el manual marca el paso en que tuvo que preguntar algo. Si necesitó saber dónde registrar una diferencia, agrega el campo y una muestra del registro. Si pidió permiso para actuar, aclara el límite de decisión.\n\nGuarda versión, fecha y responsable junto al manual. Programa la revisión para cuando cambie el flujo de bodega o la herramienta donde se registra."
+  },
+  {
+    "slug": "claude-informe-semanal-operaciones",
+    "sheet": {
+      "format": "Cuenta",
+      "title": "Tasa de reclamos",
+      "rows": [
+        {
+          "label": "Semana anterior",
+          "value": "4 de 80 pedidos"
+        },
+        {
+          "label": "Semana actual",
+          "value": "5 de 125 pedidos"
+        },
+        {
+          "label": "Tasa",
+          "value": "Del 5 % al 4 %"
+        }
+      ],
+      "result": "Más reclamos, menor proporción.",
+      "task": "Conserva numerador y denominador junto a cada porcentaje y verifica ambos en la planilla."
+    },
+    "title": "Cómo preparar un informe semanal con Claude y comprobar las cifras",
+    "description": "Una revisión de totales y denominadores antes de compartir el resumen de gestión.",
+    "answer": "Usa Claude para redactar el informe a partir de una tabla de cifras ya revisadas. Identifica el período, la unidad de medida y la comparación válida antes de pedir conclusiones. Contrasta cada número con la fuente y separa los hechos observados de las hipótesis que el equipo tendrá que investigar.",
+    "firstEdition": true,
+    "updated": "2026-12-03",
+    "body": "## Una confusión que cambia la lectura\nEn un ejemplo ficticio, la semana pasada hubo cuatro reclamos sobre ochenta pedidos y esta semana cinco sobre ciento veinticinco. El número de reclamos aumentó, mientras la tasa bajó del 5 % al 4 %. Pide que el informe conserve numerador y denominador. Verifica los porcentajes en la planilla.\n\n## Encarga un informe que ayude a decidir\n1. Abre con el indicador y el período que cubre.\n2. Añade una observación respaldada por las cifras.\n3. Pide marcar cualquier explicación causal como hipótesis.\n4. Cierra con una pregunta de gestión y el dato que falta para contestarla.\n\nUna salida sensata para el ejemplo sería revisar si el alza de pedidos se concentró en un canal. Para afirmar que mejoró la atención se necesitaría observar también la mezcla de pedidos, los motivos de reclamo y los tiempos de respuesta."
+  }
+]

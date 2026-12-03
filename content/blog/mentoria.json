@@ -1,0 +1,147 @@
+[
+  {
+    "slug": "mentoria-ia-empresas-o-curso",
+    "sheet": {
+      "format": "Matriz",
+      "title": "La decisión del lunes",
+      "rows": [
+        {
+          "label": "Aprender una fórmula",
+          "value": "Practicar con una guía"
+        },
+        {
+          "label": "Devolución parcial",
+          "value": "Acordar un criterio"
+        },
+        {
+          "label": "Tres sucursales",
+          "value": "Probar la misma regla"
+        }
+      ],
+      "result": "Define quién ejecutará el cambio.",
+      "task": "Escoge una tarea y separa lo que puedes practicar solo de la decisión que requiere a otro responsable."
+    },
+    "title": "Mentoría de inteligencia artificial para empresas o curso grabado: cómo elegir",
+    "description": "Decide según quién hará el trabajo, qué decisiones requieren contexto y cuánto tiempo hay para practicar.",
+    "answer": "Elige mentoría si tu equipo ya tiene un problema concreto, tiempo semanal para ejecutar y decisiones que requieren contexto. Un curso grabado sirve cuando la principal brecha es aprender una técnica a tu ritmo. Si nadie podrá realizar la implementación, compara una tercera ruta antes de comprometer presupuesto.",
+    "firstEdition": true,
+    "updated": "2026-12-03",
+    "body": "## Piensa en el lunes siguiente\nUn jefe de operaciones quiere acortar el cierre semanal. Sabe usar una planilla, pero no logra que las tres sucursales registren devoluciones con el mismo criterio. Puede aprender una fórmula con una guía. Decidir cómo tratar una devolución parcial requiere sentar a los responsables, acordar una regla y probarla en su operación. Ese segundo trabajo encaja mejor con acompañamiento.\n\n## Qué comparar antes de elegir\n| Pregunta | Aprendizaje autónomo | Mentoría |\n| --- | --- | --- |\n| ¿Quién ejecuta? | La persona que estudia | Tu equipo con orientación |\n| ¿Qué llevas a la siguiente instancia? | Dudas sobre el material | Una muestra, una decisión o un bloqueo del proyecto |\n| ¿Qué evidencia queda? | Un ejercicio que puedes repetir | Un cambio probado en tu operación |\n\nCrececonIA pide un objetivo concreto y disponibilidad semanal en su [página de mentoría](/mentoria). Revisa esas condiciones con quien realmente tendrá que ejecutar el plan."
+  },
+  {
+    "slug": "objetivo-90-dias-mentoria-ia",
+    "sheet": {
+      "format": "Secuencia",
+      "title": "Una meta verificable",
+      "rows": [
+        {
+          "label": "Entrada",
+          "value": "Solicitud por correo"
+        },
+        {
+          "label": "Entrega",
+          "value": "Cotización estándar"
+        },
+        {
+          "label": "Prueba",
+          "value": "Revisar líneas contra catálogo"
+        }
+      ],
+      "result": "La responsable comercial demuestra el flujo.",
+      "task": "Reescribe tu meta con una entrada real, una persona que la ejecute y una prueba de aceptación."
+    },
+    "title": "Cómo formular un objetivo de 90 días para una mentoría de IA",
+    "description": "Una frase para conectar proceso, responsable, punto de partida y prueba final.",
+    "answer": "Formula un objetivo que describa qué podrá hacer tu equipo al final del período y cómo lo demostrará. Identifica un proceso, una persona responsable y una medida de partida. Acuerda una meta que quepa en el tiempo disponible y reserva una prueba final con material que el equipo aún no haya trabajado.",
+    "firstEdition": true,
+    "updated": "2026-12-03",
+    "body": "## Reescribe una aspiración amplia\n«Usar IA en ventas» no indica qué revisar en la semana doce. Una formulación más operativa sería «La encargada comercial podrá preparar una cotización estándar desde una solicitud por correo y revisar cada línea con el catálogo vigente». Completa la meta de tiempo después de observar varias cotizaciones reales.\n\n## Distribuye la evidencia\n1. **Al comienzo:** guarda ejemplos anonimizados, tiempos y motivos de devolución.\n2. **Durante las primeras pruebas:** compara un borrador asistido con la cotización que habría aprobado ventas.\n3. **Al cierre:** pide a otra persona del equipo completar el mismo tipo de trabajo con un pedido nuevo.\n\nSi cambian las prioridades comerciales, registra qué objetivo se reemplaza y por qué. Así la conversación de seguimiento sigue ligada a una decisión del negocio."
+  },
+  {
+    "slug": "primera-sesion-mentoria-ia",
+    "sheet": {
+      "format": "Archivo",
+      "title": "Carpeta para la sesión",
+      "rows": [
+        {
+          "label": "Muestra",
+          "value": "Tres correos ficticios"
+        },
+        {
+          "label": "Criterio",
+          "value": "Documentos esperados"
+        },
+        {
+          "label": "Referencia",
+          "value": "Ficha aprobada"
+        }
+      ],
+      "result": "Salir con una prueba y un responsable.",
+      "task": "Prepara una carpeta anonimizada y escribe qué paso consume más tiempo al recibir una solicitud."
+    },
+    "title": "Qué llevar a la primera sesión de mentoría de IA",
+    "description": "Una muestra de trabajo vale más que un inventario completo de herramientas.",
+    "answer": "Lleva un ejemplo de la tarea que quieres mejorar, la salida que hoy considera correcta tu equipo y el punto donde necesita ayuda. Agrega el nombre del responsable y una noción de frecuencia. Con esos elementos la primera sesión puede terminar con un experimento concreto que puedas ejecutar durante la semana.",
+    "firstEdition": true,
+    "updated": "2026-12-03",
+    "body": "## Prepara una carpeta pequeña\nPara un estudio contable que quiere ordenar solicitudes, bastan tres correos ficticios representativos, el listado de documentos esperados y una ficha de recepción ya aprobada. Borra identificadores antes de compartir ejemplos. Adjunta una nota que diga qué situación consume más tiempo: reconocer el tipo de solicitud, pedir antecedentes o registrar la recepción.\n\n## Sal con una tarea que tenga dueño\nUna tarea útil sería «María probará la ficha en cinco solicitudes ficticias y anotará en qué campo dudó». «Explorar herramientas para recepción» deja abiertos el alcance y el criterio de término.\n\nAl final de la sesión, repite con tus palabras qué decisión vas a poder tomar con el ejercicio. Si el resultado no cambiará ninguna decisión, ajusta la prueba antes de llenar otra semana de trabajo."
+  },
+  {
+    "slug": "seguimiento-semanal-mentoria-ia",
+    "sheet": {
+      "format": "Registro",
+      "title": "Bitácora de garantías",
+      "rows": [
+        {
+          "label": "Muestra",
+          "value": "Siete consultas"
+        },
+        {
+          "label": "Correctas",
+          "value": "Cinco fechas de compra"
+        },
+        {
+          "label": "Corrección",
+          "value": "Dos fechas de despacho"
+        }
+      ],
+      "result": "Paula revisa el documento de origen.",
+      "task": "Escribe una fila con muestra, fallo observado y la siguiente comprobación que asumirá una persona."
+    },
+    "title": "Una bitácora semanal para saber si la mentoría mueve el proceso",
+    "description": "Registra un ejemplo probado, una decisión pendiente y un responsable para la siguiente sesión.",
+    "answer": "Lleva una bitácora con el encargo de la semana, la evidencia producida y la decisión que esa evidencia permite tomar. Adjunta una entrada y su salida revisada. El registro debe ser lo bastante breve para actualizarlo al terminar la tarea y lo bastante concreto para que otra persona entienda el bloqueo.",
+    "firstEdition": true,
+    "updated": "2026-12-03",
+    "body": "## Una fila bien escrita\n«Probamos IA en soporte» obliga a reconstruir toda la semana. Una fila más clara sería «En siete consultas de garantía la plantilla recuperó la fecha de compra en cinco. En dos confundió la fecha de despacho. Paula revisará qué documento trae ambas fechas». Las cifras son un ejemplo de cómo anotar una prueba.\n\n## Usa la próxima sesión para decidir\n| Hallazgo | Decisión que prepara |\n| --- | --- |\n| Falta un campo en la entrada | Pedir el dato o aceptar el caso como pendiente |\n| Dos revisores discrepan | Acordar la regla antes de cambiar la instrucción |\n| El equipo repite la tarea sin asistencia | Probar una muestra nueva con otro operador |\n\nGuarda una sola decisión prioritaria por semana. Variar cinco cosas a la vez dificulta saber qué corrigió el problema."
+  },
+  {
+    "slug": "cerrar-mentoria-autonomia-equipo",
+    "sheet": {
+      "format": "Pauta",
+      "title": "Ensayo de relevo",
+      "rows": [
+        {
+          "label": "Caso habitual",
+          "value": "Dos artículos parecidos"
+        },
+        {
+          "label": "Excepción",
+          "value": "Sin equivalente en catálogo"
+        },
+        {
+          "label": "Evidencia",
+          "value": "Explicar la elección"
+        }
+      ],
+      "result": "Quien hizo la guía observa en silencio.",
+      "task": "Entrega la guía a otra persona y marca dónde tuvo que preguntar para resolver cada pedido."
+    },
+    "title": "Cómo saber si tu equipo ya puede seguir sin mentoría",
+    "description": "Una prueba de relevo para comprobar criterio, documentación y autonomía.",
+    "answer": "Tu equipo puede seguir por su cuenta cuando una segunda persona logra repetir el flujo, explicar sus decisiones y resolver una excepción habitual sin ayuda del mentor. Evalúa esa autonomía con un caso nuevo. Deja documentados el criterio de aceptación, la persona a quien escalar dudas y la próxima fecha de revisión.",
+    "firstEdition": true,
+    "updated": "2026-12-03",
+    "body": "## Prueba el relevo entre dos personas\nLa persona que construyó el flujo entrega la guía y observa en silencio. Su compañera recibe un pedido con dos artículos parecidos, selecciona el correcto y registra la razón. Después recibe un producto sin equivalente en el catálogo. Aquí lo valioso es que reconozca el límite y sepa a quién preguntar.\n\n## Qué hacer con cada resultado\nSi resuelve ambos casos y puede explicar por qué, acuerda una revisión interna futura. Si acierta por intuición y la guía no contiene el criterio, incorpora un ejemplo. Si queda bloqueada por un permiso que solo controla el mentor, resuelve el acceso antes de cerrar.\n\nConserva la salida de este ensayo junto a la primera muestra del proyecto. Ambas cuentan mejor el avance que el número de sesiones realizadas."
+  }
+]

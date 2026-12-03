@@ -43,6 +43,9 @@ export function sanitizeAnalyticsDistinctId(value: unknown): string | undefined 
   return normalized;
 }
 export const SEMANTIC_CTA_PAIRS = [
+  { cta: "blog_routes", source: "blog_article" },
+  { cta: "blog_ebook", source: "blog_article" },
+  { cta: "blog_mentoring", source: "blog_article" },
   { cta: "route_selector", source: "ia_selector" },
   { cta: "home_route", source: "home_hero" },
   { cta: "home_route", source: "home_footer" },

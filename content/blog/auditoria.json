@@ -1,0 +1,147 @@
+[
+  {
+    "slug": "auditar-proceso-antes-automatizar-ia",
+    "sheet": {
+      "format": "Pauta",
+      "title": "Auditoría en tres pasos",
+      "rows": [
+        {
+          "label": "Bases",
+          "value": "Fuente, dueño y muestra"
+        },
+        {
+          "label": "Procesos",
+          "value": "Decisiones y excepciones"
+        },
+        {
+          "label": "IA",
+          "value": "Borrador y prueba de calidad"
+        }
+      ],
+      "result": "Escoge una sola parte del proceso.",
+      "task": "Recorre un caso con su responsable y detente en la primera pregunta que todavía carezca de evidencia."
+    },
+    "title": "Cómo auditar un proceso antes de automatizar con IA",
+    "description": "Una pauta de Bases, Procesos e IA para decidir si conviene ordenar, simplificar o probar.",
+    "answer": "Para auditar un proceso, sigue un caso desde la entrada hasta la entrega, identifica al responsable y mide tiempos, errores y esperas. Comprueba después si los pasos existentes siguen siendo necesarios. Solo entonces prueba IA en una parte delimitada y compara su resultado con una muestra del trabajo actual.",
+    "firstEdition": true,
+    "updated": "2026-12-03",
+    "body": "## Tres preguntas en orden\nEl antiguo Protocolo BPI de CrececonIA distinguía Bases, Procesos e IA. El servicio se retiró. Puedes usar las tres preguntas como ejercicio interno:\n\n1. **Bases.** ¿Tenemos una fuente vigente, un dueño y un ejemplo que podamos revisar?\n2. **Procesos.** ¿Qué decisión toma cada persona y qué ocurre con las excepciones?\n3. **IA.** ¿Qué parte se beneficiaría de interpretar lenguaje o preparar un borrador, y cómo comprobaremos la calidad?\n\n## Prueba de escritorio con una devolución\nEn una tienda ficticia, el reclamo trae un número de pedido pero la planilla de cambios solo identifica al cliente por nombre. Antes de clasificar reclamos, incorpora un identificador compartido y comprueba que puedas reconstruir la historia de una devolución. Después mide cuánto cuesta decidir el motivo y cuánto verificar la compra.\n\nCierra la auditoría dejando una acción por escrito: reparar la base, eliminar un paso o ensayar un piloto. Asigna una fecha y una persona que pueda comprobar el resultado."
+  },
+  {
+    "slug": "mapa-proceso-en-una-hoja",
+    "sheet": {
+      "format": "Secuencia",
+      "title": "Traspaso de despacho",
+      "rows": [
+        {
+          "label": "Ventas",
+          "value": "Envía el pedido"
+        },
+        {
+          "label": "Bodega",
+          "value": "Espera confirmación"
+        },
+        {
+          "label": "Transporte",
+          "value": "Recibe la orden"
+        }
+      ],
+      "result": "Marca quién desbloquea cada espera.",
+      "task": "Dibuja tres filas y anota qué documento permitió que el último pedido avanzara al siguiente equipo."
+    },
+    "title": "Cómo dibujar un proceso en una hoja con quien lo ejecuta",
+    "description": "Una entrevista corta para encontrar traspasos, esperas y pasos invisibles.",
+    "answer": "Dibuja el recorrido de un caso terminado con quien hizo el trabajo. Coloca en cada paso la entrada, la persona que actúa y la salida que necesita el siguiente participante. Pídele que vuelva sobre un caso excepcional. Las diferencias entre los dos recorridos revelan decisiones que suelen desaparecer del procedimiento escrito.",
+    "firstEdition": true,
+    "updated": "2026-12-03",
+    "body": "## Empieza por un caso de ayer\nEn vez de preguntar «¿cómo funciona despacho?», pide «muéstrame cómo salió el último pedido que llegó tarde». Dibuja filas para ventas, bodega y transporte. Une cada acción con la información que recibió el siguiente equipo. Si bodega dice que esperó «confirmación», pregunta qué documento o mensaje permitió continuar.\n\n## Busca el trabajo invisible\nMarca con un círculo cada copia manual y con una línea punteada cada espera. En muchas operaciones una persona reconoce por memoria que dos nombres corresponden al mismo cliente. Registra esa decisión y la evidencia que permitiría reproducirla.\n\nValida el mapa recorriéndolo al revés desde la entrega. Si no puedes ubicar la información que usó el transportista, falta un paso. Elige un único traspaso para observar en el siguiente pedido."
+  },
+  {
+    "slug": "medir-linea-base-proceso",
+    "sheet": {
+      "format": "Registro",
+      "title": "Reloj de cotización",
+      "rows": [
+        {
+          "label": "Inicio cliente",
+          "value": "Recepción del correo"
+        },
+        {
+          "label": "Inicio operativo",
+          "value": "Datos completos"
+        },
+        {
+          "label": "Cierre",
+          "value": "Cotización enviada"
+        }
+      ],
+      "result": "Distingue espera del cliente y tiempo activo.",
+      "task": "Elige un pedido y registra los tres momentos con la misma definición que usarás en el piloto."
+    },
+    "title": "Cómo levantar una línea base antes del primer piloto de IA",
+    "description": "Define qué contar, durante qué período y qué casos comparar después.",
+    "answer": "Una línea base describe cómo funciona hoy el proceso usando medidas que podrás repetir después del piloto. Define qué abre y cierra cada caso, qué unidad vas a contar y en qué período. Conserva el volumen y las excepciones junto al tiempo para que el resultado se pueda interpretar.",
+    "firstEdition": true,
+    "updated": "2026-12-03",
+    "body": "## Escribe la definición antes de medir\nPara una cotización, «tiempo de respuesta» puede empezar al recibir el correo o cuando están todos los datos. Ambas medidas sirven para decisiones diferentes. Anota la hora de recepción, la hora en que la solicitud quedó completa y la del envío. Esto permite distinguir experiencia del cliente de tiempo disponible para cotizar.\n\n## Qué guardar por caso\n| Campo | Para qué sirve |\n| --- | --- |\n| Tipo de pedido | Comparar trabajos parecidos |\n| Tiempo activo y espera | Ubicar dónde se consume el plazo |\n| Devolución y motivo | Detectar velocidad ganada a costa de calidad |\n| Fecha y volumen de la jornada | Reconocer días atípicos |\n\nSi el piloto cae en una semana de alta demanda, compara por tipo de pedido y muestra ambos volúmenes. Cuando la muestra sea pequeña, conserva los tiempos individuales y evita atribuir al piloto un cambio que también podría venir de la mezcla de trabajos."
+  },
+  {
+    "slug": "inventario-excepciones-proceso",
+    "sheet": {
+      "format": "Matriz",
+      "title": "Mapa de excepciones",
+      "rows": [
+        {
+          "label": "Sin dirección",
+          "value": "Pedir comuna y calle"
+        },
+        {
+          "label": "Precio distinto",
+          "value": "Comprobar descuento"
+        },
+        {
+          "label": "Doble despacho",
+          "value": "Revisar identificador"
+        }
+      ],
+      "result": "Asigna una primera prueba por excepción.",
+      "task": "Agrega una excepción real, su frecuencia y lo que costaría dejarla pasar."
+    },
+    "title": "Cómo inventariar excepciones antes de diseñar una automatización",
+    "description": "Distingue entradas incompletas, decisiones especiales y fallas de coordinación.",
+    "answer": "Registra cada excepción con el dato que faltó, la decisión que tomó una persona y el camino que permitió cerrar el caso. Agrupa después las excepciones por causa y frecuencia. Así puedes decidir cuáles merecen una regla, cuáles requieren mejorar la entrada y cuáles conviene seguir derivando a un especialista.",
+    "firstEdition": true,
+    "updated": "2026-12-03",
+    "body": "## Una tabla para empezar\n| Lo que ocurrió | Causa probable | Primera prueba |\n| --- | --- | --- |\n| Pedido sin dirección | Falta un campo de origen | Pedir comuna y calle al ingresar |\n| Precio distinto al catálogo | Descuento negociado | Solicitar respaldo comercial |\n| Dos despachos para un pedido | Se reingresó la solicitud | Comprobar el identificador de orden |\n\n## Observa también la gravedad\nUna excepción infrecuente puede tener un costo alto. Antes de dedicar tiempo a automatizarla, pregunta quién la detecta hoy y cuánto puede esperar. Una devolución grande quizá deba seguir llegando a una jefatura aunque solo ocurra una vez al mes.\n\nRevisa el listado con alguien que atienda en horario de alta demanda. Si resuelve excepciones por un chat separado, incorpora ese recorrido al mapa y acuerda dónde quedará registrado el cierre."
+  },
+  {
+    "slug": "decision-continuar-o-detener-piloto",
+    "sheet": {
+      "format": "Matriz",
+      "title": "Acta de cierre",
+      "rows": [
+        {
+          "label": "Continuar",
+          "value": "Criterios cumplidos"
+        },
+        {
+          "label": "Ajustar",
+          "value": "Fallo acotado y corregible"
+        },
+        {
+          "label": "Detener",
+          "value": "Riesgo crítico sin resolver"
+        }
+      ],
+      "result": "Una dirección dudosa exige revisión.",
+      "task": "Define de antemano qué error detiene el piloto y quién documentará la decisión final."
+    },
+    "title": "Cómo decidir si continuar, ajustar o detener un piloto de IA",
+    "description": "Un acta breve para comparar resultados, costo y capacidad de recuperación.",
+    "answer": "Antes de empezar el piloto, acuerda qué resultado justificaría continuarlo, qué falla exigiría detenerlo y quién tomará la decisión. Al cierre, compara con la línea base usando la misma unidad. Incluye las correcciones humanas y los casos pendientes. Un promedio favorable puede convivir con un error que la operación considere inaceptable.",
+    "firstEdition": true,
+    "updated": "2026-12-03",
+    "body": "## Ejemplo de criterios acordados\nEn un piloto de preparación de despachos, el equipo puede aceptar que falte un comentario opcional y exigir que ninguna dirección dudosa se marque como confirmada. Define qué se hará si aparece ese error, incluso si el resto de los pedidos sale más rápido. Conserva la muestra y el detalle del incidente.\n\n## Escribe un acta que conduzca a una acción\n- **Continuar:** se cumplen los criterios y existe responsable para el siguiente volumen.\n- **Ajustar:** el problema se concentra en un tipo de entrada y existe una corrección que se puede probar.\n- **Detener:** el riesgo supera el beneficio observado o el proceso manual ya resuelve el problema a menor costo.\n\nRegistra qué evidencia te haría cambiar de decisión. Así la próxima reunión puede empezar revisando ese dato, sin repetir toda la discusión."
+  }
+]

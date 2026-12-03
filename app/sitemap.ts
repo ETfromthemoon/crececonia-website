@@ -1,4 +1,5 @@
 import type { MetadataRoute } from "next";
+import { blogEntries } from "@/lib/blog";
 import { getLiveCatalogEntries } from "@/lib/ebook-catalog";
 import { getHubItems } from "@/lib/hub";
 import { SITE_URL } from "@/lib/seo";
@@ -35,6 +36,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const uniqueHubDetailRoutes = [...new Map(hubDetailRoutes.map((route) => [route.url, route])).values()];
 
   return [
+    { url: `${SITE_URL}/blog`, lastModified: blogEntries.map(({ post }) => post.updated).sort().at(-1), changeFrequency: "weekly" },
+    ...blogEntries.map(({ href, post }) => ({ url: SITE_URL + href, lastModified: post.updated })),
     ...routes.map((route) => ({
       url: `${SITE_URL}${route.path}`,
       lastModified: CONTENT_LAST_MODIFIED,

@@ -1,0 +1,147 @@
+[
+  {
+    "slug": "implementar-ia-sin-programar",
+    "sheet": {
+      "format": "Registro",
+      "title": "Cierre de una visita",
+      "rows": [
+        {
+          "label": "Equipo",
+          "value": "Revisión realizada"
+        },
+        {
+          "label": "Repuesto",
+          "value": "Cotización sin dueño"
+        },
+        {
+          "label": "Llamada",
+          "value": "Carolina · martes"
+        }
+      ],
+      "result": "Solo la llamada tiene responsable asignada.",
+      "task": "Convierte tres notas de una visita en tareas y vuelve a la frase original para revisar cada responsable."
+    },
+    "title": "Cómo empezar una implementación de IA sin saber programar",
+    "description": "Un ejercicio con notas de trabajo, una plantilla y una salida que puedes comprobar a mano.",
+    "answer": "Puedes implementar un primer uso de IA sin saber programar si eliges una tarea que ya conoces, preparas ejemplos y revisas el resultado antes de usarlo. Empieza con un borrador o una clasificación en las herramientas que tienes. Conecta sistemas cuando hayas comprobado que el criterio funciona y compensa el esfuerzo.",
+    "firstEdition": true,
+    "updated": "2026-12-03",
+    "body": "## Pruébalo con el cierre de una visita\nEscribe tres notas ficticias: «Revisamos el equipo», «Falta cotizar el repuesto» y «Carolina llamará el martes». Pide una tabla con acción, responsable y fecha. Comprueba que la cotización siga sin responsable y que el nombre de Carolina solo aparezca en la llamada. La persona que conoce la visita puede corregir el resultado sin necesidad de escribir código.\n\n## Del ejercicio al trabajo diario\n1. Guarda la instrucción y una salida aprobada en una carpeta compartida.\n2. Pide a un compañero probarla con notas distintas, incluidas algunas incompletas.\n3. Cuenta en cuántas filas tuvo que corregir un responsable o un compromiso.\n4. Decide si mantener el copiado manual, mejorar la plantilla o investigar una integración.\n\nUna integración ahorra el traspaso entre herramientas. Primero comprueba que realmente querrías trasladar ese resultado."
+  },
+  {
+    "slug": "plantilla-solicitudes-sin-codigo",
+    "sheet": {
+      "format": "Registro",
+      "title": "Pedido de imprenta",
+      "rows": [
+        {
+          "label": "Cantidad",
+          "value": "Por confirmar"
+        },
+        {
+          "label": "Tamaño",
+          "value": "Por confirmar"
+        },
+        {
+          "label": "Entrega solicitada",
+          "value": "Jueves"
+        }
+      ],
+      "result": "La terminación puede quedar por definir.",
+      "task": "Diseña los campos de un pedido y entrega un caso incompleto a la persona que hace el presupuesto."
+    },
+    "title": "Cómo diseñar un formulario para que la IA reciba mejores solicitudes",
+    "description": "Una plantilla corta con campos obligatorios y un ejemplo de entrada incompleta.",
+    "answer": "Diseña el formulario empezando por la decisión que alguien tomará con la respuesta. Pide solo los campos necesarios para esa decisión y ofrece una opción explícita cuando el dato se desconoce. Un formulario bien armado reduce las suposiciones que después tendría que corregir el equipo al revisar una salida asistida.",
+    "firstEdition": true,
+    "updated": "2026-12-03",
+    "body": "## Del mensaje libre a una entrada aprovechable\nUna imprenta recibe «Quiero folletos para el jueves». Para presupuestar necesita cantidad, tamaño, terminación y fecha de entrega. Puedes usar un formulario de la herramienta que el equipo ya conoce. Deja la terminación como «por definir» cuando sea razonable cotizar alternativas y separa la fecha requerida del día de la consulta.\n\n## Prueba con quien recibe el pedido\nEntrega dos formularios ficticios al cotizador, uno completo y otro con tamaño pendiente. Pídele que prepare una cotización o una pregunta de aclaración. Si debe llamar para averiguar siempre el mismo dato, agrégalo a la entrada. Si nunca usa un campo, revisa por qué se pide.\n\nAl incorporar IA, encárgale preparar el borrador con los campos existentes y señalar los vacíos. Conserva las respuestas originales para comprobar cada línea."
+  },
+  {
+    "slug": "minutas-con-ia-sin-integraciones",
+    "sheet": {
+      "format": "Matriz",
+      "title": "Propuesta o acuerdo",
+      "rows": [
+        {
+          "label": "«Podría revisar»",
+          "value": "Posibilidad"
+        },
+        {
+          "label": "«Revisará el viernes»",
+          "value": "Compromiso"
+        },
+        {
+          "label": "Responsable",
+          "value": "Daniela, si está confirmado"
+        }
+      ],
+      "result": "Guarda la frase que sustenta el acta.",
+      "task": "Subraya los verbos de una minuta y separa acuerdos de ideas antes de asignar fechas."
+    },
+    "title": "Cómo sacar acuerdos de una reunión sin conectar otra plataforma",
+    "description": "Una pauta para transformar apuntes breves en compromisos revisables por el equipo.",
+    "answer": "Puedes producir una minuta con IA sin grabar la reunión ni integrar el calendario. Toma apuntes de los acuerdos, entrega una copia autorizada y pide una tabla de acciones, responsables y fechas. Devuelve la minuta a quienes participaron para aclarar dudas antes de cargar compromisos en el sistema de trabajo.",
+    "firstEdition": true,
+    "updated": "2026-12-03",
+    "body": "## Dos frases parecidas, dos resultados distintos\n«Daniela podría revisar las muestras» expresa una posibilidad. «Daniela revisará las muestras el viernes» expresa un acuerdo. Una instrucción útil es conservar la frase de origen junto a cada compromiso y separar propuestas de acciones confirmadas. Así la persona que toma el acta puede resolver la ambigüedad sin reconstruir toda la conversación.\n\n## Un cierre de cinco minutos\n- Lee en voz alta los compromisos que afectan a más de un área.\n- Marca como pendiente toda fecha o responsabilidad sin confirmar.\n- Deja las ideas descartadas fuera del listado de acciones.\n- Traslada al tablero solo las filas que una persona validó.\n\nEn la siguiente reunión revisa cuántos acuerdos necesitaron corrección y qué frase generó la duda. Ese registro te ayuda a mejorar tanto las notas como la instrucción."
+  },
+  {
+    "slug": "revisar-planilla-con-ia",
+    "sheet": {
+      "format": "Pauta",
+      "title": "Control de unidades",
+      "rows": [
+        {
+          "label": "Fila A",
+          "value": "12 cajas"
+        },
+        {
+          "label": "Fila B",
+          "value": "12 unidades"
+        },
+        {
+          "label": "Conversión",
+          "value": "Unidades por caja pendientes"
+        }
+      ],
+      "result": "Conserva subtotales por unidad.",
+      "task": "Haz una copia y comprueba cada subtipo de unidad antes de aprobar cualquier cambio de fórmula."
+    },
+    "title": "Cómo revisar una planilla con IA conservando las fórmulas originales",
+    "description": "Un flujo de revisión por copia para identificar filas dudosas sin alterar el registro oficial.",
+    "answer": "Trabaja sobre una copia con datos ficticios o autorizados, identifica las columnas que deben conservarse y pide observaciones por fila. La primera salida puede ser una lista de anomalías con su motivo. Contrasta cada observación con la fórmula o el documento original antes de trasladar una corrección al archivo de trabajo.",
+    "firstEdition": true,
+    "updated": "2026-12-03",
+    "body": "## Prueba con una lista de inventario\nUna fila dice «12 cajas» y otra «12 unidades». Un total de 24 mezcla magnitudes. Pide una salida con identificador de fila, unidad observada y pregunta para bodega. Si el modelo propone convertir las cajas sin saber cuántas unidades traen, esa propuesta queda pendiente.\n\n## Control de cambios al alcance del equipo\n1. Guarda una copia fechada y conserva la fórmula que hoy calcula el total.\n2. Compara la suma por unidad antes y después de cada ajuste aprobado.\n3. Registra quién confirmó la equivalencia de cada caja.\n4. Documenta qué filas siguen abiertas y evita que entren en el total consolidado.\n\nLa habilidad necesaria aquí es conocer el inventario. La asistencia ayuda a encontrar filas que merecen atención, mientras el responsable de bodega conserva el criterio sobre el dato oficial."
+  },
+  {
+    "slug": "cuando-necesitas-integracion-tecnica",
+    "sheet": {
+      "format": "Secuencia",
+      "title": "Un envío repetido",
+      "rows": [
+        {
+          "label": "Primer envío",
+          "value": "Solicitud registrada"
+        },
+        {
+          "label": "Pantalla lenta",
+          "value": "Segundo clic"
+        },
+        {
+          "label": "Comprobación",
+          "value": "¿Ya existe la orden?"
+        }
+      ],
+      "result": "Un identificador por solicitud.",
+      "task": "Reproduce el doble envío con datos de prueba y registra las filas que se crean para revisión técnica."
+    },
+    "title": "Cuándo un flujo sin código necesita apoyo técnico",
+    "description": "Cuatro señales prácticas en permisos, duplicados, recuperación y volumen.",
+    "answer": "Busca apoyo técnico cuando un error pueda repetirse a escala, varias personas modifiquen el mismo registro o el flujo dependa de permisos difíciles de administrar. El paso decisivo es describir qué ocurre al fallar una conexión. Si nadie puede reconstruir los casos pendientes, conviene resolver ese diseño antes de crecer.",
+    "firstEdition": true,
+    "updated": "2026-12-03",
+    "body": "## El pedido que entró dos veces\nImagina un formulario que crea una orden en una planilla. La pantalla demora en responder y una persona vuelve a pulsar enviar. Si aparecen dos órdenes, el equipo necesita una forma de reconocer la solicitud original y comprobar su estado antes de crear otra. Un mejor texto en el formulario por sí solo deja ese riesgo abierto.\n\n## Qué llevar a una revisión técnica\n- La secuencia de pantallas y herramientas que intervienen.\n- Un ejemplo ficticio de entrada repetida y el resultado esperado.\n- Quién puede leer, corregir o cerrar una orden.\n- Cuánto tiempo puede esperar un pedido mientras se recupera el servicio.\n\nCon esa ficha puedes pedir una opinión acotada. A veces bastará con cambiar una opción de la herramienta actual. Otras veces hará falta una integración con registro de errores y recuperación."
+  }
+]

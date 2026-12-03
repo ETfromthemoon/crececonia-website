@@ -6,12 +6,14 @@ import { usePathname } from "next/navigation";
 
 const NAV_LINKS = [
   { label: "Aprender", href: "/aprender" },
+  { label: "Blog", href: "/blog" },
   { label: "Mentoría", href: "/mentoria" },
   { label: "Implementación", href: "/implementacion" },
   { label: "Ebooks", href: "/ebooks" },
 ] as const;
 
 function isCurrentLink(pathname: string, href: (typeof NAV_LINKS)[number]["href"]) {
+  if (href === "/blog") return pathname === href || pathname.startsWith("/blog/");
   if (href === "/ebooks") return /^\/ebooks?(\/|$)/.test(pathname);
   return pathname === href;
 }

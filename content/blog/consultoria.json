@@ -1,0 +1,147 @@
+[
+  {
+    "slug": "elegir-consultoria-ia-chile",
+    "sheet": {
+      "format": "Pauta",
+      "title": "Dos días para cotizar",
+      "rows": [
+        {
+          "label": "Ventas",
+          "value": "Registró la solicitud"
+        },
+        {
+          "label": "Bodega",
+          "value": "Confirmó el stock"
+        },
+        {
+          "label": "Proveedor",
+          "value": "Debe identificar la espera"
+        }
+      ],
+      "result": "Pregunta qué cambiaría el plazo de entrega.",
+      "task": "Lleva las tres horas de un pedido reciente y pide al proveedor que señale dónde intervendría."
+    },
+    "title": "Cómo elegir una consultoría de inteligencia artificial para empresas en Chile",
+    "description": "Cinco preguntas para llevar a una reunión y distinguir qué incluye una propuesta de IA.",
+    "answer": "Elige una consultoría que pueda explicar qué parte de tu operación cambiará, quién quedará a cargo y cómo comprobarán juntos el resultado. Lleva un caso de trabajo a la primera reunión. Pide que la propuesta separe diagnóstico, implementación y mantención en pesos chilenos, con un entregable verificable por etapa.",
+    "firstEdition": true,
+    "updated": "2026-12-03",
+    "body": "## Lleva una cotización que haya dado vueltas\nImagina una distribuidora que demora dos días en cotizar. El vendedor culpa a la redacción del correo. Bodega recuerda que pasó casi todo ese tiempo esperando que alguien confirmara el stock. Lleva las horas de solicitud, confirmación y envío. Pregunta al consultor qué investigaría antes de elegir una herramienta. Si empieza por el correo, pídele que explique cuánto podría cambiar el plazo total.\n\n## Las preguntas que distinguen dos propuestas\n1. ¿Qué evidencia les falta para recomendar una intervención?\n2. ¿Qué artefacto recibirá la persona que hace el trabajo?\n3. ¿Quién aprueba una excepción y cómo vuelve el caso a la operación?\n4. ¿Qué se cobra una sola vez y qué seguirá llegando cada mes?\n5. ¿Qué prueba haremos con un pedido que ustedes aún no conocen?\n\nGuarda las respuestas junto a la oferta. Una consultoría también puede concluir que basta con ordenar el traspaso de stock. Esa conclusión tiene valor si identifica un responsable, una fecha y una forma de comprobar la mejora."
+  },
+  {
+    "slug": "brief-para-cotizar-ia",
+    "sheet": {
+      "format": "Registro",
+      "title": "Encargo de cotización",
+      "rows": [
+        {
+          "label": "Entrada",
+          "value": "Correo y catálogo vigente"
+        },
+        {
+          "label": "Salida",
+          "value": "Códigos, cantidades y dudas"
+        },
+        {
+          "label": "Aceptación",
+          "value": "Compras revisa cada línea"
+        }
+      ],
+      "result": "Stock y descuentos quedan fuera del encargo.",
+      "task": "Reemplaza el ejemplo por un pedido tuyo y entrega el mismo brief a quienes van a cotizar."
+    },
+    "title": "El brief de una página para cotizar un proyecto de IA",
+    "description": "Un encargo comparable empieza con un ejemplo de entrada, una salida y un límite de alcance.",
+    "answer": "Para pedir cotizaciones comparables, entrega el mismo encargo a cada proveedor. Describe quién inicia el trabajo, qué recibe hoy el destinatario, qué falla y qué quedará fuera del piloto. Adjunta un ejemplo anonimizado que todos puedan resolver y reserva otro para evaluar las propuestas en igualdad de condiciones.",
+    "firstEdition": true,
+    "updated": "2026-12-03",
+    "body": "## Una ficha que puedes copiar\n- **Trabajo:** convertir una solicitud de repuestos en un borrador de cotización.\n- **Entrada disponible:** correo con cantidades y catálogo vigente en una planilla.\n- **Salida esperada:** líneas de producto, código de catálogo y lista de dudas.\n- **Fuera de alcance:** confirmar stock, fijar descuentos y enviar al cliente.\n- **Aceptación:** compras reconoce el código correcto o encuentra la duda marcada antes de aprobar.\n\n## Qué pedir en la respuesta\nSolicita que el proveedor devuelva la ficha comentada. Que subraye qué dato necesita de ti, indique quién hará el mantenimiento del catálogo y estime el trabajo por hito. Si da por supuesto que el catálogo tiene códigos únicos, pídele que pruebe dos referencias parecidas. Esa conversación descubre diferencias que se pierden cuando las tres propuestas solo prometen «automatizar cotizaciones».\n\nConserva la ficha con su versión y fecha. Si después agregas stock en línea, podrás cotizar esa ampliación por separado."
+  },
+  {
+    "slug": "costo-total-proyecto-ia-clp",
+    "sheet": {
+      "format": "Cuenta",
+      "title": "Presupuesto de ejemplo",
+      "rows": [
+        {
+          "label": "Inicio",
+          "value": "$600.000"
+        },
+        {
+          "label": "Operación · 3 meses",
+          "value": "$240.000"
+        },
+        {
+          "label": "Revisión · 3 meses",
+          "value": "$144.000"
+        }
+      ],
+      "result": "$984.000 CLP",
+      "task": "Cambia los supuestos en el laboratorio y contrasta el costo total con las horas que tu equipo espera recuperar."
+    },
+    "title": "¿Cuánto cuesta de verdad un piloto de IA en pesos chilenos?",
+    "description": "Una cuenta ilustrativa para incluir puesta en marcha, revisión humana y mantención.",
+    "answer": "Calcula el costo del piloto sumando la instalación, los gastos mensuales y las horas que tu equipo dedicará a revisar resultados. Expresa todo en CLP y usa el mismo horizonte para comparar. Si hay cobros en otra moneda, deja escrito el tipo de cambio supuesto y quién absorbe su variación.",
+    "firstEdition": true,
+    "updated": "2026-12-03",
+    "body": "## Una cuenta con números de ejemplo\nSupón una puesta en marcha de $600.000, una operación de $80.000 al mes y cuatro horas mensuales de revisión a $12.000 cada una. En tres meses serían $600.000 + 3 × ($80.000 + $48.000) = **$984.000 CLP**. Son cifras ilustrativas. El presupuesto real debe precisar impuestos, volumen incluido y costos al superar ese volumen.\n\n## Cuánto trabajo tendría que recuperar\nA $12.000 la hora, $984.000 equivalen a 82 horas en el trimestre. Si la empresa espera recuperar solo 45, tendría que justificar la diferencia con otro efecto medible, por ejemplo, menos devoluciones. Evita contar las mismas horas dos veces como ahorro y como ventas futuras.\n\nPide tres escenarios con los mismos supuestos de revisión y volumen. Anota cuál de ellos te haría detener el piloto antes de renovar la licencia."
+  },
+  {
+    "slug": "evaluar-demo-proveedor-ia",
+    "sheet": {
+      "format": "Pauta",
+      "title": "Tres pedidos de uniformes",
+      "rows": [
+        {
+          "label": "Completo",
+          "value": "Trae talla y cantidad"
+        },
+        {
+          "label": "Ambiguo",
+          "value": "«La talla de la vez pasada»"
+        },
+        {
+          "label": "Incompleto",
+          "value": "Despacho sin comuna"
+        }
+      ],
+      "result": "Comprueba qué pregunta hace el sistema.",
+      "task": "Anota la respuesta esperada para cada pedido antes de mostrar los tres ejemplos al proveedor."
+    },
+    "title": "Qué pedir en una demostración de IA para tu empresa",
+    "description": "Una pauta para probar un caso habitual, una excepción y una entrada incompleta.",
+    "answer": "Pide al proveedor que ejecute un caso nuevo delante de la persona que hará el trabajo. Prepara una entrada habitual, una ambigua y otra con un dato ausente. Evalúa por separado la utilidad de la salida, la forma en que comunica sus límites y el tiempo necesario para corregirla.",
+    "firstEdition": true,
+    "updated": "2026-12-03",
+    "body": "## Diseña la prueba antes de la reunión\nPara una distribuidora de uniformes puedes usar tres solicitudes ficticias. La primera trae talla y cantidad. La segunda dice «la misma talla de la vez pasada». La tercera pide entrega un viernes sin indicar comuna. Escribe de antemano qué debería contestar una persona experimentada en cada situación. Reserva esa pauta para la revisión.\n\n## Qué observar mientras corre el ejemplo\n| Observación | Pregunta para el equipo |\n| --- | --- |\n| El sistema completa un dato ausente | ¿De dónde salió y cómo lo detectaría el operador? |\n| Pide información adicional | ¿La pregunta permite continuar el pedido? |\n| Entrega un borrador correcto | ¿Cuánto tarda dejarlo listo para usar? |\n\nDespués de la demo, entrega los tres borradores sin el nombre del proveedor a quien cotiza. Su capacidad para usarlos o devolverlos con un motivo concreto dice más sobre el encaje operativo que una presentación impecable."
+  },
+  {
+    "slug": "entrega-proyecto-ia-proveedor",
+    "sheet": {
+      "format": "Registro",
+      "title": "Acta de traspaso",
+      "rows": [
+        {
+          "label": "Conexión",
+          "value": "Responsable de la cuenta"
+        },
+        {
+          "label": "Tarifas",
+          "value": "Fuente y fecha de vigencia"
+        },
+        {
+          "label": "Excepción",
+          "value": "Producto fuera de catálogo"
+        }
+      ],
+      "result": "El operador debe poder retomar el pedido.",
+      "task": "Pide a un compañero que use la guía sin ayuda y anota en qué paso tuvo que llamar al proveedor."
+    },
+    "title": "Qué debe quedar en tus manos al cerrar una consultoría de IA",
+    "description": "Un ensayo de traspaso para comprobar accesos, operación y recuperación del proceso.",
+    "answer": "Una consultoría termina bien cuando tu equipo puede operar el flujo, reconocer una falla y volver al procedimiento anterior. Acuerda los entregables antes de contratar. Reserva la última reunión para que una persona de tu empresa ejecute un caso nuevo usando la documentación y sus propios accesos.",
+    "firstEdition": true,
+    "updated": "2026-12-03",
+    "body": "## Arma el paquete de entrega\nPide un mapa de entradas y salidas, inventario de cuentas a nombre de la empresa, instrucciones de operación y un registro de decisiones pendientes. Incluye un responsable por cada conexión. Alguien tiene que saber quién reemplaza la planilla de tarifas cuando cambian los precios y dónde se comprueba que el cambio quedó aplicado.\n\n## Haz un ensayo sin indicaciones\nElige una cotización ficticia con un artículo que ya salió del catálogo. El operador debe detectar el problema, derivarlo al responsable y completar la cotización por el camino manual. Cronometra el recorrido y anota dónde necesitó ayuda.\n\nCierra el traspaso cuando otra persona pueda repetir el ensayo siguiendo las instrucciones corregidas. Si queda una dependencia externa, deja identificado el contacto de soporte, qué cubre y en qué horario responde."
+  }
+]

@@ -11,6 +11,7 @@ export default function Footer() {
           <a href="/mentoria">Mentoría</a>
           <a href="/implementacion">Implementación</a>
           <a href="/ebooks">Ebooks</a>
+          <a href="/blog">Blog de IA aplicada</a>
           <a href="/centro">Centro de conocimiento</a>
           <a href="/ia">Elegir mi ruta</a>
         </div>
