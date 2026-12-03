@@ -8,5 +8,7 @@ export const metadata: Metadata = {
 };
 
 export default function Page() {
-  return <RetiredServiceNotice title="El Protocolo BPI ya no se ofrece." />;
+  return <RetiredServiceNotice title="El Protocolo BPI ya no se ofrece.">
+    <p>Si estás evaluando un proceso, consulta la guía para <a className="underline underline-offset-4" href="/blog/auditar-proceso-antes-automatizar-ia">auditarlo antes de automatizar con IA</a>.</p>
+  </RetiredServiceNotice>;
 }
