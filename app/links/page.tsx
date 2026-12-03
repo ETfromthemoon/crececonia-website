@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { listPublicGuides, listPublicSkills } from "@/lib/public-catalog";
 import Navbar from "@/components/Navbar";
 import styles from "./page.module.css";
+import { SKOOL_COMMUNITY_URL } from "@/lib/community";
 
 export const dynamic = "force-dynamic";
 
@@ -11,7 +12,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/links" },
 };
 
-const SKOOL_URL = "https://www.skool.com/crececonia-4683/about";
+const SKOOL_URL = SKOOL_COMMUNITY_URL;
 
 export default function LinksPage() {
   const freeResources = [

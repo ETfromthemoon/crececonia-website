@@ -1,6 +1,7 @@
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import HubListing from "@/components/HubListing";
+import SkoolInvite from "@/components/SkoolInvite";
 import { getHubItems } from "@/lib/hub";
 import { createPageMetadata } from "@/lib/seo";
 
@@ -25,6 +26,7 @@ export default async function CentroSkillsPage() {
         descripcion="Habilidades listas para instalar en tu entorno de Claude Code. Descarga y empieza en segundos."
         items={items}
         emptyLabel="Próximamente · Estamos preparando las primeras skills"
+        aside={<SkoolInvite placement="skills_index" />}
       />
       <Footer />
     </>
