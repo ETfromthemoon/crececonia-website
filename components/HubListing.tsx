@@ -1,3 +1,4 @@
+import type { ReactNode } from "react";
 import Link from "next/link";
 import HubCard from "@/components/HubCard";
 import type { HubItem } from "@/lib/hub";
@@ -10,12 +11,15 @@ export default function HubListing({
   descripcion,
   items,
   emptyLabel,
+  aside,
 }: {
   eyebrow: string;
   titulo: string;
   descripcion: string;
   items: HubItem[];
   emptyLabel: string;
+  /** Bloque opcional entre el encabezado y el listado (p. ej. la invitación a Skool). */
+  aside?: ReactNode;
 }) {
   return (
     <main className="knowledge-page min-h-screen" style={{ background: "var(--obsidian)", paddingTop: 112 }}>
@@ -74,6 +78,12 @@ export default function HubListing({
           </p>
         </div>
       </section>
+
+      {aside && (
+        <section className="px-6 pb-12">
+          <div className="max-w-6xl mx-auto">{aside}</div>
+        </section>
+      )}
 
       {/* Grid */}
       <section className="px-6 pb-24">
