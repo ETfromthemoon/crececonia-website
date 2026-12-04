@@ -3,12 +3,13 @@ import { listPublicGuides, listPublicSkills } from "@/lib/public-catalog";
 import Navbar from "@/components/Navbar";
 import styles from "./page.module.css";
 import { SKOOL_COMMUNITY_URL } from "@/lib/community";
+import { whatsappUrl } from "@/lib/contact";
 
 export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = {
   title: "Enlaces · CrececonIA",
-  description: "Ebooks, comunidad y redes sociales de CrececonIA en un solo lugar.",
+  description: "Recursos, comunidad y contacto directo por WhatsApp para proyectos de implementación de IA.",
   alternates: { canonical: "/links" },
 };
 
@@ -21,6 +22,8 @@ export default function LinksPage() {
   ];
   const latestFree = freeResources.filter((resource) => Number.isFinite(resource.date)).sort((a, b) => b.date - a.date)[0];
   const links = [
+    { title: "Consultar mi proyecto por WhatsApp", href: whatsappUrl("Hola Sergio, quiero conversar sobre una implementación para mi proyecto. Mi nombre es: "), detail: "Cuéntame qué proceso quieres mejorar", external: true },
+    { title: "Cómo trabajamos una implementación", href: "/implementacion", detail: "Alcance, requisitos e inversión" },
     { title: "Claude a Nivel Experto", href: "/ebook/claude-nivel-experto" },
     { title: "Empieza gratis", href: latestFree?.href ?? "/centro", detail: latestFree?.title },
     { title: "Todos los ebooks", href: "/ebooks" },

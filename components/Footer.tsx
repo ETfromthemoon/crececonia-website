@@ -1,3 +1,5 @@
+import { whatsappUrl } from "@/lib/contact";
+
 export default function Footer() {
   return (
     <footer className="site-footer">
@@ -16,7 +18,8 @@ export default function Footer() {
           <a href="/ia">Elegir mi ruta</a>
         </div>
         <div className="footer-contact">
-          <span>¿No sabes qué servicio te conviene?</span>
+          <span>¿Tienes un proyecto o proceso que quieres implementar?</span>
+          <a href={whatsappUrl("Hola Sergio, quiero conversar sobre una implementación para mi proyecto. Mi nombre es: ")} target="_blank" rel="noopener noreferrer">Consultar mi proyecto por WhatsApp →</a>
           <a href="/ia">Comparar rutas y requisitos →</a>
         </div>
       </div>

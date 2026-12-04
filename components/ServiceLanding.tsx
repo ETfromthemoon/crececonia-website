@@ -3,6 +3,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import QualificationForm from "@/components/QualificationForm";
 import type { ReactNode } from "react";
+import { whatsappUrl } from "@/lib/contact";
 
 type Service = "aprender" | "mentoria" | "implementacion";
 type ServiceData = {
@@ -93,6 +94,7 @@ export default function ServiceLanding({ service }: { service: Service }) {
   const data = DATA[service];
   return <><Navbar /><main className={`service-page service-${service}`}>
     <section className="service-hero site-container"><div className="service-hero-copy"><span className="eyebrow">{data.kicker}</span><h1>{data.title}</h1><p className="hero-lead">{data.lead}</p>{data.fit && <p className="hero-qualification-note"><strong>Inversión:</strong> {data.fit.investment}</p>}<div className="hero-actions"><a className="button button-dark" href={service === "aprender" ? "/ebooks" : "#requisitos"} data-analytics-cta={service === "aprender" ? "service_learning" : "service_requirements"} data-analytics-source="service_hero">{service === "aprender" ? "Explorar ebooks" : "Revisar requisitos"} <span>↓</span></a><a className="text-link" href="/ia">Volver al selector</a></div></div><div className="hero-signal"><span className="signal-index">0{service === "aprender" ? 1 : service === "mentoria" ? 2 : 3}</span><p>{data.promise}</p><div className="signal-line" /><span className="signal-caption">{data.proof}</span></div></section>
+    {service === "implementacion" && <section className="site-container"><p>Si ya tienes un proyecto o proceso definido, puedes contármelo directamente.</p><a className="button button-dark" href={whatsappUrl("Hola Sergio, quiero conversar sobre una implementación para mi proyecto. El proceso que quiero mejorar es: ")} target="_blank" rel="noopener noreferrer" data-analytics-cta="implementation_whatsapp" data-analytics-source="service_hero">Consultar implementación por WhatsApp →</a></section>}
     <section className="service-band"><div className="site-container service-band-inner"><span>CrececonIA / {service}</span><span>Una escalera, no tres caminos desconectados.</span></div></section>
     {data.fit && <section id="requisitos" className="service-decision"><div className="site-container"><div className="service-decision-heading"><span className="eyebrow">Antes de postular</span><h2>Elige esta vía solo si te ves en estas condiciones.</h2><p>{data.fit.investment}</p></div><div className="service-decision-grid"><div><span className="service-decision-label">Sí es para ti si</span><ul>{data.fit.ideal.map((item) => <li key={item}>{item}</li>)}</ul></div><div><span className="service-decision-label">No es para ti si</span><ul>{data.fit.notFor.map((item) => <li key={item}>{item}</li>)}</ul></div></div></div></section>}
     <section className="service-content site-container"><div><span className="eyebrow">Cómo se ve</span><h2>Un siguiente paso que cabe en tu realidad.</h2></div><div className="service-features">{data.features.map((feature, index) => <div className="feature-row" key={feature}><span>0{index + 1}</span><p>{feature}</p></div>)}</div></section>
