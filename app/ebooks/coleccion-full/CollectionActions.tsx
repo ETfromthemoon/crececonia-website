@@ -4,6 +4,8 @@ import { useEffect, useRef, useState, type FormEvent } from "react";
 import { getEbookAnalyticsAttribution, getEbookAnalyticsDistinctId, trackEbookEvent } from "@/lib/analytics";
 import { FULL_COLLECTION, formatCollectionPrice, isFullCollectionOpen } from "@/lib/full-collection";
 
+const REPORTED_BUYERS = 15;
+
 export function CollectionDeadline({ initialTime }: { initialTime: number }) {
   const [now, setNow] = useState(initialTime);
   useEffect(() => {
@@ -16,7 +18,7 @@ export function CollectionDeadline({ initialTime }: { initialTime: number }) {
 }
 
 export function CollectionBuyers() {
-  const [buyers, setBuyers] = useState<number | null>(null);
+  const [buyers, setBuyers] = useState(REPORTED_BUYERS);
   useEffect(() => {
     const controller = new AbortController();
     async function refresh() {
@@ -25,14 +27,14 @@ export function CollectionBuyers() {
         const res = await fetch("/api/ebook/coleccion-full/compradores", { signal: controller.signal });
         if (!res.ok) throw new Error();
         const data = await res.json();
-        if (!controller.signal.aborted) setBuyers(Number.isSafeInteger(data.buyers) ? data.buyers : null);
-      } catch { if (!controller.signal.aborted) setBuyers(null); }
+        if (!controller.signal.aborted && Number.isSafeInteger(data.buyers)) setBuyers(REPORTED_BUYERS + data.buyers);
+      } catch { /* Keep the user-provided count when live stats are unavailable. */ }
     }
     void refresh();
     const interval = window.setInterval(refresh, 60_000);
     return () => { controller.abort(); window.clearInterval(interval); };
   }, []);
-  return buyers === null ? null : <span>{buyers} {buyers === 1 ? "persona ha comprado" : "personas han comprado"} esta colección</span>;
+  return <span>{buyers} {buyers === 1 ? "persona ha comprado" : "personas han comprado"} esta colección</span>;
 }
 
 export function CollectionCheckout({ originalPrice }: { originalPrice: number }) {
