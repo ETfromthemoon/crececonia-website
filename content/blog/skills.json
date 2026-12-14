@@ -3,30 +3,30 @@
     "slug": "diferencia-prompt-skill-claude",
     "sheet": {
       "format": "Matriz",
-      "title": "Una minuta repetible",
+      "title": "Minuta de un pedido de etiquetas",
       "rows": [
         {
-          "label": "Prompt de hoy",
-          "value": "Notas de esta visita"
+          "label": "Acuerdo",
+          "value": "Etiquetas azules aprobadas"
         },
         {
-          "label": "Regla de la skill",
-          "value": "Separar acuerdos y pendientes"
+          "label": "Tarea asignada",
+          "value": "Dani envía el diseño el jueves"
         },
         {
-          "label": "Dato ausente",
-          "value": "Marcar responsable pendiente"
+          "label": "Por resolver",
+          "value": "Cantidad para bodega, sin responsable ni plazo"
         }
       ],
-      "result": "La siguiente visita cambia los apuntes.",
-      "task": "Subraya qué parte de tu instrucción cambiaría mañana y qué regla debe seguir igual para todo el equipo."
+      "result": "La fecha del diseño queda en la tarea de Dani.",
+      "task": "Toma una nota de reunión sin datos de clientes. Llena las tres filas y pídele a un colega que subraye en la nota de dónde salió cada nombre y cada plazo."
     },
     "title": "¿Cuál es la diferencia entre un prompt y una skill en Claude?",
-    "description": "Un encargo de hoy y un método para repetirlo con el próximo cliente.",
-    "answer": "Un prompt expresa lo que necesitas en una conversación. Una skill reúne instrucciones y, cuando hace falta, ejemplos o archivos para repetir un método. Si dos personas deben obtener cotizaciones con el mismo criterio y la misma estructura, vale la pena escribir la skill y probarla con casos que ambas conozcan.",
+    "description": "Compara dos minutas hechas con los mismos apuntes. Decide cuándo basta un prompt y cuándo conviene guardar los criterios del equipo en una skill de Claude.",
+    "answer": "Un prompt le pide a Claude una tarea concreta, como resumir la reunión de hoy. Una skill guarda instrucciones que el equipo puede reutilizar con apuntes distintos. Si alguien va a tomar decisiones con esa minuta, acuerden primero cómo distinguir una decisión de una propuesta y qué anotar cuando falta un responsable.",
     "firstEdition": true,
-    "updated": "2026-12-03",
-    "body": "## Mira cómo cambia el encargo\nUn buen prompt para hoy sería «Ordena estos apuntes de visita en acuerdos, pendientes y responsables. Marca los responsables ausentes». Puedes evaluar la salida mirando tus notas. La próxima semana otra persona podría pedir una «minuta» y obtener un formato distinto.\n\nUna skill de minutas documentaría los tres bloques, qué significa un acuerdo y qué hacer ante un pendiente sin dueño. El prompt del día solo aportaría las notas y el contexto de esa visita.\n\n## Cuándo invertir en una skill\n| Señal observable | Decisión práctica |\n| --- | --- |\n| Aún estás descubriendo qué salida sirve | Itera el encargo en conversación |\n| El formato ya fue aprobado y se repite | Captura el método en una skill |\n| Hay tres criterios contradictorios | Resuélvelos con el equipo antes de empaquetar |\n\nComprueba el resultado con una minuta nueva y una sin acuerdos. [Documentación de skills de Anthropic](https://code.claude.com/docs/en/skills)."
+    "updated": "2026-12-14",
+    "body": "## Dos minutas a partir de los mismos apuntes\nImagina que trabajas en una imprenta. Al terminar una reunión quedan estas tres frases en tu cuaderno. El pedido y las dos minutas de este ejercicio son ficticios.\n\n> El equipo aprueba las etiquetas azules. Dani enviará el diseño el jueves. Falta confirmar cuántas etiquetas necesita la bodega.\n\n| Con un prompt para esta reunión | Con una skill de minutas del equipo |\n| --- | --- |\n| Pides «Resume estos apuntes en dos frases para contarle a mi socia cómo vamos». | Le das los mismos apuntes y pides «Prepara la minuta con la pauta del equipo». La pauta separa acuerdos, tareas asignadas y asuntos por resolver. |\n| **Resumen posible.** El equipo aprobó las etiquetas azules y Dani enviará el diseño el jueves. Falta confirmar la cantidad para bodega. | **Acuerdo.** Etiquetas azules aprobadas. **Tarea asignada.** Dani envía el diseño el jueves. **Por resolver.** Falta confirmar la cantidad para bodega y asignar responsable y plazo. |\n\nA tu socia le puede bastar el resumen para ponerse al día. Quien coordina el pedido necesita además ver a simple vista que todavía debe asignarle a alguien la consulta a bodega. El jueves corresponde al envío del diseño.\n\n## Qué conviene guardar para la próxima reunión\nTambién puedes obtener la segunda minuta con un prompt si escribes en él los mismos criterios. Prueba esta instrucción con los apuntes de la imprenta.\n\n> Registra como acuerdo solo una decisión aprobada en los apuntes. Si la sección queda vacía, escribe «Sin acuerdos». Separa las tareas asignadas de los asuntos por resolver. Copia el responsable y el plazo junto a su propia tarea. Si falta alguno, márcalo como pendiente.\n\nLas notas del pedido cambian en cada reunión. Estos criterios pueden servirle incluso a quien mañana tome la minuta por primera vez. En Claude Code, las instrucciones de una skill se guardan en un archivo llamado `SKILL.md`. La carpeta también puede incluir una minuta aprobada como ejemplo. [Guía de skills de Claude Code](https://code.claude.com/docs/es/skills) · [Formato de Agent Skills](https://agentskills.io/specification).\n\n## Una prueba para decidir si vale la pena\nCambia solo la primera frase por «El equipo está evaluando las etiquetas azules». La minuta debería dejar la elección del color por resolver y registrar que aún no hay acuerdos. La tarea de Dani conserva su fecha y la cantidad para bodega sigue pendiente. Pídele a otra persona que revise ambas minutas con los apuntes al lado.\n\nSi buscan un resumen distinto para cada destinatario, pueden seguir ajustando el prompt en cada reunión. Si ambos necesitan las mismas tres filas y coinciden al clasificar las dos versiones, ya tienen una pauta que vale la pena compartir. Si discrepan sobre si el color quedó aprobado, aclaren qué evidencia van a aceptar como acuerdo antes de guardar la regla."
   },
   {
     "slug": "convertir-prompt-en-skill",
