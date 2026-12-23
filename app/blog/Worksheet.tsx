@@ -30,5 +30,5 @@ export function WorksheetDownload({ post }: { post: BlogPost }) {
   ].join("\r\n");
 
   return <a className="sheet-download" href={`data:text/plain;charset=utf-8,${encodeURIComponent("\uFEFF" + contents)}`}
-    download={`cuaderno-${post.slug}.txt`} data-analytics-ignore="true">Descargar ficha editable <span aria-hidden="true">↓</span></a>;
+    download={`cuaderno-${post.slug}.txt`} data-blog-worksheet="true" data-analytics-ignore="true">Descargar ficha editable <span aria-hidden="true">↓</span></a>;
 }

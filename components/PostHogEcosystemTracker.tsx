@@ -50,7 +50,12 @@ export default function PostHogEcosystemTracker() {
 
     const onLinkClick = (event: MouseEvent) => {
       const target = event.target instanceof Element ? event.target.closest("a") : null;
-      if (!target || target.dataset.analyticsIgnore === "true") return;
+      if (!target) return;
+      if (pageType === "blog_article" && target.dataset.blogWorksheet === "true") {
+        trackEvent("blog_worksheet_download_clicked");
+        return;
+      }
+      if (target.dataset.analyticsIgnore === "true") return;
       const semanticCta = analyticsSemanticCta(target);
       if (semanticCta) trackEvent("ecosystem_cta_clicked", semanticCta);
       trackEvent("ecosystem_link_clicked", analyticsLinkDestination(target.href, window.location.href));

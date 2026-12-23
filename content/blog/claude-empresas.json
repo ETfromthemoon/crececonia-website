@@ -2,31 +2,31 @@
   {
     "slug": "claude-para-empresas-guia-espanol",
     "sheet": {
-      "format": "Secuencia",
-      "title": "Cinco días de práctica",
+      "format": "Registro",
+      "title": "Una caja, dos medidas",
       "rows": [
         {
-          "label": "Lunes y martes",
-          "value": "Elegir tarea y redactar"
+          "label": "Producto",
+          "value": "Caja de archivo de cartón con tapa"
         },
         {
-          "label": "Miércoles y jueves",
-          "value": "Probar y hacer el relevo"
+          "label": "Medidas exteriores",
+          "value": "32 × 24 × 12 cm"
         },
         {
-          "label": "Viernes",
-          "value": "Comparar correcciones"
+          "label": "Medidas interiores",
+          "value": "Por confirmar"
         }
       ],
-      "result": "Una tarea que otra persona puede repetir.",
-      "task": "Reserva un ejemplo ambiguo para mitad de semana y acuerda qué anotarás al entregar la tarea a otro operador."
+      "result": "Ventas debe consultar el espacio interior.",
+      "task": "Elige un producto. Completa los tres campos con la nota del proveedor y pide a un compañero que repita el ejercicio. Anoten qué corrigieron y cuánto tardaron en revisar la ficha."
     },
     "title": "Claude para empresas: guía en español para la primera semana",
-    "description": "Cinco jornadas para pasar de un uso individual a una tarea que otro compañero pueda repetir.",
-    "answer": "Para introducir Claude en una empresa, dedica la primera semana a una tarea frecuente que alguien pueda revisar, como resumir una visita o preparar una ficha de producto. Trabaja con ejemplos autorizados, acuerda el formato de salida y prueba con una segunda persona. Al final decide si el método merece adoptarse.",
+    "description": "Prueba Claude en tu pyme con dos fichas de producto. Incluye la instrucción, las respuestas esperadas y una pauta para decidir el viernes si vale la pena seguir.",
+    "answer": "Para empezar a usar Claude en tu empresa, elige una tarea que otra persona pueda revisar con el original a la vista. Esta semana, dos compañeros convertirán notas de un proveedor en fichas de catálogo. El viernes podrán decidir si seguir probando el método según los datos que tuvieron que corregir y el tiempo que les tomó.",
     "firstEdition": true,
-    "updated": "2026-12-03",
-    "body": "## Cinco jornadas, un solo entregable\n| Jornada | Trabajo | Qué debe quedar |\n| --- | --- | --- |\n| Lunes | Elegir la tarea y observar cómo se hace hoy | Una entrada y una salida de referencia |\n| Martes | Redactar la instrucción con el operador | Un borrador revisado |\n| Miércoles | Probar una entrada ambigua | Una regla para pedir aclaración |\n| Jueves | Entregar el ejercicio a un compañero | Una lista de pasos que necesitó preguntar |\n| Viernes | Comparar tiempo y correcciones | Decisión de uso y responsable |\n\n## Una primera salida que puedas defender\nPrueba con notas ficticias de una visita comercial y pide un resumen de compromisos. Si el original dice «posible entrega el jueves», el borrador debe conservar esa incertidumbre. Una palabra puede transformar una opción en una promesa al cliente.\n\nSi tu equipo necesita una guía de aprendizaje en español para acompañar el ejercicio, revisa la muestra de [De cero a Claude en una semana](/ebook/de-cero-a-claude-en-una-semana)."
+    "updated": "2026-12-21",
+    "body": "## Lunes y martes · De la nota del proveedor a la ficha de producto\n\nImagina que llevas el catálogo de una tienda de artículos de oficina. El lunes te llega una nota ficticia del proveedor. Dice «Caja de archivo de cartón con tapa. Medidas exteriores de 32 × 24 × 12 cm». Un cliente quiere saber si su carpeta cabe adentro. Prepara la ficha a mano y anota cuánto demoraste en dejarla lista para que alguien de ventas la use.\n\nEl martes abre un chat de Claude. Pega la nota ficticia junto con este pedido. «Prepara una ficha para ventas con tres campos. Llámalos Producto, Medidas exteriores y Medidas interiores. Copia las medidas con su unidad. En el campo que falte escribe “por confirmar”. Usa solo la nota del proveedor». Puedes hacer el ejercicio en el navegador. [Guía de Anthropic para empezar a usar el chat](https://support.claude.com/es/articles/8114491-comienza-con-claude).\n\n| Campo | Ficha esperada |\n| --- | --- |\n| Producto | Caja de archivo de cartón con tapa |\n| Medidas exteriores | 32 × 24 × 12 cm |\n| Medidas interiores | Por confirmar |\n\nComprueba las tres filas con la nota. Si Claude usa las medidas exteriores para llenar también las interiores, marca esa corrección. Ventas todavía tiene que preguntarle al proveedor cuánto espacio útil hay dentro de la caja.\n\n## Miércoles y jueves · ¿Puede continuar alguien de otro turno?\n\nEl miércoles el proveedor te escribe de nuevo. Agrega su frase «Medidas interiores confirmadas de 30 × 22 × 11 cm» al final de la nota. Repite el encargo. Ahora la última fila debe decir **30 × 22 × 11 cm** y la fila de medidas exteriores debe conservar **32 × 24 × 12 cm**. Así puedes comprobar que el borrador incorpora una confirmación y mantiene los dos datos en su lugar. Anthropic recomienda definir de antemano qué cuenta como acierto y probar entradas ambiguas o incompletas. [Guía de Anthropic para evaluar resultados](https://platform.claude.com/docs/es/test-and-evaluate/develop-tests).\n\nEl jueves entrega a alguien de ventas la instrucción y las dos versiones de la nota, sin las respuestas esperadas. Pídele que prepare cada ficha en un chat nuevo y revise los datos antes de entregarla. Registra qué tuvo que preguntar, qué celdas corrigió y cuántos minutos tardó, incluida la revisión.\n\n## Viernes · Decide si probar con el siguiente producto\n\nCompara el tiempo manual del lunes con el tiempo completo de la primera ficha del jueves. Si tu compañero distinguió las medidas en ambos casos y tuvo la ficha revisada en menos tiempo, repite la prueba con una nota de tu catálogo que tengas permiso para compartir. Dos fichas sirven para decidir qué probar después. Para estimar el ahorro semanal necesitarás observar más productos y sumar el tiempo de sus correcciones.\n\nSi la ficha daba por confirmada una medida ausente, mantén la revisión de ventas y cambia una cosa en la instrucción. Por ejemplo, pide copiar al lado de cada medida la frase que la respalda. Repite el caso con la nota incompleta antes de entregar otra ficha."
   },
   {
     "slug": "contexto-para-claude-empresa",

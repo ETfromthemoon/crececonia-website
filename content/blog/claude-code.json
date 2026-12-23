@@ -32,30 +32,30 @@
     "slug": "carpeta-practica-claude-code",
     "sheet": {
       "format": "Archivo",
-      "title": "Carpeta de práctica",
+      "title": "Un pedido de cinco cajas",
       "rows": [
         {
           "label": "solicitud.txt",
-          "value": "Tres cajas azules, dos verdes"
+          "value": "3 azules y 2 verdes"
         },
         {
           "label": "catalogo.csv",
-          "value": "Color y código"
+          "value": "Azul AZ-01 · Verde VE-02"
         },
         {
           "label": "aceptacion.txt",
-          "value": "Una fila por producto"
+          "value": "Fecha por confirmar"
         }
       ],
-      "result": "Salida nueva: respuesta.md.",
-      "task": "Crea los tres archivos y verifica que la salida conserve los originales y marque la fecha ambigua."
+      "result": "Dos filas y cinco cajas en respuesta.md.",
+      "task": "Repite el pedido con dos cajas oliva en vez de verdes. Guarda la segunda respuesta aparte y comprueba qué código queda pendiente."
     },
     "title": "Qué archivos poner en tu primera carpeta de Claude Code",
-    "description": "Un pequeño pedido ficticio que se puede revisar sin abrir los documentos del negocio.",
-    "answer": "Arma una carpeta con una entrada ficticia, una pauta de aceptación y un lugar para la salida. Usa un problema que conozcas lo suficiente para detectar un error a simple vista. Esto permite aprender cómo trabaja Claude Code sin poner el correo, el catálogo ni los documentos reales de la empresa en la prueba.",
+    "description": "Prepara tres archivos de ejemplo, cruza un pedido con un catálogo y revisa qué hace Claude Code cuando falta un código o una fecha de despacho.",
+    "answer": "Para practicar con Claude Code, guarda tres archivos en una carpeta vacía. El primero contiene un pedido ficticio, el segundo relaciona cada color con su código y el tercero indica cómo revisar la respuesta. Con cinco cajas de dos colores puedes comprobar las cantidades y detectar si Claude completa por su cuenta una fecha de despacho.",
     "firstEdition": true,
-    "updated": "2026-12-03",
-    "body": "## Tres archivos para una tarea\n- **solicitud.txt:** «Necesito tres cajas azules y dos verdes para el jueves».\n- **catalogo.csv:** dos columnas, color y código, con una fila para azul y otra para verde.\n- **aceptacion.txt:** «Cada línea debe tener código, cantidad y color. La fecha queda por confirmar si el pedido no indica la semana».\n\n## Define la frontera del ejercicio\nAbre Claude Code dentro de esa carpeta. Pide una tabla en «respuesta.md» y especifica que los tres archivos originales deben conservarse. Revisa si tomó el jueves como fecha completa y si mantuvo la cantidad de cada color. Cambia luego «verde» por «oliva», que está ausente del catálogo.\n\nEl segundo pedido prueba algo distinto del primero: qué hace la herramienta cuando no encuentra el código. Anota esa observación antes de incorporar más documentos."
+    "updated": "2026-12-07",
+    "body": "## Prepara tres archivos que puedas revisar a simple vista\n\nCrea una carpeta llamada `practica-pedidos`. Abre un editor de texto para guardar en ella el pedido, el catálogo y la pauta de revisión. Anthropic explica cómo trabajar con Claude Code en carpetas de documentos. [Flujos de trabajo de Claude Code](https://code.claude.com/docs/es/common-workflows).\n\nEn **`solicitud.txt`**, guarda este pedido tal como llegó: «Necesito tres cajas azules y dos verdes para el jueves».\n\nEn **`catalogo.csv`**, copia estas tres líneas. La primera nombra las columnas y las otras dos son los únicos productos disponibles.\n\n```csv\ncolor,codigo\nazul,AZ-01\nverde,VE-02\n```\n\nEn **`aceptacion.txt`**, escribe: «Entrega una fila por color, con su cantidad y código. Si el color falta en el catálogo, escribe “por confirmar” en el código. Si falta la fecha exacta de despacho, escribe “fecha por confirmar”».\n\n## Genera la respuesta y compárala con el pedido\n\nCon Claude Code instalado, abre la terminal en `practica-pedidos` y ejecuta `claude`. Si necesitas instalarlo o iniciar sesión, sigue la [guía oficial de inicio en español](https://code.claude.com/docs/es/quickstart).\n\nEscribe: «Lee solicitud.txt, catalogo.csv y aceptacion.txt. Crea respuesta.md con el detalle del pedido y la fecha de despacho. Conserva los tres archivos originales».\n\nAbre `respuesta.md` en tu editor. Estas son las dos filas que deberías encontrar en el ejemplo ficticio:\n\n| Color | Cajas | Código |\n| --- | ---: | --- |\n| Azul | 3 | AZ-01 |\n| Verde | 2 | VE-02 |\n\nEl total es de cinco cajas. El despacho debe quedar como «fecha por confirmar». Si aparece una fecha del calendario, vuelve al pedido y busca el día, el mes y el año que la justificarían. El cliente solo escribió «el jueves».\n\n## Prueba qué pasa con un color que falta\n\nHaz una copia de `solicitud.txt` llamada `pedido-oliva.txt`. Cambia «dos verdes» por «dos oliva». Pide a Claude que lea el nuevo pedido con el mismo catálogo y la misma pauta, y que guarde el resultado en `respuesta-oliva.md`.\n\nCompara las dos respuestas. Las tres cajas azules conservan `AZ-01`. Las dos oliva cuentan para el total de cinco, pero su código queda «por confirmar». Si aparece `VE-02`, el pedido pasaría a bodega como verde. En ese caso, deja esa línea pendiente y pide al encargado del catálogo que confirme el código antes de preparar el despacho."
   },
   {
     "slug": "pedir-plan-antes-editar-claude-code",
