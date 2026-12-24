@@ -1,6 +1,6 @@
 # Inventario operativo de tareas
 
-Corte del 17 de diciembre de 2026 sobre `9b4bac1`. Los horarios son declaraciones versionadas en UTC. Los cuatro workflows figuraban activos en GitHub al corte. Los enlaces de ejecución apuntan a su historial público. Queda pendiente contrastar los cron de Vercel con su historial de producción y revisar los programadores externos o locales. Este inventario no ejecutó tareas ni consultó credenciales.
+Inventario inicial del 17 de diciembre de 2026 sobre `9b4bac1`, con configuración productiva de Vercel contrastada el 24 de diciembre sobre `5c3d561`. Los horarios están en UTC. Los cuatro workflows figuraban activos en GitHub al corte inicial; los enlaces conservan esa evidencia histórica. Queda pendiente comprobar ejecuciones de los cron de Vercel y revisar los programadores externos o locales. Las consultas de este inventario fueron de sólo lectura, sin ejecutar ni modificar tareas.
 
 ## GitHub Actions
 
@@ -14,6 +14,10 @@ Corte del 17 de diciembre de 2026 sobre `9b4bac1`. Los horarios son declaracione
 ## Vercel
 
 Los seis cron declarados en [vercel.json](../vercel.json) llaman rutas que requieren `CRON_SECRET`. Un 401 indica que la llamada no pasó el control de acceso. Los resultados y registros del ciclo permiten distinguir una ejecución vacía de un fallo o de trabajo procesado.
+
+El 24 de diciembre, la consulta autenticada `GET /v9/projects/prj_u2y2fWKzciPe9lQSoy7KikoKQMR1` confirmó `crons.enabledAt` informado, `crons.disabledAt: null` y seis definiciones cuyos pares de ruta y horario coinciden con `vercel.json`. La configuración apunta al [despliegue productivo `dpl_7rBQQbSQYSe8k8JgXqCFKUxJ1E7Z`](https://vercel.com/sergio-astudillo-s-projects/crececon-ia/7rBQQbSQYSe8k8JgXqCFKUxJ1E7Z), READY para `5c3d561`, con alias `www.crececonia.cl` y región `gru1`. Esto acredita configuración habilitada; no acredita ejecuciones ni entrega a destinatarios.
+
+La consulta de logs de siete días fue rechazada por la API porque el plan Hobby retiene una hora. La consulta productiva sin filtro de ruta entre `2026-12-24T12:32:36Z` y `2026-12-24T13:31:36Z` no devolvió registros. Esa ventana no permite concluir si los cron diarios se ejecutaron o fallaron. Queda pendiente capturar sus ejecuciones y contadores dentro de la retención disponible, sin invocarlos manualmente como prueba.
 
 | Tarea | Expresión UTC | Efecto y señal operativa |
 | --- | --- | --- |
