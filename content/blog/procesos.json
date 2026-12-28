@@ -130,18 +130,18 @@
           "value": "40 min"
         },
         {
-          "label": "Saldo preliminar",
-          "value": "160 min"
+          "label": "3 correcciones × 10 min",
+          "value": "30 min"
         }
       ],
-      "result": "2 h 40 min antes del retrabajo adicional.",
-      "task": "Repite la cuenta con el volumen de tu semana y descuenta solo las correcciones que aún no están incluidas."
+      "result": "130 min recuperados en la semana (2 h 10 min).",
+      "task": "Anota quién corrigió cada informe y descuenta solo los minutos que quedaron fuera de la revisión habitual."
     },
     "title": "Cómo medir las horas que realmente recupera tu equipo",
-    "description": "Una fórmula que descuenta revisión y retrabajo antes de dar por bueno el ahorro.",
-    "answer": "Mide el tiempo manual y el asistido sobre tareas equivalentes. Incluye preparación, revisión y corrección, y multiplica la diferencia por el volumen completado. Después revisa dónde se usaron los minutos liberados. Una mejora de velocidad tiene valor operativo cuando ayuda a resolver una cola, cumplir un plazo o absorber trabajo adicional.",
+    "description": "Calcula el ahorro neto de una automatización en tu pyme con una planilla de seis filas. Descuenta la mantención y las correcciones sin contarlas dos veces.",
+    "answer": "Para medir cuánto tiempo ahorra una automatización, compara los minutos que el equipo dedica a entregar el mismo volumen de trabajo con y sin ayuda. Incluye la revisión habitual en ambos tiempos. Luego descuenta la mantención semanal y las correcciones que quedaron fuera del registro inicial.",
     "firstEdition": true,
-    "updated": "2026-12-03",
-    "body": "## Haz la cuenta con el mismo denominador\nSupón cuarenta informes semanales. Antes tomaban doce minutos cada uno. Ahora preparar, revisar y entregar toma siete. La diferencia bruta son doscientos minutos. Si una persona dedica cuarenta minutos semanales a mantener la plantilla, quedan ciento sesenta minutos recuperados. Si tres informes debieron rehacerse, resta ese trabajo adicional, salvo que ya esté incluido en los siete minutos.\n\n## Revisa la distribución\nConserva los tiempos individuales. Una media aceptable puede esconder dos informes que ahora tardan mucho más porque las notas de origen vienen incompletas. Etiqueta esos casos para decidir si necesitan otro formulario de entrada o revisión manual desde el principio.\n\nAl cierre, pregunta al equipo qué pudo entregar con ese tiempo. Registra por separado menores costos, mayor capacidad y tareas que simplemente cambiaron de persona."
+    "updated": "2026-12-28",
+    "body": "## ¿Dónde quedaron los cinco minutos que ahorraste por informe?\n\nImagina una pyme que entrega 40 informes de despacho a la semana. Antes, preparar y revisar cada uno tomaba 12 minutos. Con la nueva plantilla toma 7. Al multiplicar la diferencia por 40 aparecen 200 minutos libres. El viernes, la encargada de operaciones quiere saber cuántos puede dedicar a resolver reclamos.\n\nEn este ejemplo ficticio, ajustar la plantilla tomó 40 minutos. Además, después de la entrega, ventas devolvió tres informes por diferencias en las cantidades. Corregir y reenviar cada uno tomó 10 minutos adicionales. La semana anterior no hubo devoluciones.\n\n## Arma la cuenta en seis filas\n\nAbre una planilla en blanco. Escribe los conceptos en la columna A y los valores o fórmulas en la B, desde la primera fila, sin encabezado. Los descuentos llevan signo negativo.\n\n| Fila | Concepto | Columna B |\n| --- | --- | --- |\n| 1 | Informes entregados | 40 |\n| 2 | Minutos por informe antes | 12 |\n| 3 | Minutos por informe ahora | 7 |\n| 4 | Mantención semanal | -40 |\n| 5 | Correcciones adicionales | -30 |\n| 6 | Minutos recuperados | =B1*(B2-B3)+SUMA(B4:B5) |\n\nEn Hojas de cálculo de Google con funciones en español, [SUMA permite agregar un intervalo de celdas](https://support.google.com/docs/answer/3093669?hl=es). Aquí suma los dos descuentos. La cuenta da 200 − 40 − 30 = 130 minutos, o 2 horas y 10 minutos.\n\nPuedes comprobarlo por otro camino. Antes el equipo dedicaba 480 minutos. Ahora dedica 280 a elaborar los informes, 40 a la plantilla y 30 a corregir. En total son 350 minutos.\n\n## Cuándo cambia la decisión\n\nSi los 7 minutos promedio ya incluyen las devoluciones, escribe 0 en B5. El saldo sube a 160 minutos. Si antes también había correcciones fuera del promedio, descuenta solo la diferencia entre ambas semanas. Por ejemplo, si antes eran 20 minutos y ahora son 30, escribe -10.\n\nCon los supuestos originales, la encargada podría reservar dos horas para reclamos si ella recuperó ese tiempo y puede reunirlo en su agenda. Si los minutos se repartieron entre cuatro personas, pide a cada una que anote qué pendiente pudo cerrar. Así podrás distinguir la capacidad disponible de una reducción efectiva en el gasto.\n\n## Repite la medición al cierre del viernes\n\n1. Define [una línea base con casos comparables](/blog/medir-linea-base-proceso). Separa despachos normales y pedidos con cambios de última hora.\n2. Registra quién hizo cada corrección, cuánto demoró y si ya estaba incluida en el tiempo por informe.\n3. Si el saldo es negativo, identifica qué devoluciones consumieron más minutos antes de ampliar el piloto. Si es positivo, anota qué trabajo se completó con ese tiempo."
   }
 ]

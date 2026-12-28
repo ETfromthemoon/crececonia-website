@@ -40,6 +40,8 @@ describe("catálogo editorial del blog", () => {
         if (token.type === "link" || token.type === "image") expect(token.href).toMatch(/^(?:https:\/\/|\/(?!\/))/);
       });
       expect(getPageType(href)).toBe("blog_article");
+      expect(destination.event).toBe("blog_ebook");
+      expect(destination.href).toMatch(/^\/ebook\/[a-z0-9-]+$/);
       expect(isAllowedSemanticCta(destination.event, "blog_article")).toBe(true);
     }
     expect(getPageType("/blog")).toBe("blog");
