@@ -177,7 +177,7 @@ seguir estos pasos en orden. No hace falta preguntar el enfoque — es mecánico
 
 ## Entregabilidad del ebook: cómo verificarla y repararla
 
-Tres comandos, todos de solo lectura por defecto:
+Los primeros tres comandos son de solo lectura por defecto; el cuarto sube o actualiza archivos:
 
 ```bash
 npm run ebook:verificar   # ¿todo libro a la venta tiene sus PDFs en Storage? (solo lectura)
@@ -195,8 +195,13 @@ subidos. **Corrélo después de activar un libro y antes de mandar tráfico**: s
 falla con el nombre exacto del archivo que hay que subir. `ebook:subir-pdfs` termina corriendo esta
 misma verificación, así que subir y verificar es un solo paso.
 
-`npm run ebook:recuperar -- --aplicar` inserta las compras faltantes; agregando `--enviar-email` también le
-manda el link de descarga y una disculpa al comprador. Sin esos flags no escribe ni envía nada.
+`npm run ebook:recuperar` concilia pagos y compras sin escribir ni enviar. Una compra registrada no prueba
+recepción del correo ni descarga. `--aplicar` usa el finalizador compartido y exige
+`EBOOK_PAYMENT_FINALIZATION_ENABLED=true`, con el esquema 003/004 aprobado y el corte coordinado de web y CLI
+según el [runbook de finalización](docs/ebook-payment-finalization.md). Esta instrucción no autoriza migrar
+ni habilitar flags. `--enviar-email` requiere `--aplicar`, pero no envía directamente: los jobs nuevos de
+recuperación quedan en revisión (`needs_review`) en el outbox, sin envío automático. Una orden ya finalizada
+conserva su resultado existente. Revisar el estado antes de cualquier envío autorizado.
 
 Contexto: hubo dos fallas que dejaron compradores sin su libro pese a haber pagado, y **ninguna de las dos
 la detectaron los tests** porque los mocks replicaban la suposición equivocada del código:
